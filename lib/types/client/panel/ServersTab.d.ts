@@ -1,1 +1,7 @@
-aW1wb3J0IHR5cGUgeyBNY3BBcGkgfSBmcm9tICcuLi9hcGkudHMnOwovKiogU2VydmVycyB0YWIgcHJvcHMuICovCmV4cG9ydCBpbnRlcmZhY2UgU2VydmVyc1RhYlByb3BzIHsKICAgIGFwaTogTWNwQXBpOwp9Ci8qKiBUaGUgc2VydmVycyB0YWJsZSBwbHVzIGl0cyB0b29sYmFyIGFuZCBkaWFsb2dzLiAqLwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiBTZXJ2ZXJzVGFiKHsgYXBpIH06IFNlcnZlcnNUYWJQcm9wcyk6IGltcG9ydCgicmVhY3QiKS5KU1guRWxlbWVudDsK
+import type { McpApi } from '../api.ts';
+/** Servers tab props. */
+export interface ServersTabProps {
+    api: McpApi;
+}
+/** The servers table plus its toolbar and dialogs. */
+export declare function ServersTab({ api }: ServersTabProps): import("react").JSX.Element;

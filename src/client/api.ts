@@ -1,1 +1,156 @@
-LyoqCiAqIEJyb3dzZXItc2lkZSBBUEkgY2xpZW50IGZvciB0aGUgL2FwaS9kc2gtbWNwIHJvdXRlIGZhbWlseS4gVGhlIG9ubHkgZGF0YQogKiBhY2Nlc3MgcGF0aCB0aGUgcGFuZWwgY29tcG9uZW50cyB1c2Ug4oCUIHBsYWluIGZldGNoLCBzYW1lIG9yaWdpbi4KICovCgppbXBvcnQgewogIE1DUF9BUEksCiAgdHlwZSBNY3BTZXJ2ZXJFbnRyeSwKICB0eXBlIE1jcFNlcnZlclBheWxvYWQsCiAgdHlwZSBNY3BTZXJ2ZXJTdW1tYXJ5LAogIHR5cGUgT0F1dGhTdGFydFJlc3VsdCwKICB0eXBlIE9BdXRoU3RhdHVzUmVzdWx0LAogIHR5cGUgVGVzdFJlc3VsdCwKfSBmcm9tICcuLi9wcm90b2NvbC50cycKCi8qKiBFcnJvciBjYXJyeWluZyB0aGUgcm91dGUncyBKU09OIGVycm9yIG1lc3NhZ2UuICovCmV4cG9ydCBjbGFzcyBNY3BBcGlFcnJvciBleHRlbmRzIEVycm9yIHsKICBjb25zdHJ1Y3RvcihtZXNzYWdlOiBzdHJpbmcpIHsKICAgIHN1cGVyKG1lc3NhZ2UpCiAgICB0aGlzLm5hbWUgPSAnTWNwQXBpRXJyb3InCiAgfQp9CgovKiogUGFyc2UgYSBKU09OIHJlc3BvbnNlIG9yIHRocm93IGFuIE1jcEFwaUVycm9yLiAqLwphc3luYyBmdW5jdGlvbiByZWFkSnNvbjxUPihyZXNwb25zZTogUmVzcG9uc2UpOiBQcm9taXNlPFQ+IHsKICBsZXQgYm9keTogdW5rbm93bgogIHRyeSB7CiAgICBib2R5ID0gYXdhaXQgcmVzcG9uc2UuanNvbigpCiAgfSBjYXRjaCB7CiAgICB0aHJvdyBuZXcgTWNwQXBpRXJyb3IoYEhUVFAgJHtyZXNwb25zZS5zdGF0dXN9OiBpbnZhbGlkIEpTT04gcmVzcG9uc2VgKQogIH0KICBpZiAoIXJlc3BvbnNlLm9rKSB7CiAgICBjb25zdCBtZXNzYWdlID0gdHlwZW9mIGJvZHkgPT09ICdvYmplY3QnICYmIGJvZHkgIT09IG51bGwgJiYgdHlwZW9mIChib2R5IGFzIHsgZXJyb3I/OiB1bmtub3duIH0pLmVycm9yID09PSAnc3RyaW5nJwogICAgICA/IChib2R5IGFzIHsgZXJyb3I6IHN0cmluZyB9KS5lcnJvcgogICAgICA6IGBIVFRQICR7cmVzcG9uc2Uuc3RhdHVzfWAKICAgIHRocm93IG5ldyBNY3BBcGlFcnJvcihtZXNzYWdlKQogIH0KICByZXR1cm4gYm9keSBhcyBUCn0KCi8qKiBRdWVyeS1zdHJpbmcgaGVscGVyLiAqLwpmdW5jdGlvbiBxdWVyeShwYXJhbXM6IFJlY29yZDxzdHJpbmcsIHN0cmluZyB8IHVuZGVmaW5lZD4pOiBzdHJpbmcgewogIGNvbnN0IHNlYXJjaCA9IG5ldyBVUkxTZWFyY2hQYXJhbXMoKQogIGZvciAoY29uc3QgW2tleSwgdmFsdWVdIG9mIE9iamVjdC5lbnRyaWVzKHBhcmFtcykpIHsKICAgIGlmICh2YWx1ZSAhPT0gdW5kZWZpbmVkICYmIHZhbHVlICE9PSAnJykgc2VhcmNoLnNldChrZXksIHZhbHVlKQogIH0KICBjb25zdCB0ZXh0ID0gc2VhcmNoLnRvU3RyaW5nKCkKICByZXR1cm4gdGV4dCA9PT0gJycgPyAnJyA6ICc/JyArIHRleHQKfQoKLyoqIFRoZSBicm93c2VyIGhhbGYncyBvbmx5IGRhdGEgZW50cnkgcG9pbnQuICovCmV4cG9ydCBjbGFzcyBNY3BBcGkgewogIC8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBzZXJ2ZXJzCiAgYXN5bmMgbGlzdFNlcnZlcnMoKTogUHJvbWlzZTxNY3BTZXJ2ZXJTdW1tYXJ5W10+IHsKICAgIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgZmV0Y2goTUNQX0FQSS5zZXJ2ZXJzKQogICAgY29uc3QgYm9keSA9IGF3YWl0IHJlYWRKc29uPHsgc2VydmVyczogTWNwU2VydmVyU3VtbWFyeVtdIH0+KHJlc3BvbnNlKQogICAgcmV0dXJuIGJvZHkuc2VydmVycwogIH0KCiAgYXN5bmMgY3JlYXRlU2VydmVyKHBheWxvYWQ6IE1jcFNlcnZlclBheWxvYWQpOiBQcm9taXNlPE1jcFNlcnZlclN1bW1hcnk+IHsKICAgIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgZmV0Y2goTUNQX0FQSS5zZXJ2ZXJzLCB7CiAgICAgIG1ldGhvZDogJ1BPU1QnLAogICAgICBoZWFkZXJzOiB7ICdjb250ZW50LXR5cGUnOiAnYXBwbGljYXRpb24vanNvbicgfSwKICAgICAgYm9keTogSlNPTi5zdHJpbmdpZnkocGF5bG9hZCksCiAgICB9KQogICAgY29uc3QgYm9keSA9IGF3YWl0IHJlYWRKc29uPHsgc2VydmVyOiBNY3BTZXJ2ZXJTdW1tYXJ5IH0+KHJlc3BvbnNlKQogICAgcmV0dXJuIGJvZHkuc2VydmVyCiAgfQoKICBhc3luYyB1cGRhdGVTZXJ2ZXIoaWQ6IHN0cmluZywgcGF0Y2g6IE1jcFNlcnZlclBheWxvYWQpOiBQcm9taXNlPE1jcFNlcnZlclN1bW1hcnk+IHsKICAgIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgZmV0Y2goTUNQX0FQSS5zZXJ2ZXJzICsgcXVlcnkoeyBpZCB9KSwgewogICAgICBtZXRob2Q6ICdQQVRDSCcsCiAgICAgIGhlYWRlcnM6IHsgJ2NvbnRlbnQtdHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJyB9LAogICAgICBib2R5OiBKU09OLnN0cmluZ2lmeShwYXRjaCksCiAgICB9KQogICAgY29uc3QgYm9keSA9IGF3YWl0IHJlYWRKc29uPHsgc2VydmVyOiBNY3BTZXJ2ZXJTdW1tYXJ5IH0+KHJlc3BvbnNlKQogICAgcmV0dXJuIGJvZHkuc2VydmVyCiAgfQoKICBhc3luYyBkZWxldGVTZXJ2ZXIoaWQ6IHN0cmluZyk6IFByb21pc2U8dm9pZD4gewogICAgY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBmZXRjaChNQ1BfQVBJLnNlcnZlcnMgKyBxdWVyeSh7IGlkIH0pLCB7IG1ldGhvZDogJ0RFTEVURScgfSkKICAgIGF3YWl0IHJlYWRKc29uPHsgb2s6IGJvb2xlYW4gfT4ocmVzcG9uc2UpCiAgfQoKICAvKioKICAgKiBGZXRjaCBvbmUgc2VydmVyJ3MgRlVMTCBzdG9yZWQgZW50cnkgKHRyYW5zcG9ydCBzZWNyZXRzIGluY2x1ZGVkKSBmb3IgdGhlCiAgICogZWRpdCBkaWFsb2cgcHJlZmlsbCBhbmQgdGhlIEpTT04gdmlldy4gTG9vcGJhY2stb25seSByb3V0ZS4KICAgKi8KICBhc3luYyBnZXRTZXJ2ZXJEZXRhaWwoaWQ6IHN0cmluZyk6IFByb21pc2U8TWNwU2VydmVyRW50cnk+IHsKICAgIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgZmV0Y2goTUNQX0FQSS5zZXJ2ZXJzRGV0YWlsICsgcXVlcnkoeyBpZCB9KSkKICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbjx7IHNlcnZlcjogTWNwU2VydmVyRW50cnkgfT4ocmVzcG9uc2UpCiAgICByZXR1cm4gYm9keS5zZXJ2ZXIKICB9CgogIGFzeW5jIHRlc3RTZXJ2ZXIoaWQ6IHN0cmluZyk6IFByb21pc2U8VGVzdFJlc3VsdD4gewogICAgY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBmZXRjaChNQ1BfQVBJLnRlc3QsIHsKICAgICAgbWV0aG9kOiAnUE9TVCcsCiAgICAgIGhlYWRlcnM6IHsgJ2NvbnRlbnQtdHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJyB9LAogICAgICBib2R5OiBKU09OLnN0cmluZ2lmeSh7IGlkIH0pLAogICAgfSkKICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbjx7IHJlc3VsdDogVGVzdFJlc3VsdCB9PihyZXNwb25zZSkKICAgIHJldHVybiBib2R5LnJlc3VsdAogIH0KCiAgLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBvYXV0aAogIC8qKiBTdGFydCBhIGJyb3dzZXIgT0F1dGggYXV0aG9yaXphdGlvbiBmbG93IGZvciBvbmUgc2VydmVyLiAqLwogIGFzeW5jIHN0YXJ0T0F1dGgoc2VydmVySWQ6IHN0cmluZyk6IFByb21pc2U8T0F1dGhTdGFydFJlc3VsdD4gewogICAgY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBmZXRjaChNQ1BfQVBJLm9hdXRoU3RhcnQsIHsKICAgICAgbWV0aG9kOiAnUE9TVCcsCiAgICAgIGhlYWRlcnM6IHsgJ2NvbnRlbnQtdHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJyB9LAogICAgICBib2R5OiBKU09OLnN0cmluZ2lmeSh7IHNlcnZlcklkIH0pLAogICAgfSkKICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbjx7IHJlc3VsdDogT0F1dGhTdGFydFJlc3VsdCB9PihyZXNwb25zZSkKICAgIHJldHVybiBib2R5LnJlc3VsdAogIH0KCiAgLyoqIFBvbGwgb25lIHNlcnZlcidzIE9BdXRoIGF1dGhvcml6YXRpb24gc3RhdHVzLiAqLwogIGFzeW5jIG9hdXRoU3RhdHVzKHNlcnZlcklkOiBzdHJpbmcpOiBQcm9taXNlPE9BdXRoU3RhdHVzUmVzdWx0PiB7CiAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGZldGNoKE1DUF9BUEkub2F1dGhTdGF0dXMgKyBxdWVyeSh7IHNlcnZlcklkIH0pKQogICAgY29uc3QgYm9keSA9IGF3YWl0IHJlYWRKc29uPHsgcmVzdWx0OiBPQXV0aFN0YXR1c1Jlc3VsdCB9PihyZXNwb25zZSkKICAgIHJldHVybiBib2R5LnJlc3VsdAogIH0KCiAgLyoqIERyb3Agb25lIHNlcnZlcidzIE9BdXRoIHNlc3Npb24gKGNsaWVudCArIHRva2VucykuICovCiAgYXN5bmMgcmVzZXRPQXV0aChzZXJ2ZXJJZDogc3RyaW5nKTogUHJvbWlzZTx2b2lkPiB7CiAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGZldGNoKE1DUF9BUEkub2F1dGhSZXNldCwgewogICAgICBtZXRob2Q6ICdQT1NUJywKICAgICAgaGVhZGVyczogeyAnY29udGVudC10eXBlJzogJ2FwcGxpY2F0aW9uL2pzb24nIH0sCiAgICAgIGJvZHk6IEpTT04uc3RyaW5naWZ5KHsgc2VydmVySWQgfSksCiAgICB9KQogICAgYXdhaXQgcmVhZEpzb248eyBvazogYm9vbGVhbiB9PihyZXNwb25zZSkKICB9CgogIC8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBzZXNzaW9uIHNlbGVjdGlvbgogIGFzeW5jIGdldFNlc3Npb25TZWxlY3Rpb24oc2Vzc2lvbjogc3RyaW5nKTogUHJvbWlzZTx7IHNlcnZlcklkczogc3RyaW5nW10gfCBudWxsOyBkZWZhdWx0U2VydmVySWRzOiBzdHJpbmdbXSB9PiB7CiAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGZldGNoKE1DUF9BUEkuc2Vzc2lvblNlbGVjdGlvbiArIHF1ZXJ5KHsgc2Vzc2lvbiB9KSkKICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbjx7IHNlcnZlcklkczogc3RyaW5nW10gfCBudWxsOyBkZWZhdWx0U2VydmVySWRzOiBzdHJpbmdbXSB9PihyZXNwb25zZSkKICAgIHJldHVybiBib2R5CiAgfQoKICBhc3luYyBzZXRTZXNzaW9uU2VsZWN0aW9uKHNlc3Npb246IHN0cmluZywgc2VydmVySWRzOiBzdHJpbmdbXSk6IFByb21pc2U8eyBzZXJ2ZXJJZHM6IHN0cmluZ1tdIH0+IHsKICAgIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgZmV0Y2goTUNQX0FQSS5zZXNzaW9uU2VsZWN0aW9uLCB7CiAgICAgIG1ldGhvZDogJ1BVVCcsCiAgICAgIGhlYWRlcnM6IHsgJ2NvbnRlbnQtdHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJyB9LAogICAgICBib2R5OiBKU09OLnN0cmluZ2lmeSh7IHNlc3Npb24sIHNlcnZlcklkcyB9KSwKICAgIH0pCiAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb248eyBzZXJ2ZXJJZHM6IHN0cmluZ1tdIH0+KHJlc3BvbnNlKQogICAgcmV0dXJuIGJvZHkKICB9CgogIGFzeW5jIGNsZWFyU2Vzc2lvblNlbGVjdGlvbihzZXNzaW9uOiBzdHJpbmcpOiBQcm9taXNlPHsgc2VydmVySWRzOiBzdHJpbmdbXSB9PiB7CiAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGZldGNoKE1DUF9BUEkuc2Vzc2lvblNlbGVjdGlvbiArIHF1ZXJ5KHsgc2Vzc2lvbiB9KSwgeyBtZXRob2Q6ICdERUxFVEUnIH0pCiAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb248eyBzZXJ2ZXJJZHM6IHN0cmluZ1tdIH0+KHJlc3BvbnNlKQogICAgcmV0dXJuIGJvZHkKICB9Cn0=
+/**
+ * Browser-side API client for the /api/dsh-mcp route family. The only data
+ * access path the panel components use — plain fetch, same origin.
+ */
+
+import {
+  MCP_API,
+  type McpServerEntry,
+  type McpServerPayload,
+  type McpServerSummary,
+  type OAuthStartResult,
+  type OAuthStatusResult,
+  type TestResult,
+} from '../protocol.ts'
+
+/** Error carrying the route's JSON error message. */
+export class McpApiError extends Error {
+  constructor(message: string) {
+    super(message)
+    this.name = 'McpApiError'
+  }
+}
+
+/** Parse a JSON response or throw an McpApiError. */
+async function readJson<T>(response: Response): Promise<T> {
+  let body: unknown
+  try {
+    body = await response.json()
+  } catch {
+    throw new McpApiError(`HTTP ${response.status}: invalid JSON response`)
+  }
+  if (!response.ok) {
+    const message = typeof body === 'object' && body !== null && typeof (body as { error?: unknown }).error === 'string'
+      ? (body as { error: string }).error
+      : `HTTP ${response.status}`
+    throw new McpApiError(message)
+  }
+  return body as T
+}
+
+/** Query-string helper. */
+function query(params: Record<string, string | undefined>): string {
+  const search = new URLSearchParams()
+  for (const [key, value] of Object.entries(params)) {
+    if (value !== undefined && value !== '') search.set(key, value)
+  }
+  const text = search.toString()
+  return text === '' ? '' : '?' + text
+}
+
+/** The browser half's only data entry point. */
+export class McpApi {
+  // ------------------------------------------------------------ servers
+  async listServers(): Promise<McpServerSummary[]> {
+    const response = await fetch(MCP_API.servers)
+    const body = await readJson<{ servers: McpServerSummary[] }>(response)
+    return body.servers
+  }
+
+  async createServer(payload: McpServerPayload): Promise<McpServerSummary> {
+    const response = await fetch(MCP_API.servers, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(payload),
+    })
+    const body = await readJson<{ server: McpServerSummary }>(response)
+    return body.server
+  }
+
+  async updateServer(id: string, patch: McpServerPayload): Promise<McpServerSummary> {
+    const response = await fetch(MCP_API.servers + query({ id }), {
+      method: 'PATCH',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(patch),
+    })
+    const body = await readJson<{ server: McpServerSummary }>(response)
+    return body.server
+  }
+
+  async deleteServer(id: string): Promise<void> {
+    const response = await fetch(MCP_API.servers + query({ id }), { method: 'DELETE' })
+    await readJson<{ ok: boolean }>(response)
+  }
+
+  /**
+   * Fetch one server's FULL stored entry (transport secrets included) for the
+   * edit dialog prefill and the JSON view. Loopback-only route.
+   */
+  async getServerDetail(id: string): Promise<McpServerEntry> {
+    const response = await fetch(MCP_API.serversDetail + query({ id }))
+    const body = await readJson<{ server: McpServerEntry }>(response)
+    return body.server
+  }
+
+  async testServer(id: string): Promise<TestResult> {
+    const response = await fetch(MCP_API.test, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ id }),
+    })
+    const body = await readJson<{ result: TestResult }>(response)
+    return body.result
+  }
+
+  // ------------------------------------------------------------- oauth
+  /** Start a browser OAuth authorization flow for one server. */
+  async startOAuth(serverId: string): Promise<OAuthStartResult> {
+    const response = await fetch(MCP_API.oauthStart, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ serverId }),
+    })
+    const body = await readJson<{ result: OAuthStartResult }>(response)
+    return body.result
+  }
+
+  /** Poll one server's OAuth authorization status. */
+  async oauthStatus(serverId: string): Promise<OAuthStatusResult> {
+    const response = await fetch(MCP_API.oauthStatus + query({ serverId }))
+    const body = await readJson<{ result: OAuthStatusResult }>(response)
+    return body.result
+  }
+
+  /** Drop one server's OAuth session (client + tokens). */
+  async resetOAuth(serverId: string): Promise<void> {
+    const response = await fetch(MCP_API.oauthReset, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ serverId }),
+    })
+    await readJson<{ ok: boolean }>(response)
+  }
+
+  // ------------------------------------------------------ session selection
+  async getSessionSelection(session: string): Promise<{ serverIds: string[] | null; defaultServerIds: string[] }> {
+    const response = await fetch(MCP_API.sessionSelection + query({ session }))
+    const body = await readJson<{ serverIds: string[] | null; defaultServerIds: string[] }>(response)
+    return body
+  }
+
+  async setSessionSelection(session: string, serverIds: string[]): Promise<{ serverIds: string[] }> {
+    const response = await fetch(MCP_API.sessionSelection, {
+      method: 'PUT',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ session, serverIds }),
+    })
+    const body = await readJson<{ serverIds: string[] }>(response)
+    return body
+  }
+
+  async clearSessionSelection(session: string): Promise<{ serverIds: string[] }> {
+    const response = await fetch(MCP_API.sessionSelection + query({ session }), { method: 'DELETE' })
+    const body = await readJson<{ serverIds: string[] }>(response)
+    return body
+  }
+}

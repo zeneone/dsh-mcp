@@ -1,1 +1,183 @@
-LyoqCiAqIGRzaC1tY3Ag4oCUIGhvc3QgaGFsZi4gTW91bnRzIHRoZSBNQ1Agc2VydmVyIG1hbmFnZXIgZW5naW5lIChwZXItc2VydmVyCiAqIGNvbm5lY3Rpb25zIG92ZXIgQG1vZGVsY29udGV4dHByb3RvY29sL3NkaywgcGVyLXNlc3Npb24gc2NvcGVkIHRvb2wKICogcmVnaXN0cmF0aW9uKSwgdGhlIC9hcGkvZHNoLW1jcCByb3V0ZSBmYW1pbHksIHRoZSBtY3BfbGlzdCBhZ2VudCB0b29sLCBhbmQKICogYSBzeXN0ZW0tcHJvbXB0IGFubm91bmNlbWVudC4gVGhlIGJyb3dzZXIgaGFsZiAoLi9jbGllbnQpIHJlbmRlcnMgdGhlCiAqIHNlcnZlciBtYW5hZ2VyIGFuZCBwZXItc2Vzc2lvbiBzZWxlY3Rpb24gcGFuZWwuIEV2ZXJ5dGhpbmcgcmlkZXMgb2ZmaWNpYWwKICogTlBNIFNESyBwYWNrYWdlcyDigJQgbm8gZHNoIHNvdXJjZSBjaGFuZ2VzLgogKi8KCmltcG9ydCB0eXBlIHsgQ29udGV4dCB9IGZyb20gJ0BkZWVwc2Vlay1haS9jb3JkaXMnCmltcG9ydCB7IGluc3RhbGxTZXR0aW5nc1NlY3Rpb24sIHNldHRpbmdzTmFtZXNwYWNlIH0gZnJvbSAnQGRlZXBzZWVrLWFpL2RzaC1zZXR0aW5ncycKaW1wb3J0IHogZnJvbSAnQGRlZXBzZWVrLWFpL3NjaGVtYXN0ZXJ5JwppbXBvcnQgdHlwZSB7fSBmcm9tICdAZGVlcHNlZWstYWkvZHNoLWhvc3Qtd2Vic2VydmVyJwppbXBvcnQgdHlwZSB7fSBmcm9tICdAZGVlcHNlZWstYWkvZHNoLXN5c3RlbS1wcm9tcHQnCmltcG9ydCB0eXBlIHt9IGZyb20gJ0BkZWVwc2Vlay1haS9kc2gtdG9vbHMnCmltcG9ydCB7IE1jcEVuZ2luZSwgdHlwZSBBZ2VudExpa2UgfSBmcm9tICcuL2VuZ2luZS50cycKCi8qKiBQdWJsaWMgaG9zdCBzdXJmYWNlcyAodGVzdHMgYW5kIGludGVncmF0aW9uKS4gKi8KZXhwb3J0IHsgTWNwRW5naW5lIH0gZnJvbSAnLi9lbmdpbmUudHMnCmV4cG9ydCB7IE1jcFNlcnZlclN0b3JlIH0gZnJvbSAnLi9zdG9yZS50cycKaW1wb3J0IHsgbWFrZVJvdXRlcyB9IGZyb20gJy4vcm91dGVzLnRzJwppbXBvcnQgeyBNY3BPQXV0aFNlcnZpY2UsIE9BdXRoQ2FsbGJhY2tTZXJ2ZXIsIE9BdXRoVG9rZW5TdG9yZSB9IGZyb20gJy4vb2F1dGgudHMnCmltcG9ydCB7IE1jcFNlcnZlclN0b3JlIH0gZnJvbSAnLi9zdG9yZS50cycKaW1wb3J0IHsgbWNwTGlzdFRvb2wgfSBmcm9tICcuL3Rvb2xzLnRzJwppbXBvcnQgeyBtb3VudE9uY2UgfSBmcm9tICcuL21vdW50LW9uY2UudHMnCgovKiogU3RhYmxlIGNvcmRpcyBwbHVnaW4gbmFtZS4gKi8KZXhwb3J0IGNvbnN0IG5hbWUgPSAnbWNwJwoKLyoqIFNlcnZpY2VzIHJlcXVpcmVkIGJlZm9yZSB0aGUgTUNQIHN1cmZhY2VzIGNhbiBtb3VudC4gKi8KLy8gJ2FnZW50cycgaXMgUkVRVUlSRUQ6IHRoZSBlbmdpbmUgcmVzb2x2ZXMgbGl2ZSBzZXNzaW9ucyB0aHJvdWdoIGN0eC5hZ2VudHMKLy8gKHJlc3luYyBvbiBlZGl0L3RvZ2dsZS9zZXNzaW9uLXNlbGVjdGlvbikuIENvcmRpcyByZWZ1c2VzIHNlcnZpY2UgYWNjZXNzCi8vIHdpdGhvdXQgYW4gaW5qZWN0IGRlY2xhcmF0aW9uIOKAlCB0aGUgbWlzc2luZyBlbnRyeSBzdXJmYWNlZCBhcwovLyAiY2Fubm90IGdldCBwcm9wZXJ0eSAnYWdlbnRzJyB3aXRob3V0IGluamVjdCIgaW5zaWRlIGNvbm5lY3Rpb24gY2F0YWxvZwovLyBzeW5jcyAoc3B1cmlvdXMgcmVjb25uZWN0IGxvb3BzKSBhbmQgc2Vzc2lvbi1zZWxlY3Rpb24gd3JpdGVzIChIVFRQIDQwMCkuCmV4cG9ydCBjb25zdCBpbmplY3QgPSBbJ3dlYlNlcnZlcicsICd0b29scycsICdzeXN0ZW1Qcm9tcHQnLCAnYWdlbnRzJ10KCi8qKgogKiBTZXR0aW5ncyBuYW1lc3BhY2Ugb2YgdGhlIE1DUCBjYXBhYmlsaXR5IOKAlCB0aGUgc2VjdGlvbiB0aGUgd2ViIHNldHRpbmdzCiAqIHN1cmZhY2UgZWRpdHMuIFNwZWxsZWQgaGVyZSByYXRoZXIgdGhhbiBpbXBvcnRlZDogdGhlIGJyb3dzZXIgaGFsZiBzcGVsbHMKICogdGhlIHNhbWUgdmFsdWUgYW5kIG11c3Qgbm90IGRlcGVuZCBvbiBhIEhvc3QgcGFja2FnZS4KICovCmV4cG9ydCBjb25zdCBNQ1BfU0VUVElOR1NfTkFNRVNQQUNFID0gc2V0dGluZ3NOYW1lc3BhY2UoJ2RzaC1tY3AnKQoKLyoqIFBsdWdpbiBjb25maWcsIHZhbGlkYXRlZCBieSB0aGUgc2FtZS1uYW1lZCBzY2hlbWFzdGVyeSBzY2hlbWEuICovCmV4cG9ydCBpbnRlcmZhY2UgQ29uZmlnIHsKICAvKioKICAgKiBXaGVuIHRydWUgKGRlZmF1bHQpLCBhIHN5c3RlbS1wcm9tcHQgc2VjdGlvbiBhbm5vdW5jZXMgdGhlIE1DUCBwbHVnaW4gdG8KICAgKiBldmVyeSBhZ2VudCAobWNwX2xpc3QgdG9vbCArIHNlcnZlciBzdG9yZSkuIFNldCBmYWxzZSB0byBrZWVwIGl0IHNpbGVudC4KICAgKi8KICBhbm5vdW5jZVRvQWdlbnQ/OiBib29sZWFuCiAgLyoqCiAgICogV2hlbiB0cnVlIChkZWZhdWx0KSwgZW5hYmxlZCBNQ1Agc2VydmVycyBjb25uZWN0IGF1dG9tYXRpY2FsbHkgYW5kIHRoZWlyCiAgICogdG9vbHMgcmVnaXN0ZXIgaW4gZXZlcnkgc2Vzc2lvbiAoc3ViamVjdCB0byBwZXItc2Vzc2lvbiBzZWxlY3Rpb24pLiBTZXQKICAgKiBmYWxzZSB0byBrZWVwIHRoZSBlbmdpbmUgZG9ybWFudCB1bnRpbCB0aGUgR1VJIHRvZ2dsZXMgYSBzZXJ2ZXIuCiAgICovCiAgYXV0b0Nvbm5lY3Q/OiBib29sZWFuCiAgLyoqIE1hc3RlciBzd2l0Y2ggZm9yIHRoZSBwbHVnaW4gKHJvdXRlcywgdG9vbHMsIHByb21wdCBzZWN0aW9uKS4gKi8KICBlbmFibGVkPzogYm9vbGVhbgp9CgpleHBvcnQgY29uc3QgQ29uZmlnOiB6PENvbmZpZz4gPSB6Lm9iamVjdCh7CiAgYW5ub3VuY2VUb0FnZW50OiB6LmJvb2xlYW4oKS5kZWZhdWx0KHRydWUpLAogIGF1dG9Db25uZWN0OiB6LmJvb2xlYW4oKS5kZWZhdWx0KHRydWUpLAogIGVuYWJsZWQ6IHouYm9vbGVhbigpLmRlZmF1bHQodHJ1ZSksCn0pCgovKiogU2NoZW1hIGRlZmF1bHQsIHJlLXJlYWQgZm9yIGhhbmQtYnVpbHQgdGVzdCBjb250ZXh0cy4gKi8KY29uc3QgREVGQVVMVF9BTk5PVU5DRSA9IHRydWUKY29uc3QgREVGQVVMVF9BVVRPQ09OTkVDVCA9IHRydWUKCi8qKiBPcmRlciBvZiB0aGUgYW5ub3VuY2VtZW50IHNlY3Rpb24gd2l0aGluIHRoZSB0b29sLWd1aWRhbmNlIGJhbmQuICovCmNvbnN0IFNFQ1RJT05fT1JERVIgPSAxNjAKCi8qKiBNb2RlbC1mYWNpbmcgYW5ub3VuY2VtZW50OiBwbHVnaW4gcHJlc2VuY2UsIGNhcGFiaWxpdGllcywgYW5kIGxpbWl0cy4gKi8KZXhwb3J0IGNvbnN0IE1DUF9HVUlEQU5DRSA9ICfmnKzmnLrlt7Llronoo4UgZHNoLW1jcCDmj5Lku7bvvIhNQ1Ag5pyN5Yqh5Zmo566h55CG77yJ77ya5L6n6L655qCP44CMTUNQ44CN5YWl5Y+j44CC6IO95Yqb77ya5pyN5Yqh5Zmo5YiX6KGo5a2YIH4vLmRzaC9kc2gtbWNwLmpzb27vvIjnlKjmiLflj6/lnKggR1VJIOWinuWIoOaUueOAgeWQr+eUqC/npoHnlKjjgIHmtYvor5Xov57mjqXvvInvvJvmr4/kuKrlt7LlkK/nlKjnmoTmnI3liqHlmajpgJrov4cgTUNQIOWNj+iurui/nuaOpe+8jOWFtuW3peWFt+S7pSBtY3BfXzzmnI3liqHlmahpZD5fXzzlt6XlhbflkI0+IOazqOWGjOWIsOS8muivne+8iOavj+S8muivneWPr+WcqCBNQ1Ag6Z2i5p2/6YCJ5oup6L+e5o6l5ZOq5Lqb5pyN5Yqh5Zmo77yM6buY6K6k5YWo6YOo5bey5ZCv55So77yJ77ybbWNwX2xpc3Qg5YiX5Ye65bey6YWN572u5pyN5Yqh5Zmo5Y+K6L+Q6KGM54q25oCB44CC6ZmQ5Yi277yaTUNQIOacjeWKoeWZqOS8muaJp+ihjOecn+WunueahOWklumDqOi/m+eoiy/nvZHnu5zor7fmsYLvvIzlt6XlhbfovpPlh7rljp/moLfov5Tlm57jgIHlj6/og73lkKvmlY/mhJ/kv6Hmga/vvJtzdGRpbyDkvKDovpPkvJrlkK/liqjnlKjmiLfphY3nva7nmoTlkb3ku6TvvJvphY3nva7kuK3nmoTnjq/looPlj5jph4/kuI4gSFRUUCDlpLTvvIjlpoIgQXV0aG9yaXphdGlvbu+8ieS7peaYjuaWh+WtmOWcqOacrOacuuengeacieaWh+S7tuOAgueUqOaIt+aPkOWIsOOAjE1DUCAvIG1jcOacjeWKoeWZqCAvIG1jcCBzZXJ2ZXLjgI3ml7bljbPmjIfmnKzmj5Lku7bvvIzor7fmja7mraTljY/kvZzjgIInCgovKioKICogTW91bnQgdGhlIE1DUCBlbmdpbmUsIHJvdXRlcywgdG9vbHMsIGFuZCBhbm5vdW5jZW1lbnQuCiAqIEBwYXJhbSBjdHggLSBob3N0IHBsdWdpbiBjb250ZXh0IGNhcnJ5aW5nIHdlYlNlcnZlci90b29scy9zeXN0ZW1Qcm9tcHQuCiAqIEBwYXJhbSBjb25maWcgLSByZXNvbHZlZCBwbHVnaW4gY29uZmlnIChzY2hlbWEgZGVmYXVsdHMgYXBwbGllZCBieSB0aGUgbG9hZGVyKS4KICovCmV4cG9ydCBjb25zdCBhcHBseSA9IG1vdW50T25jZSgnZHNoLW1jcCcsIGFwcGx5SW1wbCkKCmZ1bmN0aW9uIGFwcGx5SW1wbChjdHg6IENvbnRleHQsIGNvbmZpZz86IENvbmZpZyk6IHZvaWQgewogIC8vIFRoZSBsaXZlIHNvdXJjZSB0aGUgc3VyZmFjZXMgcmVhZDogdGhlIHNldHRpbmdzIHNlY3Rpb24gb25jZSB0aGUgd2ViCiAgLy8gc2V0dGluZ3Mgc3VyZmFjZSBpcyBzZXJ2ZWQsIHRoZSBjb21wb3NpdGlvbiBlbnRyeSBvdGhlcndpc2UuCiAgbGV0IGN1cnJlbnQ6ICgpID0+IENvbmZpZyA9ICgpID0+IGNvbmZpZyA/PyB7fQogIGNvbnN0IHJlc29sdmUgPSAoKTogQ29uZmlnID0+IHsKICAgIGNvbnN0IHZhbHVlID0gY3VycmVudCgpCiAgICByZXR1cm4gewogICAgICBhbm5vdW5jZVRvQWdlbnQ6IHZhbHVlLmFubm91bmNlVG9BZ2VudCA/PyBERUZBVUxUX0FOTk9VTkNFLAogICAgICBhdXRvQ29ubmVjdDogdmFsdWUuYXV0b0Nvbm5lY3QgPz8gREVGQVVMVF9BVVRPQ09OTkVDVCwKICAgICAgZW5hYmxlZDogdmFsdWUuZW5hYmxlZCA/PyB0cnVlLAogICAgfQogIH0KCiAgY29uc3Qgc3RvcmUgPSBuZXcgTWNwU2VydmVyU3RvcmUoKQogIC8vIE9BdXRoOiBwZXItc2VydmVyIHRva2VuIHN0b3JlICsgb25lIHNoYXJlZCBsb29wYmFjayBjYWxsYmFjayBzZXJ2ZXIuCiAgY29uc3Qgb2F1dGhUb2tlblN0b3JlID0gbmV3IE9BdXRoVG9rZW5TdG9yZSgpCiAgY29uc3Qgb2F1dGhDYWxsYmFja3MgPSBuZXcgT0F1dGhDYWxsYmFja1NlcnZlcigpCiAgY29uc3Qgb2F1dGggPSBuZXcgTWNwT0F1dGhTZXJ2aWNlKHsgc3RvcmUsIHRva2VuU3RvcmU6IG9hdXRoVG9rZW5TdG9yZSwgY2FsbGJhY2tzOiBvYXV0aENhbGxiYWNrcywgbG9nZ2VyOiBjdHgubG9nZ2VyIH0pCiAgY29uc3QgZW5naW5lID0gbmV3IE1jcEVuZ2luZShzdG9yZSwgY3R4LCBvYXV0aCkKICAvLyDmjojmnYPlrozmiJDlkI7ph43lkK/or6XmnI3liqHlmajov57mjqXvvJrmlrDku6TniYznq4vljbPnlJ/mlYjvvIjmnKrmjojmnYPml7bov57mjqXkuI3ot5EgU0RLIOiHquWKqOaOiOadg+a1ge+8ieOAggogIG9hdXRoLm9uQXV0aG9yaXplZCA9IChzZXJ2ZXJJZCkgPT4geyBlbmdpbmUucmVzdGFydFNlcnZlcihzZXJ2ZXJJZCkgfQogIGN0eC5lZmZlY3QoKCkgPT4gKCkgPT4geyBlbmdpbmUuZGlzcG9zZSgpIH0sICdkc2gtbWNwOiBlbmdpbmUnKQogIGN0eC5lZmZlY3QoKCkgPT4gKCkgPT4geyB2b2lkIG9hdXRoLmRpc3Bvc2UoKSB9LCAnZHNoLW1jcDogb2F1dGgnKQoKICAvLyBUaGUgL2FwaS9kc2gtbWNwIHJvdXRlIGZhbWlseS4KICBjb25zdCByb3V0ZXMgPSBtYWtlUm91dGVzKHsgc3RvcmUsIGVuZ2luZSwgb2F1dGggfSkKICBsZXQgZGlzcG9zZVJvdXRlczogKCgpID0+IHZvaWQpIHwgdW5kZWZpbmVkCgogIC8vIEFnZW50IHRvb2wgKyBpdHMgcHJvbXB0IHNlY3Rpb24uCiAgY29uc3QgdG9vbCA9IG1jcExpc3RUb29sKGVuZ2luZSkKICBsZXQgZGlzcG9zZVRvb2w6ICgoKSA9PiB2b2lkKSB8IHVuZGVmaW5lZAoKICAvLyBTeXN0ZW0tcHJvbXB0IGFubm91bmNlbWVudC4KICBsZXQgZGlzcG9zZVNlY3Rpb246ICgoKSA9PiB2b2lkKSB8IHVuZGVmaW5lZAoKICAvLyBTZXNzaW9uIGxpZmVjeWNsZTogYXR0YWNoIHNjb3BlZCB0b29scyB3aGVuIGFuIGFnZW50IGlzIGNyZWF0ZWQsCiAgLy8gZGV0YWNoIG9uIGRpc3Bvc2FsLgogIGNvbnN0IGF0dGFjaCA9IChhZ2VudDogQWdlbnRMaWtlKTogdm9pZCA9PiB7CiAgICBpZiAoIXJlc29sdmUoKS5lbmFibGVkKSByZXR1cm4KICAgIGVuZ2luZS5hdHRhY2hBZ2VudChhZ2VudCkKICB9CiAgY29uc3QgZGV0YWNoID0gKGFnZW50OiBBZ2VudExpa2UpOiB2b2lkID0+IHsKICAgIGVuZ2luZS5kZXRhY2hBZ2VudChhZ2VudCkKICB9CiAgY29uc3Qgb25BZ2VudENyZWF0ZWQgPSAocGF5bG9hZDogeyBhZ2VudDogQWdlbnRMaWtlIH0pOiB2b2lkID0+IHsgYXR0YWNoKHBheWxvYWQuYWdlbnQpIH0KICBjb25zdCBvbkFnZW50RGlzcG9zZWQgPSAocGF5bG9hZDogeyBhZ2VudDogQWdlbnRMaWtlIH0pOiB2b2lkID0+IHsgZGV0YWNoKHBheWxvYWQuYWdlbnQpIH0KICBsZXQgZGlzcG9zZUhvb2tzOiAoKCkgPT4gdm9pZCkgfCB1bmRlZmluZWQKCiAgLy8gUmVnaXN0ZXIgKG9yIGRyb3ApIGV2ZXJ5IHN1cmZhY2UgdG8gbWF0Y2ggdGhlIGN1cnJlbnQgc291cmNlLiBFYWNoIGdyb3VwCiAgLy8gaXMga2VwdCB1bmRlciBvbmUgZGlzcG9zZXI6IHJlLXJlZ2lzdGVyaW5nIGZpcnN0IHRlYXJzIHRoZSBvbGQgb25lIGRvd24KICAvLyBzbyBkdXBsaWNhdGUtbmFtZSByZWdpc3RyYXRpb25zIG5ldmVyIHRocm93LgogIGNvbnN0IHN5bmMgPSAoKTogdm9pZCA9PiB7CiAgICBpZiAoZGlzcG9zZVNlY3Rpb24gIT09IHVuZGVmaW5lZCkgeyBkaXNwb3NlU2VjdGlvbigpOyBkaXNwb3NlU2VjdGlvbiA9IHVuZGVmaW5lZCB9CiAgICBpZiAoZGlzcG9zZVJvdXRlcyAhPT0gdW5kZWZpbmVkKSB7IGRpc3Bvc2VSb3V0ZXMoKTsgZGlzcG9zZVJvdXRlcyA9IHVuZGVmaW5lZCB9CiAgICBpZiAoZGlzcG9zZVRvb2wgIT09IHVuZGVmaW5lZCkgeyBkaXNwb3NlVG9vbCgpOyBkaXNwb3NlVG9vbCA9IHVuZGVmaW5lZCB9CiAgICBpZiAoZGlzcG9zZUhvb2tzICE9PSB1bmRlZmluZWQpIHsgZGlzcG9zZUhvb2tzKCk7IGRpc3Bvc2VIb29rcyA9IHVuZGVmaW5lZCB9CiAgICBpZiAoIXJlc29sdmUoKS5lbmFibGVkKSByZXR1cm4KICAgIGlmIChyZXNvbHZlKCkuYW5ub3VuY2VUb0FnZW50KSB7CiAgICAgIGRpc3Bvc2VTZWN0aW9uID0gY3R4LnN5c3RlbVByb21wdC5zZWN0aW9uKHsKICAgICAgICBuYW1lOiAncGx1Z2luOmRzaC1tY3AnLAogICAgICAgIG9yZGVyOiBTRUNUSU9OX09SREVSLAogICAgICAgIHRleHQ6IE1DUF9HVUlEQU5DRSwKICAgICAgfSkKICAgIH0KICAgIGRpc3Bvc2VSb3V0ZXMgPSBjdHguZWZmZWN0KAogICAgICAoKSA9PiB7CiAgICAgICAgY29uc3QgZGlzcG9zZXJzID0gcm91dGVzLm1hcChyb3V0ZSA9PiBjdHgud2ViU2VydmVyLnJlZ2lzdGVyKHJvdXRlKSkKICAgICAgICByZXR1cm4gKCkgPT4geyBmb3IgKGNvbnN0IGRpc3Bvc2Ugb2YgZGlzcG9zZXJzKSBkaXNwb3NlKCkgfQogICAgICB9LAogICAgICAnZHNoLW1jcDogcm91dGVzJywKICAgICkKICAgIGRpc3Bvc2VUb29sID0gY3R4LmVmZmVjdCgoKSA9PiBjdHgudG9vbHMucmVnaXN0ZXIodG9vbCksICdkc2gtbWNwOiB0b29scycpCiAgICBkaXNwb3NlSG9va3MgPSBjdHguZWZmZWN0KAogICAgICAoKSA9PiB7CiAgICAgICAgY29uc3QgY3JlYXRlZCA9IGN0eC5vbignYWdlbnQvY3JlYXRlZCcsIG9uQWdlbnRDcmVhdGVkKQogICAgICAgIGNvbnN0IGRpc3Bvc2VkID0gY3R4Lm9uKCdhZ2VudC9kaXNwb3NlZCcsIG9uQWdlbnREaXNwb3NlZCkKICAgICAgICByZXR1cm4gKCkgPT4gewogICAgICAgICAgY3JlYXRlZCgpCiAgICAgICAgICBkaXNwb3NlZCgpCiAgICAgICAgfQogICAgICB9LAogICAgICAnZHNoLW1jcDogc2Vzc2lvbiBob29rcycsCiAgICApCiAgICAvLyBDb25uZWN0IGVuYWJsZWQgc2VydmVycyBhbmQgYXR0YWNoIGV4aXN0aW5nIGxpdmUgc2Vzc2lvbnMuCiAgICBpZiAocmVzb2x2ZSgpLmF1dG9Db25uZWN0KSBlbmdpbmUucmVzeW5jKCkKICB9CgogIGluc3RhbGxTZXR0aW5nc1NlY3Rpb24oY3R4LCBNQ1BfU0VUVElOR1NfTkFNRVNQQUNFLCBDb25maWcsIGNvbmZpZyA/PyB7fSwgewogICAgc2V0U291cmNlOiAoc291cmNlKSA9PiB7CiAgICAgIGN1cnJlbnQgPSBzb3VyY2UKICAgICAgc3luYygpCiAgICB9LAogICAgb25DaGFuZ2U6IHN5bmMsCiAgfSkKCiAgLy8gSW5pdGlhbCByZWdpc3RyYXRpb24gZnJvbSB0aGUgY29tcG9zaXRpb24gZW50cnkgKGNvdmVycyBkZXBsb3ltZW50cyB3aXRoCiAgLy8gbm8gc2V0dGluZ3Mgc2VydmljZSwgd2hvc2UgaW5zdGFsbFNldHRpbmdzU2VjdGlvbiBuZXZlciBmaXJlcyBpdHMgaG9va3MpLgogIHN5bmMoKQp9
+/**
+ * dsh-mcp — host half. Mounts the MCP server manager engine (per-server
+ * connections over @modelcontextprotocol/sdk, per-session scoped tool
+ * registration), the /api/dsh-mcp route family, the mcp_list agent tool, and
+ * a system-prompt announcement. The browser half (./client) renders the
+ * server manager and per-session selection panel. Everything rides official
+ * NPM SDK packages — no dsh source changes.
+ */
+
+import type { Context } from '@deepseek-ai/cordis'
+import { installSettingsSection, settingsNamespace } from '@deepseek-ai/dsh-settings'
+import z from '@deepseek-ai/schemastery'
+import type {} from '@deepseek-ai/dsh-host-webserver'
+import type {} from '@deepseek-ai/dsh-system-prompt'
+import type {} from '@deepseek-ai/dsh-tools'
+import { McpEngine, type AgentLike } from './engine.ts'
+
+/** Public host surfaces (tests and integration). */
+export { McpEngine } from './engine.ts'
+export { McpServerStore } from './store.ts'
+import { makeRoutes } from './routes.ts'
+import { McpOAuthService, OAuthCallbackServer, OAuthTokenStore } from './oauth.ts'
+import { McpServerStore } from './store.ts'
+import { mcpListTool } from './tools.ts'
+import { mountOnce } from './mount-once.ts'
+
+/** Stable cordis plugin name. */
+export const name = 'mcp'
+
+/** Services required before the MCP surfaces can mount. */
+// 'agents' is REQUIRED: the engine resolves live sessions through ctx.agents
+// (resync on edit/toggle/session-selection). Cordis refuses service access
+// without an inject declaration — the missing entry surfaced as
+// "cannot get property 'agents' without inject" inside connection catalog
+// syncs (spurious reconnect loops) and session-selection writes (HTTP 400).
+export const inject = ['webServer', 'tools', 'systemPrompt', 'agents']
+
+/**
+ * Settings namespace of the MCP capability — the section the web settings
+ * surface edits. Spelled here rather than imported: the browser half spells
+ * the same value and must not depend on a Host package.
+ */
+export const MCP_SETTINGS_NAMESPACE = settingsNamespace('dsh-mcp')
+
+/** Plugin config, validated by the same-named schemastery schema. */
+export interface Config {
+  /**
+   * When true (default), a system-prompt section announces the MCP plugin to
+   * every agent (mcp_list tool + server store). Set false to keep it silent.
+   */
+  announceToAgent?: boolean
+  /**
+   * When true (default), enabled MCP servers connect automatically and their
+   * tools register in every session (subject to per-session selection). Set
+   * false to keep the engine dormant until the GUI toggles a server.
+   */
+  autoConnect?: boolean
+  /** Master switch for the plugin (routes, tools, prompt section). */
+  enabled?: boolean
+}
+
+export const Config: z<Config> = z.object({
+  announceToAgent: z.boolean().default(true),
+  autoConnect: z.boolean().default(true),
+  enabled: z.boolean().default(true),
+})
+
+/** Schema default, re-read for hand-built test contexts. */
+const DEFAULT_ANNOUNCE = true
+const DEFAULT_AUTOCONNECT = true
+
+/** Order of the announcement section within the tool-guidance band. */
+const SECTION_ORDER = 160
+
+/** Model-facing announcement: plugin presence, capabilities, and limits. */
+export const MCP_GUIDANCE = '本机已安装 dsh-mcp 插件（MCP 服务器管理）：侧边栏「MCP」入口。能力：服务器列表存 ~/.dsh/dsh-mcp.json（用户可在 GUI 增删改、启用/禁用、测试连接）；每个已启用的服务器通过 MCP 协议连接，其工具以 mcp__<服务器id>__<工具名> 注册到会话（每会话可在 MCP 面板选择连接哪些服务器，默认全部已启用）；mcp_list 列出已配置服务器及运行状态。限制：MCP 服务器会执行真实的外部进程/网络请求，工具输出原样返回、可能含敏感信息；stdio 传输会启动用户配置的命令；配置中的环境变量与 HTTP 头（如 Authorization）以明文存在本机私有文件。用户提到「MCP / mcp服务器 / mcp server」时即指本插件，请据此协作。'
+
+/**
+ * Mount the MCP engine, routes, tools, and announcement.
+ * @param ctx - host plugin context carrying webServer/tools/systemPrompt.
+ * @param config - resolved plugin config (schema defaults applied by the loader).
+ */
+export const apply = mountOnce('dsh-mcp', applyImpl)
+
+function applyImpl(ctx: Context, config?: Config): void {
+  // The live source the surfaces read: the settings section once the web
+  // settings surface is served, the composition entry otherwise.
+  let current: () => Config = () => config ?? {}
+  const resolve = (): Config => {
+    const value = current()
+    return {
+      announceToAgent: value.announceToAgent ?? DEFAULT_ANNOUNCE,
+      autoConnect: value.autoConnect ?? DEFAULT_AUTOCONNECT,
+      enabled: value.enabled ?? true,
+    }
+  }
+
+  const store = new McpServerStore()
+  // OAuth: per-server token store + one shared loopback callback server.
+  const oauthTokenStore = new OAuthTokenStore()
+  const oauthCallbacks = new OAuthCallbackServer()
+  const oauth = new McpOAuthService({ store, tokenStore: oauthTokenStore, callbacks: oauthCallbacks, logger: ctx.logger })
+  const engine = new McpEngine(store, ctx, oauth)
+  // 授权完成后重启该服务器连接：新令牌立即生效（未授权时连接不跑 SDK 自动授权流）。
+  oauth.onAuthorized = (serverId) => { engine.restartServer(serverId) }
+  ctx.effect(() => () => { engine.dispose() }, 'dsh-mcp: engine')
+  ctx.effect(() => () => { void oauth.dispose() }, 'dsh-mcp: oauth')
+
+  // The /api/dsh-mcp route family.
+  const routes = makeRoutes({ store, engine, oauth })
+  let disposeRoutes: (() => void) | undefined
+
+  // Agent tool + its prompt section.
+  const tool = mcpListTool(engine)
+  let disposeTool: (() => void) | undefined
+
+  // System-prompt announcement.
+  let disposeSection: (() => void) | undefined
+
+  // Session lifecycle: attach scoped tools when an agent is created,
+  // detach on disposal.
+  const attach = (agent: AgentLike): void => {
+    if (!resolve().enabled) return
+    engine.attachAgent(agent)
+  }
+  const detach = (agent: AgentLike): void => {
+    engine.detachAgent(agent)
+  }
+  const onAgentCreated = (payload: { agent: AgentLike }): void => { attach(payload.agent) }
+  const onAgentDisposed = (payload: { agent: AgentLike }): void => { detach(payload.agent) }
+  let disposeHooks: (() => void) | undefined
+
+  // Register (or drop) every surface to match the current source. Each group
+  // is kept under one disposer: re-registering first tears the old one down
+  // so duplicate-name registrations never throw.
+  const sync = (): void => {
+    if (disposeSection !== undefined) { disposeSection(); disposeSection = undefined }
+    if (disposeRoutes !== undefined) { disposeRoutes(); disposeRoutes = undefined }
+    if (disposeTool !== undefined) { disposeTool(); disposeTool = undefined }
+    if (disposeHooks !== undefined) { disposeHooks(); disposeHooks = undefined }
+    if (!resolve().enabled) return
+    if (resolve().announceToAgent) {
+      disposeSection = ctx.systemPrompt.section({
+        name: 'plugin:dsh-mcp',
+        order: SECTION_ORDER,
+        text: MCP_GUIDANCE,
+      })
+    }
+    disposeRoutes = ctx.effect(
+      () => {
+        const disposers = routes.map(route => ctx.webServer.register(route))
+        return () => { for (const dispose of disposers) dispose() }
+      },
+      'dsh-mcp: routes',
+    )
+    disposeTool = ctx.effect(() => ctx.tools.register(tool), 'dsh-mcp: tools')
+    disposeHooks = ctx.effect(
+      () => {
+        const created = ctx.on('agent/created', onAgentCreated)
+        const disposed = ctx.on('agent/disposed', onAgentDisposed)
+        return () => {
+          created()
+          disposed()
+        }
+      },
+      'dsh-mcp: session hooks',
+    )
+    // Connect enabled servers and attach existing live sessions.
+    if (resolve().autoConnect) engine.resync()
+  }
+
+  installSettingsSection(ctx, MCP_SETTINGS_NAMESPACE, Config, config ?? {}, {
+    setSource: (source) => {
+      current = source
+      sync()
+    },
+    onChange: sync,
+  })
+
+  // Initial registration from the composition entry (covers deployments with
+  // no settings service, whose installSettingsSection never fires its hooks).
+  sync()
+}

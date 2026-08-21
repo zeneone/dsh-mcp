@@ -1,1 +1,17 @@
-aW1wb3J0IHR5cGUgeyBNY3BBcGkgfSBmcm9tICcuLi9hcGkudHMnOwovKiogRGlhbG9nIHN0YXRlLiAqLwpleHBvcnQgaW50ZXJmYWNlIE9BdXRoQXV0aG9yaXplU3RhdGUgewogICAgc2VydmVySWQ6IHN0cmluZzsKICAgIG5hbWU6IHN0cmluZzsKICAgIHVybDogc3RyaW5nOwp9Ci8qKiBPQXV0aEF1dGhvcml6ZURpYWxvZyBwcm9wcy4gKi8KZXhwb3J0IGludGVyZmFjZSBPQXV0aEF1dGhvcml6ZURpYWxvZ1Byb3BzIHsKICAgIGFwaTogTWNwQXBpOwogICAgc3RhdGU6IE9BdXRoQXV0aG9yaXplU3RhdGU7CiAgICAvKiogQ2FsbGVkIHdoZW4gYXV0aG9yaXphdGlvbiBjb21wbGV0ZWQgc3VjY2Vzc2Z1bGx5LiAqLwogICAgb25Eb25lOiAoKSA9PiB2b2lkOwogICAgb25DbG9zZTogKCkgPT4gdm9pZDsKfQovKiogVGhlIHpjb2RlLXN0eWxlIGF1dGhvcml6YXRpb24gZGlhbG9nLiAqLwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiBPQXV0aEF1dGhvcml6ZURpYWxvZyh7IGFwaSwgc3RhdGUsIG9uRG9uZSwgb25DbG9zZSB9OiBPQXV0aEF1dGhvcml6ZURpYWxvZ1Byb3BzKTogaW1wb3J0KCJyZWFjdCIpLkpTWC5FbGVtZW50Owo=
+import type { McpApi } from '../api.ts';
+/** Dialog state. */
+export interface OAuthAuthorizeState {
+    serverId: string;
+    name: string;
+    url: string;
+}
+/** OAuthAuthorizeDialog props. */
+export interface OAuthAuthorizeDialogProps {
+    api: McpApi;
+    state: OAuthAuthorizeState;
+    /** Called when authorization completed successfully. */
+    onDone: () => void;
+    onClose: () => void;
+}
+/** The zcode-style authorization dialog. */
+export declare function OAuthAuthorizeDialog({ api, state, onDone, onClose }: OAuthAuthorizeDialogProps): import("react").JSX.Element;

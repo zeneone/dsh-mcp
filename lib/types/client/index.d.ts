@@ -1,1 +1,37 @@
-LyoqCiAqIEJyb3dzZXItaGFsZiBlbnRyeSBmb3IgdGhlIGRzaC1tY3AgcGx1Z2luIOKAlCBydW5zIGluc2lkZSB0aGUgZHNoIHdlYiBHVUkuCiAqCiAqIE1vdW50cyB0d28gb2ZmaWNpYWwgc2xvdCBzdXJmYWNlcyBpbnN0ZWFkIG9mIERPTSBzdXJnZXJ5OgogKiAgMS4gYHNldHRpbmdzLnNlY3Rpb25gICgnbWNwJykg4oCUIHRoZSBNQ1AgbWFuYWdlbWVudCBwYWdlIChzZXJ2ZXIgbGlzdCArCiAqICAgICBwZXItc2Vzc2lvbiBzZWxlY3Rpb24pIGluIHRoZSBTRVRUSU5HUyBzaWRlYmFyIG5hdmlnYXRpb24uCiAqICAyLiBgY29udmVyc2F0aW9uLnNlc3Npb24uaGVhZGVyLmFjdGlvbnNgICgnbWNwLXNlc3Npb24tc2VsZWN0b3InKSDigJQgYQogKiAgICAgcGVyLXNlc3Npb24gTUNQIHNlcnZlciBzZWxlY3RvciBpbiB0aGUgc2Vzc2lvbiBiYXIsIHNvIGVhY2ggc2Vzc2lvbiBjYW4KICogICAgIHBpY2sgd2hpY2ggYWRkZWQgTUNQIHNlcnZlcnMgaXQgY29ubmVjdHMgdG8gKHVuc2VsZWN0ZWQgc2VydmVycyBhcmUgbm90CiAqICAgICB1c2VkIGluIHRoYXQgc2Vzc2lvbikuCiAqCiAqIEZhaWx1cmUgcG9saWN5OiByZWdpc3RyYXRpb24gcHJvYmxlbXMgYXJlIGxvZ2dlZCwgbmV2ZXIgdGhyb3duIOKAlCBhbgogKiBleHRlcm5hbCBwbHVnaW4gbXVzdCBub3QgdGFrZSB0aGUgR1VJIGRvd24uCiAqLwppbXBvcnQgdHlwZSB7IENsaWVudENvbnRleHQgfSBmcm9tICdAZGVlcHNlZWstYWkvZHNoLWNsaWVudC1ydW50aW1lL2NsaWVudCc7CmltcG9ydCB7IHR5cGUgTWNwS2V5IH0gZnJvbSAnLi9sb2NhbGVzLnRzJzsKZGVjbGFyZSBtb2R1bGUgJ0BkZWVwc2Vlay1haS9kc2gtY2xpZW50LXVpLXNsb3RzJyB7CiAgICBpbnRlcmZhY2UgTG9jYWxlTmFtZXNwYWNlTWFwIHsKICAgICAgICAvKiogZHNoLW1jcCBzdXJmYWNlIGNvcHkuICovCiAgICAgICAgJ2RzaC1tY3AnOiBNY3BLZXk7CiAgICB9Cn0KLyoqIFJlcXVpcmVkIHNlcnZpY2VzIChmaWJlciBpbmplY3Qgd2FpdGluZyDigJQgdGhlIHJ1bnRpbWUgbXVzdCBiZSB1cCBmaXJzdCkuICovCmV4cG9ydCBkZWNsYXJlIGNvbnN0IGluamVjdDogc3RyaW5nW107Ci8qKiBUeXBlLW9ubHkgc3VyZmFjZSAoZXhwb3J0IGRpc2NpcGxpbmU6IG5vIHZhbHVlIGV4cG9ydHMgYmV5b25kIHRoZSBwbHVnaW4gY29udHJhY3QpLiAqLwpleHBvcnQgdHlwZSB7IE1jcFNldHRpbmdzU2VjdGlvblByb3BzIH0gZnJvbSAnLi9wYW5lbC9NY3BTZXR0aW5nc1NlY3Rpb24udHN4JzsKZXhwb3J0IHR5cGUgeyBNY3BTZXNzaW9uU2VsZWN0b3JQcm9wcyB9IGZyb20gJy4vcGFuZWwvTWNwU2Vzc2lvblNlbGVjdG9yLnRzeCc7CmV4cG9ydCB0eXBlIHsgTWNwUGFuZWxQcm9wcyB9IGZyb20gJy4vcGFuZWwvTWNwUGFuZWwudHN4JzsKZXhwb3J0IHR5cGUgeyBTZXJ2ZXJzVGFiUHJvcHMgfSBmcm9tICcuL3BhbmVsL1NlcnZlcnNUYWIudHN4JzsKZXhwb3J0IHR5cGUgeyBTZXJ2ZXJGb3JtRGlhbG9nUHJvcHMsIFNlcnZlckRpYWxvZ1N0YXRlIH0gZnJvbSAnLi9wYW5lbC9TZXJ2ZXJGb3JtRGlhbG9nLnRzeCc7CmV4cG9ydCB0eXBlIHsgU2Vzc2lvblRhYlByb3BzIH0gZnJvbSAnLi9wYW5lbC9TZXNzaW9uVGFiLnRzeCc7CmV4cG9ydCB0eXBlIHsgTWNwS2V5IH0gZnJvbSAnLi9sb2NhbGVzLnRzJzsKLyoqCiAqIE1vdW50IHRoZSBNQ1Agc3VyZmFjZXMuCiAqIEBwYXJhbSBjdHggLSBjbGllbnQgcm9vdCBjb250ZXh0IChsb2NhbGUgKyBzbG90cyBzZXJ2aWNlcykuCiAqLwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiBhcHBseShjdHg6IENsaWVudENvbnRleHQpOiB2b2lkOwo=
+/**
+ * Browser-half entry for the dsh-mcp plugin — runs inside the dsh web GUI.
+ *
+ * Mounts two official slot surfaces instead of DOM surgery:
+ *  1. `settings.section` ('mcp') — the MCP management page (server list +
+ *     per-session selection) in the SETTINGS sidebar navigation.
+ *  2. `conversation.session.header.actions` ('mcp-session-selector') — a
+ *     per-session MCP server selector in the session bar, so each session can
+ *     pick which added MCP servers it connects to (unselected servers are not
+ *     used in that session).
+ *
+ * Failure policy: registration problems are logged, never thrown — an
+ * external plugin must not take the GUI down.
+ */
+import type { ClientContext } from '@deepseek-ai/dsh-client-runtime/client';
+import { type McpKey } from './locales.ts';
+declare module '@deepseek-ai/dsh-client-ui-slots' {
+    interface LocaleNamespaceMap {
+        /** dsh-mcp surface copy. */
+        'dsh-mcp': McpKey;
+    }
+}
+/** Required services (fiber inject waiting — the runtime must be up first). */
+export declare const inject: string[];
+/** Type-only surface (export discipline: no value exports beyond the plugin contract). */
+export type { McpSettingsSectionProps } from './panel/McpSettingsSection.tsx';
+export type { McpSessionSelectorProps } from './panel/McpSessionSelector.tsx';
+export type { McpPanelProps } from './panel/McpPanel.tsx';
+export type { ServersTabProps } from './panel/ServersTab.tsx';
+export type { ServerFormDialogProps, ServerDialogState } from './panel/ServerFormDialog.tsx';
+export type { SessionTabProps } from './panel/SessionTab.tsx';
+export type { McpKey } from './locales.ts';
+/**
+ * Mount the MCP surfaces.
+ * @param ctx - client root context (locale + slots services).
+ */
+export declare function apply(ctx: ClientContext): void;

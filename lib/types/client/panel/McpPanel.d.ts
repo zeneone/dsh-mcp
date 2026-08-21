@@ -1,1 +1,13 @@
-aW1wb3J0IHR5cGUgeyBTbmFwc2hvdFNlbGVjdG9ySG9vayB9IGZyb20gJ0BkZWVwc2Vlay1haS9kc2gtY2xpZW50LXVpLXNsb3RzJzsKaW1wb3J0IHR5cGUgeyBTZXNzaW9uTGlzdFN0YXRlIH0gZnJvbSAnQGRlZXBzZWVrLWFpL2RzaC1jbGllbnQtcnVudGltZS9jbGllbnQnOwppbXBvcnQgdHlwZSB7IE1jcEFwaSB9IGZyb20gJy4uL2FwaS50cyc7Ci8qKiBUaGUgcGFuZWwncyB0YWIgaWRlbnRpZmllcnMuICovCmV4cG9ydCB0eXBlIE1jcFRhYiA9ICdzZXJ2ZXJzJyB8ICdzZXNzaW9uJzsKLyoqIFBhbmVsIHNoZWxsIHByb3BzLiAqLwpleHBvcnQgaW50ZXJmYWNlIE1jcFBhbmVsUHJvcHMgewogICAgYXBpOiBNY3BBcGk7CiAgICAvKiogVGhlIHNlc3Npb24tbGlzdCBzZWxlY3RvciBob29rIChmcmFtZXdvcmsgc3RhbmRhcmQga2l0KS4gKi8KICAgIHVzZVNlc3Npb25zOiBTbmFwc2hvdFNlbGVjdG9ySG9vazxTZXNzaW9uTGlzdFN0YXRlPjsKfQovKiogVGhlIHRhYmJlZCBNQ1AgcGFuZWwuICovCmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIE1jcFBhbmVsKHsgYXBpLCB1c2VTZXNzaW9ucyB9OiBNY3BQYW5lbFByb3BzKTogaW1wb3J0KCJyZWFjdCIpLkpTWC5FbGVtZW50Owo=
+import type { SnapshotSelectorHook } from '@deepseek-ai/dsh-client-ui-slots';
+import type { SessionListState } from '@deepseek-ai/dsh-client-runtime/client';
+import type { McpApi } from '../api.ts';
+/** The panel's tab identifiers. */
+export type McpTab = 'servers' | 'session';
+/** Panel shell props. */
+export interface McpPanelProps {
+    api: McpApi;
+    /** The session-list selector hook (framework standard kit). */
+    useSessions: SnapshotSelectorHook<SessionListState>;
+}
+/** The tabbed MCP panel. */
+export declare function McpPanel({ api, useSessions }: McpPanelProps): import("react").JSX.Element;

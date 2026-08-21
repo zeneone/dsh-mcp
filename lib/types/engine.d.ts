@@ -1,1 +1,106 @@
-LyoqCiAqIFRoZSBNQ1AgZW5naW5lIGZhY2FkZTogcmVjb25jaWxlcyB0aGUgc2VydmVyIHN0b3JlIGFnYWluc3QgbGl2ZQogKiBjb25uZWN0aW9ucywgYW5kIHJlZ2lzdGVycyBlYWNoIHNlc3Npb24ncyBzZWxlY3RlZCBzZXJ2ZXJzJyB0b29scyBTQ09QRUQgdG8KICogdGhhdCBzZXNzaW9uJ3MgYWdlbnQgKHZpYSBgYWdlbnQuY3R4LnRvb2xzLnJlZ2lzdGVyYCksIHNvIGRpZmZlcmVudAogKiBzZXNzaW9ucyBzZWUgZGlmZmVyZW50IE1DUCB0b29sIHNldHMuCiAqCiAqIENvbm5lY3Rpb24gbW9kZWw6IG9uZSBzaGFyZWQgU2VydmVyQ29ubmVjdGlvbiBwZXIgc2VydmVyIGlkIChpbmRlcGVuZGVudCBvZgogKiBob3cgbWFueSBzZXNzaW9ucyB1c2UgaXQpOyBvbmx5IHRoZSB0b29sIHJlZ2lzdHJhdGlvbnMgYXJlIHBlci1hZ2VudC4KICogQSBzZXJ2ZXIgd2l0aCBubyBsaXZlIHNlc3Npb24gYXR0YWNoZWQgaXMgc3RpbGwgY29ubmVjdGVkIHdoZW4gZW5hYmxlZCDigJQKICogdGhlIGNvbm5lY3Rpb24gaXMgc3RhcnRlZCBvbiBmaXJzdCB1c2UgYW5kIGtlcHQgd2FybSwgbWF0Y2hpbmcgdGhlCiAqICJlbmFibGVkIHNlcnZlcnMgYXJlIGF2YWlsYWJsZSIgbWVudGFsIG1vZGVsOyBzZXNzaW9ucyBwaWNrIHRoZSBzdWJzZXQuCiAqLwovKioKICogU3RydWN0dXJhbCBhZ2VudCBmYWNlIHRoZSBlbmdpbmUgbmVlZHMg4oCUIGRlbGliZXJhdGVseSBOT1QgdGhlIGRzaC1hZ2VudAogKiBBZ2VudCB0eXBlOiBpbXBvcnRpbmcgJ0BkZWVwc2Vlay1haS9kc2gtYWdlbnQnIChvciB0aGUgZHNoLXNlc3Npb24gUk9PVAogKiBlbnRyeSkgcHVsbHMgdGhlIGhvc3Qtc2lkZSBjdHguc2Vzc2lvbnM6IFNlc3Npb25TdG9yZSBhdWdtZW50YXRpb24gaW50byB0aGUKICogc2FtZSB0eXBlY2hlY2sgcHJvZ3JhbSBhcyB0aGUgY2xpZW50IHJ1bnRpbWUncyBjdHguc2Vzc2lvbnM6IElTZXNzaW9ucywKICogYSBUUzI3MTcgY29uZmxpY3QgdGhhdCBza2lwTGliQ2hlY2sgc2lsZW5jZXMgYnkgZHJvcHBpbmcgZXZlcnkgb3RoZXIKICogYXVnbWVudGF0aW9uIChzZXR0aW5ncy5zZWN0aW9uIHNsb3RzLCB1c2VTZXNzaW9ucywgLi4uKS4gVGhlIGVuZ2luZSBvbmx5CiAqIHRvdWNoZXMgYWdlbnQuaWQgYW5kIGFnZW50LmN0eC50b29scy5yZWdpc3Rlciwgc28gYSBzdHJ1Y3R1cmFsIHR5cGUga2VlcHMKICogdGhlIGhvc3QgcHJvZ3JhbSBmcmVlIG9mIHRoZSBjb2xsaXNpb24uCiAqLwpleHBvcnQgaW50ZXJmYWNlIEFnZW50TGlrZSB7CiAgICBpZDogc3RyaW5nOwogICAgY3R4OiB7CiAgICAgICAgdG9vbHM6IHsKICAgICAgICAgICAgcmVnaXN0ZXIoZGVmaW5pdGlvbjogdW5rbm93bik6ICgpID0+IHZvaWQ7CiAgICAgICAgfTsKICAgIH07Cn0KLyoqIFRoZSBob3N0IGNvbnRleHQgdGhlIGVuZ2luZSBuZWVkcyAod2ViU2VydmVyL3Rvb2xzIGFyZSByZWdpc3RlcmVkIGJ5IHRoZQogKiBwbHVnaW4gZW50cnk7IHRoZSBlbmdpbmUgcmVhZHMgYWdlbnRzICsgbG9nZ2VyIG9ubHkpLiAnYWdlbnRzJyBpcyBvcHRpb25hbAogKiBieSBjb250cmFjdDogd2hlbiB0aGUgcGx1Z2luIGRpZCBub3QgaW5qZWN0IGl0LCBhZ2VudCBsb29rdXBzIGRlZ3JhZGUgdG8KICogdW5kZWZpbmVkIGluc3RlYWQgb2YgdGhyb3dpbmcgaW5zaWRlIGNvbm5lY3Rpb24vcm91dGUgcGF0aHMuICovCmV4cG9ydCBpbnRlcmZhY2UgRW5naW5lQ29udGV4dCB7CiAgICBhZ2VudHM/OiB7CiAgICAgICAgZ2V0KGlkOiBzdHJpbmcpOiBBZ2VudExpa2UgfCB1bmRlZmluZWQ7CiAgICB9OwogICAgbG9nZ2VyOiB7CiAgICAgICAgd2FybihtZXNzYWdlOiBzdHJpbmcpOiB2b2lkOwogICAgICAgIGVycm9yKG1lc3NhZ2U6IHN0cmluZyk6IHZvaWQ7CiAgICAgICAgaW5mbz8obWVzc2FnZTogc3RyaW5nKTogdm9pZDsKICAgIH07Cn0KaW1wb3J0IHR5cGUgeyBNY3BTZXJ2ZXJTdW1tYXJ5LCBUZXN0UmVzdWx0IH0gZnJvbSAnLi9wcm90b2NvbC50cyc7CmltcG9ydCB0eXBlIHsgTWNwU2VydmVyU3RvcmUgfSBmcm9tICcuL3N0b3JlLnRzJzsKaW1wb3J0IHR5cGUgeyBNY3BPQXV0aFNlcnZpY2UgfSBmcm9tICcuL29hdXRoLnRzJzsKLyoqIFRoZSBlbmdpbmUuIE93bnMgY29ubmVjdGlvbnMgYW5kIHBlci1zZXNzaW9uIHJlZ2lzdHJhdGlvbnMuICovCmV4cG9ydCBkZWNsYXJlIGNsYXNzIE1jcEVuZ2luZSB7CiAgICByZWFkb25seSBzdG9yZTogTWNwU2VydmVyU3RvcmU7CiAgICBwcml2YXRlIHJlYWRvbmx5IGN0eDsKICAgIHByaXZhdGUgcmVhZG9ubHkgY29ubmVjdGlvbnM7CiAgICAvKiogc2Vzc2lvbklkIC0+IHNlcnZlcklkIC0+IHRvb2wgcmVnaXN0cmF0aW9uIGRpc3Bvc2Vycy4gKi8KICAgIHByaXZhdGUgcmVhZG9ubHkgcmVnaXN0cmF0aW9uczsKICAgIHByaXZhdGUgZGlzcG9zZWQ7CiAgICAvKioKICAgICAqIEBwYXJhbSBzdG9yZSAtIHRoZSBzZXJ2ZXIgY29uZmlnIHN0b3JlLgogICAgICogQHBhcmFtIGN0eCAtIGhvc3QgY29udGV4dCBjYXJyeWluZyBhZ2VudHMvbG9nZ2VyLgogICAgICovCiAgICBwcml2YXRlIHJlYWRvbmx5IG9hdXRoOwogICAgY29uc3RydWN0b3Ioc3RvcmU6IE1jcFNlcnZlclN0b3JlLCBjdHg6IEVuZ2luZUNvbnRleHQsIG9hdXRoPzogTWNwT0F1dGhTZXJ2aWNlKTsKICAgIC8qKgogICAgICogUmVjb25jaWxlIHRoZSBzdG9yZSBhZ2FpbnN0IGxpdmUgY29ubmVjdGlvbnM6IHN0YXJ0IG5ld2x5IGVuYWJsZWQKICAgICAqIHNlcnZlcnMsIHJlY29uZmlndXJlIGNoYW5nZWQgdHJhbnNwb3J0cywgZGlzcG9zZSBkaXNhYmxlZC9kZWxldGVkIG9uZXMuCiAgICAgKi8KICAgIHJlc3luYygpOiB2b2lkOwogICAgLyoqCiAgICAgKiBSZXN0YXJ0IG9uZSBzZXJ2ZXIncyBjb25uZWN0aW9uIChhdXRob3JpemF0aW9uIGp1c3QgY29tcGxldGVkKTogdGVhcgogICAgICogZG93biB0aGUgb2xkIGdlbmVyYXRpb24gKHdoaWNoIG1heSBoYXZlIGdpdmVuIHVwIHJlY29ubmVjdGluZyB3aGlsZQogICAgICogdW5hdXRoZW50aWNhdGVkKSBhbmQgc3RhcnQgYSBmcmVzaCBvbmUgd2l0aCB0aGUgbm93LXZhbGlkIHRva2VuLgogICAgICovCiAgICByZXN0YXJ0U2VydmVyKHNlcnZlcklkOiBzdHJpbmcpOiB2b2lkOwogICAgLyoqIFN1bW1hcnkgcHJvamVjdGlvbiBvZiBldmVyeSBjb25maWd1cmVkIHNlcnZlciAoc3RhdHVzIGZyb20gdGhlIGVuZ2luZSkuICovCiAgICBsaXN0U3VtbWFyaWVzKCk6IE1jcFNlcnZlclN1bW1hcnlbXTsKICAgIC8qKiBPbmUtc2hvdCBjb25uZWN0aW9uIHByb2JlIGZvciBvbmUgc2VydmVyIChubyBsYXN0aW5nIGNvbm5lY3Rpb24pLiAqLwogICAgdGVzdChpZDogc3RyaW5nKTogUHJvbWlzZTxUZXN0UmVzdWx0PjsKICAgIC8qKgogICAgICogQXR0YWNoIGEgbGl2ZSBhZ2VudDogcmVnaXN0ZXIgdGhlIHRvb2xzIG9mIGV2ZXJ5IHNlcnZlciBzZWxlY3RlZCBmb3IgaXRzCiAgICAgKiBzZXNzaW9uLCBzY29wZWQgdG8gdGhlIGFnZW50LiBUaGUgc2VsZWN0aW9uIGRlZmF1bHRzIHRvIGFsbCBlbmFibGVkCiAgICAgKiBzZXJ2ZXJzIHdoZW4gdGhlIHNlc3Npb24gaGFzIG5vIHN0b3JlZCBzZWxlY3Rpb24uCiAgICAgKi8KICAgIGF0dGFjaEFnZW50KGFnZW50OiBBZ2VudExpa2UpOiB2b2lkOwogICAgLyoqIERldGFjaCBhIGxpdmUgYWdlbnQ6IGRpc3Bvc2UgZXZlcnkgc2NvcGVkIHJlZ2lzdHJhdGlvbi4gKi8KICAgIGRldGFjaEFnZW50KGFnZW50OiBBZ2VudExpa2UpOiB2b2lkOwogICAgLyoqIFJlLWp1ZGdlIG9uZSBzZXNzaW9uJ3MgcmVnaXN0cmF0aW9ucyAoc2VsZWN0aW9uIGNoYW5nZWQgb3Igc2VydmVyIHNldCBjaGFuZ2VkKS4gKi8KICAgIHJlc3luY1Nlc3Npb24oc2Vzc2lvbklkOiBzdHJpbmcpOiB2b2lkOwogICAgLyoqIFJlLWp1ZGdlIGV2ZXJ5IGxpdmUgc2Vzc2lvbiAoc2VydmVyIGVuYWJsZWQvZGlzYWJsZWQvY3JlYXRlZC9kZWxldGVkKS4gKi8KICAgIHJlc3luY0FsbFNlc3Npb25zKCk6IHZvaWQ7CiAgICAvKiogUGVyc2lzdCBhIHNlc3Npb24gc2VsZWN0aW9uIGFuZCByZS1yZWdpc3RlciB0aGF0IHNlc3Npb24ncyB0b29scy4gKi8KICAgIHNldFNlc3Npb25TZWxlY3Rpb24oc2Vzc2lvbklkOiBzdHJpbmcsIHNlcnZlcklkczogc3RyaW5nW10pOiB2b2lkOwogICAgLyoqIENsZWFyIGEgc2Vzc2lvbiBzZWxlY3Rpb24gKGZhbGxzIGJhY2sgdG8gYWxsIGVuYWJsZWQgc2VydmVycykuICovCiAgICBjbGVhclNlc3Npb25TZWxlY3Rpb24oc2Vzc2lvbklkOiBzdHJpbmcpOiB2b2lkOwogICAgLyoqIFRoZSBzZXJ2ZXIgaWRzIGEgc2Vzc2lvbiBjdXJyZW50bHkgY29ubmVjdHMgKHN0b3JlZCBzZWxlY3Rpb24gb3IgZGVmYXVsdCkuICovCiAgICBzZXNzaW9uU2VydmVySWRzKHNlc3Npb25JZDogc3RyaW5nKTogc3RyaW5nW107CiAgICAvKiogU3RhcnQgYSBjb25uZWN0aW9uIGZvciBvbmUgZW50cnkgYW5kIHdpcmUgaXRzIGNhbGxiYWNrcy4gKi8KICAgIHByaXZhdGUgc3RhcnRDb25uZWN0aW9uOwogICAgLyoqIFRoZSB3YW50ZWQgc2VydmVyIGlkcyBmb3Igb25lIHNlc3Npb24gKHNlbGVjdGlvbiBvciBhbGwgZW5hYmxlZCkuICovCiAgICBwcml2YXRlIHdhbnRlZFNlcnZlcnM7CiAgICAvKiogUmVnaXN0ZXIgKG9yIHJlLXJlZ2lzdGVyKSBvbmUgc2VydmVyJ3MgdG9vbHMgc2NvcGVkIHRvIG9uZSBzZXNzaW9uJ3MgYWdlbnQuICovCiAgICBwcml2YXRlIHJlZ2lzdGVyU2VydmVyRm9yU2Vzc2lvbjsKICAgIC8qKiBSZXNvbHZlIGEgc2Vzc2lvbiBpZCB0byBpdHMgbGl2ZSBhZ2VudCAodW5kZWZpbmVkIHdoZW4gYWdlbnRzIGlzIG5vdAogICAgICogaW5qZWN0ZWQgb3IgdGhlIHNlc3Npb24gaGFzIG5vIGxpdmUgYWdlbnQpLiBOZXZlciB0aHJvd3MuICovCiAgICBwcml2YXRlIGFnZW50T2Y7CiAgICAvKiogQ2xvc2UgZXZlcnkgY29ubmVjdGlvbiBhbmQgZHJvcCBldmVyeSByZWdpc3RyYXRpb24uICovCiAgICBkaXNwb3NlKCk6IHZvaWQ7Cn0K
+/**
+ * The MCP engine facade: reconciles the server store against live
+ * connections, and registers each session's selected servers' tools SCOPED to
+ * that session's agent (via `agent.ctx.tools.register`), so different
+ * sessions see different MCP tool sets.
+ *
+ * Connection model: one shared ServerConnection per server id (independent of
+ * how many sessions use it); only the tool registrations are per-agent.
+ * A server with no live session attached is still connected when enabled —
+ * the connection is started on first use and kept warm, matching the
+ * "enabled servers are available" mental model; sessions pick the subset.
+ */
+/**
+ * Structural agent face the engine needs — deliberately NOT the dsh-agent
+ * Agent type: importing '@deepseek-ai/dsh-agent' (or the dsh-session ROOT
+ * entry) pulls the host-side ctx.sessions: SessionStore augmentation into the
+ * same typecheck program as the client runtime's ctx.sessions: ISessions,
+ * a TS2717 conflict that skipLibCheck silences by dropping every other
+ * augmentation (settings.section slots, useSessions, ...). The engine only
+ * touches agent.id and agent.ctx.tools.register, so a structural type keeps
+ * the host program free of the collision.
+ */
+export interface AgentLike {
+    id: string;
+    ctx: {
+        tools: {
+            register(definition: unknown): () => void;
+        };
+    };
+}
+/** The host context the engine needs (webServer/tools are registered by the
+ * plugin entry; the engine reads agents + logger only). 'agents' is optional
+ * by contract: when the plugin did not inject it, agent lookups degrade to
+ * undefined instead of throwing inside connection/route paths. */
+export interface EngineContext {
+    agents?: {
+        get(id: string): AgentLike | undefined;
+    };
+    logger: {
+        warn(message: string): void;
+        error(message: string): void;
+        info?(message: string): void;
+    };
+}
+import type { McpServerSummary, TestResult } from './protocol.ts';
+import type { McpServerStore } from './store.ts';
+import type { McpOAuthService } from './oauth.ts';
+/** The engine. Owns connections and per-session registrations. */
+export declare class McpEngine {
+    readonly store: McpServerStore;
+    private readonly ctx;
+    private readonly connections;
+    /** sessionId -> serverId -> tool registration disposers. */
+    private readonly registrations;
+    private disposed;
+    /**
+     * @param store - the server config store.
+     * @param ctx - host context carrying agents/logger.
+     */
+    private readonly oauth;
+    constructor(store: McpServerStore, ctx: EngineContext, oauth?: McpOAuthService);
+    /**
+     * Reconcile the store against live connections: start newly enabled
+     * servers, reconfigure changed transports, dispose disabled/deleted ones.
+     */
+    resync(): void;
+    /**
+     * Restart one server's connection (authorization just completed): tear
+     * down the old generation (which may have given up reconnecting while
+     * unauthenticated) and start a fresh one with the now-valid token.
+     */
+    restartServer(serverId: string): void;
+    /** Summary projection of every configured server (status from the engine). */
+    listSummaries(): McpServerSummary[];
+    /** One-shot connection probe for one server (no lasting connection). */
+    test(id: string): Promise<TestResult>;
+    /**
+     * Attach a live agent: register the tools of every server selected for its
+     * session, scoped to the agent. The selection defaults to all enabled
+     * servers when the session has no stored selection.
+     */
+    attachAgent(agent: AgentLike): void;
+    /** Detach a live agent: dispose every scoped registration. */
+    detachAgent(agent: AgentLike): void;
+    /** Re-judge one session's registrations (selection changed or server set changed). */
+    resyncSession(sessionId: string): void;
+    /** Re-judge every live session (server enabled/disabled/created/deleted). */
+    resyncAllSessions(): void;
+    /** Persist a session selection and re-register that session's tools. */
+    setSessionSelection(sessionId: string, serverIds: string[]): void;
+    /** Clear a session selection (falls back to all enabled servers). */
+    clearSessionSelection(sessionId: string): void;
+    /** The server ids a session currently connects (stored selection or default). */
+    sessionServerIds(sessionId: string): string[];
+    /** Start a connection for one entry and wire its callbacks. */
+    private startConnection;
+    /** The wanted server ids for one session (selection or all enabled). */
+    private wantedServers;
+    /** Register (or re-register) one server's tools scoped to one session's agent. */
+    private registerServerForSession;
+    /** Resolve a session id to its live agent (undefined when agents is not
+     * injected or the session has no live agent). Never throws. */
+    private agentOf;
+    /** Close every connection and drop every registration. */
+    dispose(): void;
+}

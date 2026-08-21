@@ -1,1 +1,439 @@
-LyoqCiAqIFNlcnZlciBjcmVhdGUvZWRpdCBkaWFsb2cuCiAqCiAqIC0g6KGo5Y2VIChmb3JtKTogZmllbGQtYnktZmllbGQgc3RkaW8gLyBTdHJlYW1hYmxlIEhUVFAgY29uZmlndXJhdGlvbi4gT24KICogICBFRElUIHRoZSBmb3JtIGZldGNoZXMgdGhlIHNlcnZlcidzIEZVTEwgc3RvcmVkIGVudHJ5IGZpcnN0LCBzbyB0aGUgc2F2ZWQKICogICBhcmdzIC8gZW52IC8gY3dkIC8gaGVhZGVycyBhcmUgcHJlZmlsbGVkIOKAlCBzYXZpbmcgbmV2ZXIgd2lwZXMgYSB2YWx1ZQogKiAgIHRoZSB1c2VyIGNhbm5vdCBzZWUgKHRoZSBvcmlnaW5hbCBidWc6IGJsYW5rIGVudiB3aXBlZCB0aGUgQVBJIGtleSBhbmQKICogICBicm9rZSB0aGUgc2VydmVyKS4KICogLSDku44gSlNPTiDmt7vliqAgKGNyZWF0ZSBvbmx5KTogcGFzdGUgb25lIHNlcnZlciBvYmplY3Qgb3IgYW4gYXJyYXkgYW5kCiAqICAgY3JlYXRlIGluIGJ1bGsuCiAqIC0g5p+l55yLIEpTT04gKGVkaXQgb25seSk6IHJlYWQtb25seSB2aWV3IG9mIHRoZSBzdG9yZWQgY29uZmlnIChzZWNyZXRzCiAqICAgaW5jbHVkZWQpIHdpdGggYSBjb3B5IGJ1dHRvbi4KICovCmltcG9ydCB7IHVzZUNhbGxiYWNrLCB1c2VFZmZlY3QsIHVzZVN0YXRlIH0gZnJvbSAncmVhY3QnCmltcG9ydCB0eXBlIHsgTWNwQXBpIH0gZnJvbSAnLi4vYXBpLnRzJwppbXBvcnQgdHlwZSB7IE1jcFNlcnZlckVudHJ5LCBNY3BTZXJ2ZXJQYXlsb2FkLCBNY3BTZXJ2ZXJTdW1tYXJ5IH0gZnJvbSAnLi4vLi4vcHJvdG9jb2wudHMnCmltcG9ydCB7IGVycm9yTWVzc2FnZSwgdHQgfSBmcm9tICcuL2hlbHBlcnMudHMnCmltcG9ydCBjc3MgZnJvbSAnLi9wYW5lbC5tb2R1bGUuY3NzJwoKLyoqIERpYWxvZyBpbnZvY2F0aW9uIHN0YXRlLiAqLwpleHBvcnQgdHlwZSBTZXJ2ZXJEaWFsb2dTdGF0ZSA9IHsgbW9kZTogJ2NyZWF0ZScgfSB8IHsgbW9kZTogJ2VkaXQnOyBzZXJ2ZXI6IE1jcFNlcnZlclN1bW1hcnkgfQoKLyoqIFNlcnZlckZvcm1EaWFsb2cgcHJvcHMuICovCmV4cG9ydCBpbnRlcmZhY2UgU2VydmVyRm9ybURpYWxvZ1Byb3BzIHsKICBhcGk6IE1jcEFwaQogIHN0YXRlOiBTZXJ2ZXJEaWFsb2dTdGF0ZQogIG9uQ2xvc2U6ICgpID0+IHZvaWQKICBvblNhdmVkOiAoKSA9PiB2b2lkCiAgb25FcnJvcjogKG1lc3NhZ2U6IHN0cmluZykgPT4gdm9pZAp9CgovKiogSW5wdXQgbW9kZTogZm9ybSAvIGNyZWF0ZS1mcm9tLUpTT04gLyByZWFkLW9ubHkgSlNPTiB2aWV3LiAqLwp0eXBlIElucHV0TW9kZSA9ICdmb3JtJyB8ICdqc29uJyB8ICd2aWV3JwoKLyoqIFBhcnNlICJLRVk9VkFMVUUiIGxpbmVzIGludG8gYSByZWNvcmQgKGludmFsaWQgbGluZXMgYXJlIGRyb3BwZWQpLiAqLwpmdW5jdGlvbiBwYXJzZVBhaXJzKGxpbmVzOiBzdHJpbmcsIHNlcGFyYXRvcjogUmVnRXhwKTogUmVjb3JkPHN0cmluZywgc3RyaW5nPiB7CiAgY29uc3QgcmVjb3JkOiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+ID0ge30KICBmb3IgKGNvbnN0IHJhdyBvZiBsaW5lcy5zcGxpdCgvXHI/XG4vKSkgewogICAgY29uc3QgbGluZSA9IHJhdy50cmltKCkKICAgIGlmIChsaW5lID09PSAnJykgY29udGludWUKICAgIGNvbnN0IGluZGV4ID0gbGluZS5zZWFyY2goc2VwYXJhdG9yKQogICAgaWYgKGluZGV4IDwgMCkgY29udGludWUKICAgIGNvbnN0IGtleSA9IGxpbmUuc2xpY2UoMCwgaW5kZXgpLnRyaW0oKQogICAgY29uc3QgdmFsdWUgPSBsaW5lLnNsaWNlKGluZGV4ICsgMSkudHJpbSgpCiAgICBpZiAoa2V5ID09PSAnJykgY29udGludWUKICAgIHJlY29yZFtrZXldID0gdmFsdWUKICB9CiAgcmV0dXJuIHJlY29yZAp9CgovKiogIktFWTogVkFMVUUiIGxpbmVzIGZyb20gYSBoZWFkZXIgcmVjb3JkLiAqLwpmdW5jdGlvbiBoZWFkZXJzVG9MaW5lcyhyZWNvcmQ6IFJlY29yZDxzdHJpbmcsIHN0cmluZz4gfCB1bmRlZmluZWQpOiBzdHJpbmcgewogIGlmIChyZWNvcmQgPT09IHVuZGVmaW5lZCkgcmV0dXJuICcnCiAgcmV0dXJuIE9iamVjdC5lbnRyaWVzKHJlY29yZCkubWFwKChba2V5LCB2YWx1ZV0pID0+IGAke2tleX06ICR7dmFsdWV9YCkuam9pbignXG4nKQp9CgovKiogIktFWT1WQUxVRSIgbGluZXMgZnJvbSBhbiBlbnYgcmVjb3JkLiAqLwpmdW5jdGlvbiBlbnZUb0xpbmVzKHJlY29yZDogUmVjb3JkPHN0cmluZywgc3RyaW5nPiB8IHVuZGVmaW5lZCk6IHN0cmluZyB7CiAgaWYgKHJlY29yZCA9PT0gdW5kZWZpbmVkKSByZXR1cm4gJycKICByZXR1cm4gT2JqZWN0LmVudHJpZXMocmVjb3JkKS5tYXAoKFtrZXksIHZhbHVlXSkgPT4gYCR7a2V5fT0ke3ZhbHVlfWApLmpvaW4oJ1xuJykKfQoKLyoqIFRoZSBhZGQvZWRpdCBkaWFsb2cuICovCmV4cG9ydCBmdW5jdGlvbiBTZXJ2ZXJGb3JtRGlhbG9nKHsgYXBpLCBzdGF0ZSwgb25DbG9zZSwgb25TYXZlZCwgb25FcnJvciB9OiBTZXJ2ZXJGb3JtRGlhbG9nUHJvcHMpIHsKICBjb25zdCBlZGl0aW5nID0gc3RhdGUubW9kZSA9PT0gJ2VkaXQnID8gc3RhdGUuc2VydmVyIDogdW5kZWZpbmVkCiAgY29uc3QgW2lucHV0TW9kZSwgc2V0SW5wdXRNb2RlXSA9IHVzZVN0YXRlPElucHV0TW9kZT4oJ2Zvcm0nKQogIC8vIFRoZSBmdWxsIHN0b3JlZCBlbnRyeSBmb3IgZWRpdCBwcmVmaWxsICsgSlNPTiB2aWV3LgogIGNvbnN0IFtkZXRhaWwsIHNldERldGFpbF0gPSB1c2VTdGF0ZTxNY3BTZXJ2ZXJFbnRyeSB8IG51bGw+KG51bGwpCiAgY29uc3QgW2RldGFpbEVycm9yLCBzZXREZXRhaWxFcnJvcl0gPSB1c2VTdGF0ZTxzdHJpbmcgfCBudWxsPihudWxsKQoKICBjb25zdCBbaWQsIHNldElkXSA9IHVzZVN0YXRlKGVkaXRpbmc/LmlkID8/ICcnKQogIGNvbnN0IFtuYW1lLCBzZXROYW1lXSA9IHVzZVN0YXRlKGVkaXRpbmc/Lm5hbWUgPz8gJycpCiAgY29uc3QgW3RyYW5zcG9ydFR5cGUsIHNldFRyYW5zcG9ydFR5cGVdID0gdXNlU3RhdGU8J3N0ZGlvJyB8ICdzdHJlYW1hYmxlLWh0dHAnIHwgJ3NzZSc+KGVkaXRpbmc/LnRyYW5zcG9ydFR5cGUgPz8gJ3N0ZGlvJykKICBjb25zdCBbY29tbWFuZCwgc2V0Q29tbWFuZF0gPSB1c2VTdGF0ZShlZGl0aW5nPy50cmFuc3BvcnREZXRhaWwuY29tbWFuZCA/PyAnJykKICBjb25zdCBbYXJnc1RleHQsIHNldEFyZ3NUZXh0XSA9IHVzZVN0YXRlKCcnKQogIGNvbnN0IFtlbnZUZXh0LCBzZXRFbnZUZXh0XSA9IHVzZVN0YXRlKCcnKQogIGNvbnN0IFtjd2QsIHNldEN3ZF0gPSB1c2VTdGF0ZSgnJykKICBjb25zdCBbdXJsLCBzZXRVcmxdID0gdXNlU3RhdGUoZWRpdGluZz8udHJhbnNwb3J0RGV0YWlsLnVybCA/PyAnJykKICBjb25zdCBbaGVhZGVyc1RleHQsIHNldEhlYWRlcnNUZXh0XSA9IHVzZVN0YXRlKCcnKQogIGNvbnN0IFt0aW1lb3V0LCBzZXRUaW1lb3V0TXNdID0gdXNlU3RhdGUoZWRpdGluZz8udG9vbENhbGxUaW1lb3V0TXMgPz8gNjAwMDApCiAgY29uc3QgW29hdXRoRW5hYmxlZCwgc2V0T2F1dGhFbmFibGVkXSA9IHVzZVN0YXRlKGZhbHNlKQogIGNvbnN0IFtqc29uVGV4dCwgc2V0SnNvblRleHRdID0gdXNlU3RhdGUoJycpCiAgY29uc3QgW3NhdmluZywgc2V0U2F2aW5nXSA9IHVzZVN0YXRlKGZhbHNlKQogIGNvbnN0IFtjb3BpZWQsIHNldENvcGllZF0gPSB1c2VTdGF0ZShmYWxzZSkKCiAgLy8gRWRpdDogZmV0Y2ggdGhlIEZVTEwgc3RvcmVkIGVudHJ5IHNvIGFyZ3MvZW52L2N3ZC9oZWFkZXJzIHByZWZpbGwgZnJvbSB0aGUKICAvLyBzYXZlZCB2YWx1ZXMgKG5ldmVyIGJsYW5rIOKAlCB0aGUgb3JpZ2luYWwgZGF0YS1sb3NzIGJ1ZykgYW5kIHRoZSBKU09OIHZpZXcKICAvLyBzaG93cyB0aGUgcmVhbCBjb25maWcuCiAgY29uc3QgbG9hZERldGFpbCA9IHVzZUNhbGxiYWNrKGFzeW5jICgpOiBQcm9taXNlPHZvaWQ+ID0+IHsKICAgIGlmIChlZGl0aW5nID09PSB1bmRlZmluZWQpIHJldHVybgogICAgdHJ5IHsKICAgICAgY29uc3QgZW50cnkgPSBhd2FpdCBhcGkuZ2V0U2VydmVyRGV0YWlsKGVkaXRpbmcuaWQpCiAgICAgIHNldERldGFpbChlbnRyeSkKICAgICAgc2V0RGV0YWlsRXJyb3IobnVsbCkKICAgICAgc2V0Q29tbWFuZChlbnRyeS50cmFuc3BvcnQudHlwZSA9PT0gJ3N0ZGlvJyA/IGVudHJ5LnRyYW5zcG9ydC5jb21tYW5kIDogY29tbWFuZCkKICAgICAgaWYgKGVudHJ5LnRyYW5zcG9ydC50eXBlID09PSAnc3RkaW8nKSB7CiAgICAgICAgc2V0QXJnc1RleHQoZW50cnkudHJhbnNwb3J0LmFyZ3Muam9pbignXG4nKSkKICAgICAgICBzZXRFbnZUZXh0KGVudlRvTGluZXMoZW50cnkudHJhbnNwb3J0LmVudikpCiAgICAgICAgc2V0Q3dkKGVudHJ5LnRyYW5zcG9ydC5jd2QpCiAgICAgIH0gZWxzZSB7CiAgICAgICAgc2V0VXJsKGVudHJ5LnRyYW5zcG9ydC51cmwpCiAgICAgICAgc2V0SGVhZGVyc1RleHQoaGVhZGVyc1RvTGluZXMoZW50cnkudHJhbnNwb3J0LmhlYWRlcnMpKQogICAgICB9CiAgICAgIHNldE9hdXRoRW5hYmxlZChlbnRyeS5vYXV0aD8uZW5hYmxlZCA/PyBmYWxzZSkKICAgIH0gY2F0Y2ggKGNhdXNlKSB7CiAgICAgIHNldERldGFpbEVycm9yKGVycm9yTWVzc2FnZShjYXVzZSkpCiAgICB9CiAgfSwgW2VkaXRpbmcsIGFwaV0pCgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAoc3RhdGUubW9kZSA9PT0gJ2VkaXQnKSB2b2lkIGxvYWREZXRhaWwoKQogIH0sIFtzdGF0ZS5tb2RlLCBsb2FkRGV0YWlsXSkKCiAgLyoqIE5vcm1hbGl6ZSBhIHBhcnNlZCBKU09OIGl0ZW0gaW50byBhIGNyZWF0ZSBwYXlsb2FkIChvciB0aHJvdykuICovCiAgY29uc3Qgbm9ybWFsaXplSnNvbkl0ZW0gPSAoaXRlbTogdW5rbm93biwgaW5kZXg6IG51bWJlcik6IE1jcFNlcnZlclBheWxvYWQgPT4gewogICAgaWYgKHR5cGVvZiBpdGVtICE9PSAnb2JqZWN0JyB8fCBpdGVtID09PSBudWxsIHx8IEFycmF5LmlzQXJyYXkoaXRlbSkpIHsKICAgICAgdGhyb3cgbmV3IEVycm9yKGDnrKwgJHtpbmRleCArIDF9IOmhueS4jeaYr+WvueixoWApCiAgICB9CiAgICBjb25zdCByZWNvcmQgPSBpdGVtIGFzIFJlY29yZDxzdHJpbmcsIHVua25vd24+CiAgICBjb25zdCBwYXlsb2FkOiBNY3BTZXJ2ZXJQYXlsb2FkID0ge30KICAgIGlmIChyZWNvcmQuaWQgIT09IHVuZGVmaW5lZCkgcGF5bG9hZC5pZCA9IFN0cmluZyhyZWNvcmQuaWQpCiAgICBpZiAocmVjb3JkLm5hbWUgIT09IHVuZGVmaW5lZCkgcGF5bG9hZC5uYW1lID0gU3RyaW5nKHJlY29yZC5uYW1lKQogICAgaWYgKHJlY29yZC5lbmFibGVkICE9PSB1bmRlZmluZWQpIHBheWxvYWQuZW5hYmxlZCA9IEJvb2xlYW4ocmVjb3JkLmVuYWJsZWQpCiAgICBpZiAocmVjb3JkLnRvb2xDYWxsVGltZW91dE1zICE9PSB1bmRlZmluZWQpIHBheWxvYWQudG9vbENhbGxUaW1lb3V0TXMgPSBOdW1iZXIocmVjb3JkLnRvb2xDYWxsVGltZW91dE1zKQogICAgcGF5bG9hZC50cmFuc3BvcnQgPSByZWNvcmQudHJhbnNwb3J0IGFzIE1jcFNlcnZlclBheWxvYWRbJ3RyYW5zcG9ydCddCiAgICByZXR1cm4gcGF5bG9hZAogIH0KCiAgY29uc3Qgc2F2ZUZyb21Gb3JtID0gYXN5bmMgKCk6IFByb21pc2U8dm9pZD4gPT4gewogICAgaWYgKGlkLnRyaW0oKSA9PT0gJycgfHwgbmFtZS50cmltKCkgPT09ICcnKSB7CiAgICAgIG9uRXJyb3IodHQoJ2Zvcm0ucmVxdWlyZWQnKSkKICAgICAgcmV0dXJuCiAgICB9CiAgICBpZiAoIS9eW0EtWmEtejAtOV8tXXsxLDMyfSQvLnRlc3QoaWQudHJpbSgpKSkgewogICAgICBvbkVycm9yKHR0KCdmb3JtLmlkSW52YWxpZCcpKQogICAgICByZXR1cm4KICAgIH0KICAgIGNvbnN0IHBheWxvYWQ6IE1jcFNlcnZlclBheWxvYWQgPSB7CiAgICAgIG5hbWU6IG5hbWUudHJpbSgpLAogICAgICB0b29sQ2FsbFRpbWVvdXRNczogTnVtYmVyKHRpbWVvdXQpIHx8IDYwMDAwLAogICAgfQogICAgaWYgKHRyYW5zcG9ydFR5cGUgPT09ICdzdGRpbycpIHsKICAgICAgaWYgKGNvbW1hbmQudHJpbSgpID09PSAnJykgewogICAgICAgIG9uRXJyb3IodHQoJ2Zvcm0ucmVxdWlyZWQnKSkKICAgICAgICByZXR1cm4KICAgICAgfQogICAgICBwYXlsb2FkLnRyYW5zcG9ydCA9IHsKICAgICAgICB0eXBlOiAnc3RkaW8nLAogICAgICAgIGNvbW1hbmQ6IGNvbW1hbmQudHJpbSgpLAogICAgICAgIGFyZ3M6IGFyZ3NUZXh0LnNwbGl0KC9ccj9cbi8pLm1hcChsaW5lID0+IGxpbmUudHJpbSgpKS5maWx0ZXIobGluZSA9PiBsaW5lICE9PSAnJyksCiAgICAgICAgZW52OiBwYXJzZVBhaXJzKGVudlRleHQsIC89LyksCiAgICAgICAgY3dkOiBjd2QudHJpbSgpLAogICAgICB9CiAgICB9IGVsc2UgewogICAgICBpZiAodXJsLnRyaW0oKSA9PT0gJycpIHsKICAgICAgICBvbkVycm9yKHR0KCdmb3JtLnJlcXVpcmVkJykpCiAgICAgICAgcmV0dXJuCiAgICAgIH0KICAgICAgbGV0IHBhcnNlZDogVVJMCiAgICAgIHRyeSB7CiAgICAgICAgcGFyc2VkID0gbmV3IFVSTCh1cmwudHJpbSgpKQogICAgICB9IGNhdGNoIHsKICAgICAgICBvbkVycm9yKHR0KCdmb3JtLnVybEludmFsaWQnKSkKICAgICAgICByZXR1cm4KICAgICAgfQogICAgICAvLyBzdHJlYW1hYmxlLWh0dHAgYW5kIHNzZSBzaGFyZSB0aGUgdXJsICsgaGVhZGVycyBzaGFwZTsga2VlcCB0aGUKICAgICAgLy8gU0VMRUNURUQgdHlwZSAodGhlIG9sZCBjb2RlIGhhcmRjb2RlZCAnc3RyZWFtYWJsZS1odHRwJyBoZXJlLCBzbyBhbgogICAgICAvLyBTU0Ugc2VsZWN0aW9uIHNpbGVudGx5IHNhdmVkIGFzIEhUVFApLgogICAgICBwYXlsb2FkLnRyYW5zcG9ydCA9IHsKICAgICAgICB0eXBlOiB0cmFuc3BvcnRUeXBlLAogICAgICAgIHVybDogcGFyc2VkLnRvU3RyaW5nKCksCiAgICAgICAgaGVhZGVyczogcGFyc2VQYWlycyhoZWFkZXJzVGV4dCwgLzovKSwKICAgICAgfQogICAgICBwYXlsb2FkLm9hdXRoID0geyBlbmFibGVkOiBvYXV0aEVuYWJsZWQgfQogICAgfQogICAgaWYgKHN0YXRlLm1vZGUgPT09ICdjcmVhdGUnKSB7CiAgICAgIGF3YWl0IGFwaS5jcmVhdGVTZXJ2ZXIoeyAuLi5wYXlsb2FkLCBpZDogaWQudHJpbSgpIH0pCiAgICB9IGVsc2UgewogICAgICBhd2FpdCBhcGkudXBkYXRlU2VydmVyKGVkaXRpbmchLmlkLCBwYXlsb2FkKQogICAgfQogIH0KCiAgY29uc3Qgc2F2ZUZyb21Kc29uID0gYXN5bmMgKCk6IFByb21pc2U8dm9pZD4gPT4gewogICAgbGV0IHBhcnNlZDogdW5rbm93bgogICAgdHJ5IHsKICAgICAgcGFyc2VkID0gSlNPTi5wYXJzZShqc29uVGV4dCkKICAgIH0gY2F0Y2ggKGNhdXNlKSB7CiAgICAgIG9uRXJyb3IodHQoJ2Zvcm0uanNvbi5pbnZhbGlkJywgeyBlcnJvcjogZXJyb3JNZXNzYWdlKGNhdXNlKSB9KSkKICAgICAgcmV0dXJuCiAgICB9CiAgICBjb25zdCBpdGVtcyA9IEFycmF5LmlzQXJyYXkocGFyc2VkKSA/IHBhcnNlZCA6IFtwYXJzZWRdCiAgICBpZiAoaXRlbXMubGVuZ3RoID09PSAwKSB7CiAgICAgIG9uRXJyb3IodHQoJ2Zvcm0uanNvbi5lbXB0eScpKQogICAgICByZXR1cm4KICAgIH0KICAgIGZvciAoY29uc3QgW2luZGV4LCBpdGVtXSBvZiBpdGVtcy5lbnRyaWVzKCkpIHsKICAgICAgbGV0IHBheWxvYWQ6IE1jcFNlcnZlclBheWxvYWQKICAgICAgdHJ5IHsKICAgICAgICBwYXlsb2FkID0gbm9ybWFsaXplSnNvbkl0ZW0oaXRlbSwgaW5kZXgpCiAgICAgIH0gY2F0Y2ggKGNhdXNlKSB7CiAgICAgICAgb25FcnJvcih0dCgnZm9ybS5qc29uLml0ZW1FcnJvcicsIHsgZXJyb3I6IGVycm9yTWVzc2FnZShjYXVzZSkgfSkpCiAgICAgICAgcmV0dXJuCiAgICAgIH0KICAgICAgYXdhaXQgYXBpLmNyZWF0ZVNlcnZlcihwYXlsb2FkKQogICAgfQogIH0KCiAgY29uc3Qgc2F2ZSA9IGFzeW5jICgpOiBQcm9taXNlPHZvaWQ+ID0+IHsKICAgIHNldFNhdmluZyh0cnVlKQogICAgdHJ5IHsKICAgICAgaWYgKGlucHV0TW9kZSA9PT0gJ2pzb24nKSBhd2FpdCBzYXZlRnJvbUpzb24oKQogICAgICBlbHNlIGF3YWl0IHNhdmVGcm9tRm9ybSgpCiAgICAgIG9uU2F2ZWQoKQogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgb25FcnJvcihlcnJvck1lc3NhZ2UoZXJyb3IpKQogICAgfSBmaW5hbGx5IHsKICAgICAgc2V0U2F2aW5nKGZhbHNlKQogICAgfQogIH0KCiAgY29uc3QgY29weUpzb24gPSBhc3luYyAoKTogUHJvbWlzZTx2b2lkPiA9PiB7CiAgICBpZiAoZGV0YWlsID09PSBudWxsKSByZXR1cm4KICAgIHRyeSB7CiAgICAgIGF3YWl0IG5hdmlnYXRvci5jbGlwYm9hcmQud3JpdGVUZXh0KEpTT04uc3RyaW5naWZ5KGRldGFpbCwgbnVsbCwgMikpCiAgICAgIHNldENvcGllZCh0cnVlKQogICAgICBzZXRUaW1lb3V0KCgpID0+IHsgc2V0Q29waWVkKGZhbHNlKSB9LCAxNTAwKQogICAgfSBjYXRjaCB7CiAgICAgIG9uRXJyb3IodHQoJ2Zvcm0uanNvbi5jb3B5RmFpbGVkJykpCiAgICB9CiAgfQoKICBjb25zdCBqc29uVmlldyA9IGRldGFpbCA9PT0gbnVsbAogICAgPyAoZGV0YWlsRXJyb3IgPz8gdHQoJ2NvbW1vbi5sb2FkaW5nJykpCiAgICA6IEpTT04uc3RyaW5naWZ5KGRldGFpbCwgbnVsbCwgMikKCiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPXtjc3Mub3ZlcmxheX0+CiAgICAgIDxkaXYgY2xhc3NOYW1lPXtjc3MuZGlhbG9nfSByb2xlPSJkaWFsb2ciIGFyaWEtbW9kYWw9InRydWUiPgogICAgICAgIDxoMyBjbGFzc05hbWU9e2Nzcy5kaWFsb2dUaXRsZX0+CiAgICAgICAgICB7c3RhdGUubW9kZSA9PT0gJ2NyZWF0ZScgPyB0dCgnZm9ybS50aXRsZS5jcmVhdGUnKSA6IHR0KCdmb3JtLnRpdGxlLmVkaXQnLCB7IGlkOiBlZGl0aW5nIS5pZCB9KX0KICAgICAgICA8L2gzPgoKICAgICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLm1vZGVTd2l0Y2h9PgogICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgIGNsYXNzTmFtZT17Y3NzLm1vZGVCdXR0b259CiAgICAgICAgICAgIGRhdGEtYWN0aXZlPXtpbnB1dE1vZGUgPT09ICdmb3JtJyA/ICcnIDogdW5kZWZpbmVkfQogICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiB7IHNldElucHV0TW9kZSgnZm9ybScpIH19CiAgICAgICAgICA+CiAgICAgICAgICAgIHt0dCgnZm9ybS5tb2RlLmZvcm0nKX0KICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAge3N0YXRlLm1vZGUgPT09ICdjcmVhdGUnID8gKAogICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAgdHlwZT0iYnV0dG9uIgogICAgICAgICAgICAgIGNsYXNzTmFtZT17Y3NzLm1vZGVCdXR0b259CiAgICAgICAgICAgICAgZGF0YS1hY3RpdmU9e2lucHV0TW9kZSA9PT0gJ2pzb24nID8gJycgOiB1bmRlZmluZWR9CiAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4geyBzZXRJbnB1dE1vZGUoJ2pzb24nKSB9fQogICAgICAgICAgICA+CiAgICAgICAgICAgICAge3R0KCdmb3JtLm1vZGUuanNvbicpfQogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICkgOiAoCiAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgICAgY2xhc3NOYW1lPXtjc3MubW9kZUJ1dHRvbn0KICAgICAgICAgICAgICBkYXRhLWFjdGl2ZT17aW5wdXRNb2RlID09PSAndmlldycgPyAnJyA6IHVuZGVmaW5lZH0KICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiB7IHNldElucHV0TW9kZSgndmlldycpIH19CiAgICAgICAgICAgID4KICAgICAgICAgICAgICB7dHQoJ2Zvcm0ubW9kZS52aWV3SnNvbicpfQogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICl9CiAgICAgICAgPC9kaXY+CgogICAgICAgIHtpbnB1dE1vZGUgPT09ICdqc29uJyA/ICgKICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPXtjc3MuZmllbGR9PgogICAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPXtjc3MuZmllbGRMYWJlbH0+e3R0KCdmb3JtLmpzb24ubGFiZWwnKX08L2xhYmVsPgogICAgICAgICAgICA8dGV4dGFyZWEKICAgICAgICAgICAgICBjbGFzc05hbWU9e2Nzcy50ZXh0YXJlYX0KICAgICAgICAgICAgICByb3dzPXsxMn0KICAgICAgICAgICAgICB2YWx1ZT17anNvblRleHR9CiAgICAgICAgICAgICAgcGxhY2Vob2xkZXI9e3R0KCdmb3JtLmpzb24ucGxhY2Vob2xkZXInKX0KICAgICAgICAgICAgICBvbkNoYW5nZT17ZXZlbnQgPT4geyBzZXRKc29uVGV4dChldmVudC50YXJnZXQudmFsdWUpIH19CiAgICAgICAgICAgIC8+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT17Y3NzLmZpZWxkSGludH0+e3R0KCdmb3JtLmpzb24uaGludCcpfTwvc3Bhbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICkgOiBpbnB1dE1vZGUgPT09ICd2aWV3JyA/ICgKICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPXtjc3MuZmllbGR9PgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLmZpZWxkTGFiZWxSb3d9PgogICAgICAgICAgICAgIDxsYWJlbCBjbGFzc05hbWU9e2Nzcy5maWVsZExhYmVsfT57dHQoJ2Zvcm0uanNvbi52aWV3TGFiZWwnKX08L2xhYmVsPgogICAgICAgICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzc05hbWU9e2Nzcy5saW5rQnV0dG9ufSBkaXNhYmxlZD17ZGV0YWlsID09PSBudWxsfSBvbkNsaWNrPXsoKSA9PiB7IHZvaWQgY29weUpzb24oKSB9fT4KICAgICAgICAgICAgICAgIHtjb3BpZWQgPyB0dCgnZm9ybS5qc29uLmNvcGllZCcpIDogdHQoJ2Zvcm0uanNvbi5jb3B5Jyl9CiAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8dGV4dGFyZWEgY2xhc3NOYW1lPXtjc3MudGV4dGFyZWF9IHJvd3M9ezE0fSByZWFkT25seSB2YWx1ZT17anNvblZpZXd9IC8+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT17Y3NzLmZpZWxkSGludH0+e3R0KCdmb3JtLmpzb24udmlld0hpbnQnKX08L3NwYW4+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICApIDogKAogICAgICAgICAgPD4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5maWVsZH0+CiAgICAgICAgICAgICAgPGxhYmVsIGNsYXNzTmFtZT17Y3NzLmZpZWxkTGFiZWx9Pnt0dCgnZm9ybS5pZCcpfTwvbGFiZWw+CiAgICAgICAgICAgICAgPGlucHV0CiAgICAgICAgICAgICAgICBjbGFzc05hbWU9e2Nzcy5pbnB1dH0KICAgICAgICAgICAgICAgIHZhbHVlPXtpZH0KICAgICAgICAgICAgICAgIGRpc2FibGVkPXtlZGl0aW5nICE9PSB1bmRlZmluZWR9CiAgICAgICAgICAgICAgICBwbGFjZWhvbGRlcj0iZmlsZXN5c3RlbSIKICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXtldmVudCA9PiB7IHNldElkKGV2ZW50LnRhcmdldC52YWx1ZSkgfX0KICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT17Y3NzLmZpZWxkSGludH0+e3R0KCdmb3JtLmlkSGludCcpfTwvc3Bhbj4KICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLmZpZWxkfT4KICAgICAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPXtjc3MuZmllbGRMYWJlbH0+e3R0KCdmb3JtLm5hbWUnKX08L2xhYmVsPgogICAgICAgICAgICAgIDxpbnB1dAogICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtjc3MuaW5wdXR9CiAgICAgICAgICAgICAgICB2YWx1ZT17bmFtZX0KICAgICAgICAgICAgICAgIHBsYWNlaG9sZGVyPSLmnKzlnLDmlofku7bns7vnu58iCiAgICAgICAgICAgICAgICBvbkNoYW5nZT17ZXZlbnQgPT4geyBzZXROYW1lKGV2ZW50LnRhcmdldC52YWx1ZSkgfX0KICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT17Y3NzLmZpZWxkSGludH0+e3R0KCdmb3JtLm5hbWVIaW50Jyl9PC9zcGFuPgogICAgICAgICAgICA8L2Rpdj4KCiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPXtjc3MuZmllbGR9PgogICAgICAgICAgICAgIDxsYWJlbCBjbGFzc05hbWU9e2Nzcy5maWVsZExhYmVsfT57dHQoJ2Zvcm0udHJhbnNwb3J0Jyl9PC9sYWJlbD4KICAgICAgICAgICAgICA8c2VsZWN0CiAgICAgICAgICAgICAgICBjbGFzc05hbWU9e2Nzcy5zZWxlY3R9CiAgICAgICAgICAgICAgICB2YWx1ZT17dHJhbnNwb3J0VHlwZX0KICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXtldmVudCA9PiB7IHNldFRyYW5zcG9ydFR5cGUoZXZlbnQudGFyZ2V0LnZhbHVlIGFzICdzdGRpbycgfCAnc3RyZWFtYWJsZS1odHRwJyB8ICdzc2UnKSB9fQogICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgIDxvcHRpb24gdmFsdWU9InN0ZGlvIj57dHQoJ2Zvcm0udHJhbnNwb3J0LnN0ZGlvJyl9PC9vcHRpb24+CiAgICAgICAgICAgICAgICA8b3B0aW9uIHZhbHVlPSJzdHJlYW1hYmxlLWh0dHAiPnt0dCgnZm9ybS50cmFuc3BvcnQuaHR0cCcpfTwvb3B0aW9uPgogICAgICAgICAgICAgICAgPG9wdGlvbiB2YWx1ZT0ic3NlIj57dHQoJ2Zvcm0udHJhbnNwb3J0LnNzZScpfTwvb3B0aW9uPgogICAgICAgICAgICAgIDwvc2VsZWN0PgogICAgICAgICAgICA8L2Rpdj4KCiAgICAgICAgICAgIHt0cmFuc3BvcnRUeXBlID09PSAnc3RkaW8nID8gKAogICAgICAgICAgICAgIDw+CiAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLmZpZWxkfT4KICAgICAgICAgICAgICAgICAgPGxhYmVsIGNsYXNzTmFtZT17Y3NzLmZpZWxkTGFiZWx9Pnt0dCgnZm9ybS5jb21tYW5kJyl9PC9sYWJlbD4KICAgICAgICAgICAgICAgICAgPGlucHV0CiAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtjc3MuaW5wdXR9CiAgICAgICAgICAgICAgICAgICAgdmFsdWU9e2NvbW1hbmR9CiAgICAgICAgICAgICAgICAgICAgcGxhY2Vob2xkZXI9Im5weCAteSBAbW9kZWxjb250ZXh0cHJvdG9jb2wvc2VydmVyLWZpbGVzeXN0ZW0iCiAgICAgICAgICAgICAgICAgICAgb25DaGFuZ2U9e2V2ZW50ID0+IHsgc2V0Q29tbWFuZChldmVudC50YXJnZXQudmFsdWUpIH19CiAgICAgICAgICAgICAgICAgIC8+CiAgICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT17Y3NzLmZpZWxkSGludH0+e3R0KCdmb3JtLmNvbW1hbmRIaW50Jyl9PC9zcGFuPgogICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLmZpZWxkfT4KICAgICAgICAgICAgICAgICAgPGxhYmVsIGNsYXNzTmFtZT17Y3NzLmZpZWxkTGFiZWx9Pnt0dCgnZm9ybS5hcmdzJyl9PC9sYWJlbD4KICAgICAgICAgICAgICAgICAgPHRleHRhcmVhCiAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtjc3MudGV4dGFyZWF9CiAgICAgICAgICAgICAgICAgICAgdmFsdWU9e2FyZ3NUZXh0fQogICAgICAgICAgICAgICAgICAgIHBsYWNlaG9sZGVyPXsnLS1hbGxvd2VkLWRpclxufi9Eb2N1bWVudHMnfQogICAgICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXtldmVudCA9PiB7IHNldEFyZ3NUZXh0KGV2ZW50LnRhcmdldC52YWx1ZSkgfX0KICAgICAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5maWVsZH0+CiAgICAgICAgICAgICAgICAgIDxsYWJlbCBjbGFzc05hbWU9e2Nzcy5maWVsZExhYmVsfT57dHQoJ2Zvcm0uZW52Jyl9PC9sYWJlbD4KICAgICAgICAgICAgICAgICAgPHRleHRhcmVhCiAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtjc3MudGV4dGFyZWF9CiAgICAgICAgICAgICAgICAgICAgdmFsdWU9e2VudlRleHR9CiAgICAgICAgICAgICAgICAgICAgcGxhY2Vob2xkZXI9eydBTUFQX01BUFNfQVBJX0tFWT14eHgnfQogICAgICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXtldmVudCA9PiB7IHNldEVudlRleHQoZXZlbnQudGFyZ2V0LnZhbHVlKSB9fQogICAgICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLmZpZWxkfT4KICAgICAgICAgICAgICAgICAgPGxhYmVsIGNsYXNzTmFtZT17Y3NzLmZpZWxkTGFiZWx9Pnt0dCgnZm9ybS5jd2QnKX08L2xhYmVsPgogICAgICAgICAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9e2Nzcy5pbnB1dH0KICAgICAgICAgICAgICAgICAgICB2YWx1ZT17Y3dkfQogICAgICAgICAgICAgICAgICAgIHBsYWNlaG9sZGVyPSJ+LyIKICAgICAgICAgICAgICAgICAgICBvbkNoYW5nZT17ZXZlbnQgPT4geyBzZXRDd2QoZXZlbnQudGFyZ2V0LnZhbHVlKSB9fQogICAgICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9e2Nzcy5maWVsZEhpbnR9Pnt0dCgnZm9ybS5jd2RIaW50Jyl9PC9zcGFuPgogICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPC8+CiAgICAgICAgICAgICkgOiAoCiAgICAgICAgICAgICAgPD4KICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPXtjc3MuZmllbGR9PgogICAgICAgICAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPXtjc3MuZmllbGRMYWJlbH0+e3R0KCdmb3JtLnVybCcpfTwvbGFiZWw+CiAgICAgICAgICAgICAgICAgIDxpbnB1dAogICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17Y3NzLmlucHV0fQogICAgICAgICAgICAgICAgICAgIHZhbHVlPXt1cmx9CiAgICAgICAgICAgICAgICAgICAgcGxhY2Vob2xkZXI9Imh0dHA6Ly8xMjcuMC4wLjE6MzAwMS9tY3AiCiAgICAgICAgICAgICAgICAgICAgb25DaGFuZ2U9e2V2ZW50ID0+IHsgc2V0VXJsKGV2ZW50LnRhcmdldC52YWx1ZSkgfX0KICAgICAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPXtjc3MuZmllbGRIaW50fT57dHQoJ2Zvcm0udXJsSGludCcpfTwvc3Bhbj4KICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5maWVsZH0+CiAgICAgICAgICAgICAgICAgIDxsYWJlbCBjbGFzc05hbWU9e2Nzcy5maWVsZExhYmVsfT57dHQoJ2Zvcm0uaGVhZGVycycpfTwvbGFiZWw+CiAgICAgICAgICAgICAgICAgIDx0ZXh0YXJlYQogICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17Y3NzLnRleHRhcmVhfQogICAgICAgICAgICAgICAgICAgIHZhbHVlPXtoZWFkZXJzVGV4dH0KICAgICAgICAgICAgICAgICAgICBwbGFjZWhvbGRlcj17J0F1dGhvcml6YXRpb246IEJlYXJlciB4eHgnfQogICAgICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXtldmVudCA9PiB7IHNldEhlYWRlcnNUZXh0KGV2ZW50LnRhcmdldC52YWx1ZSkgfX0KICAgICAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPXtjc3MuZmllbGRIaW50fT57dHQoJ2Zvcm0uaGVhZGVyc0hpbnQnKX08L3NwYW4+CiAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPXtjc3MuZmllbGR9PgogICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLmZpZWxkTGFiZWxSb3d9PgogICAgICAgICAgICAgICAgICAgIDxsYWJlbCBjbGFzc05hbWU9e2Nzcy5maWVsZExhYmVsfT57dHQoJ2Zvcm0ub2F1dGguZW5hYmxlZCcpfTwvbGFiZWw+CiAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICAgICAgICAgICAgdHlwZT0iYnV0dG9uIgogICAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtjc3Muc3dpdGNofQogICAgICAgICAgICAgICAgICAgICAgZGF0YS1vbj17b2F1dGhFbmFibGVkID8gJycgOiB1bmRlZmluZWR9CiAgICAgICAgICAgICAgICAgICAgICBhcmlhLWxhYmVsPXtvYXV0aEVuYWJsZWQgPyB0dCgnZm9ybS5vYXV0aC5vbicpIDogdHQoJ2Zvcm0ub2F1dGgub2ZmJyl9CiAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiB7IHNldE9hdXRoRW5hYmxlZChwcmV2ID0+ICFwcmV2KSB9fQogICAgICAgICAgICAgICAgICAgIC8+CiAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9e2Nzcy5maWVsZEhpbnR9Pnt0dCgnZm9ybS5vYXV0aC5oaW50Jyl9PC9zcGFuPgogICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPC8+CiAgICAgICAgICAgICl9CgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLmZpZWxkfT4KICAgICAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPXtjc3MuZmllbGRMYWJlbH0+e3R0KCdmb3JtLnRpbWVvdXQnKX08L2xhYmVsPgogICAgICAgICAgICAgIDxpbnB1dAogICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtjc3MuaW5wdXR9CiAgICAgICAgICAgICAgICB0eXBlPSJudW1iZXIiCiAgICAgICAgICAgICAgICBtaW49ezEwMDB9CiAgICAgICAgICAgICAgICBzdGVwPXsxMDAwfQogICAgICAgICAgICAgICAgdmFsdWU9e3RpbWVvdXR9CiAgICAgICAgICAgICAgICBvbkNoYW5nZT17ZXZlbnQgPT4geyBzZXRUaW1lb3V0TXMoTnVtYmVyKGV2ZW50LnRhcmdldC52YWx1ZSkpIH19CiAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9e2Nzcy5maWVsZEhpbnR9Pnt0dCgnZm9ybS50aW1lb3V0SGludCcpfTwvc3Bhbj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8Lz4KICAgICAgICApfQoKICAgICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLmRpYWxvZ0FjdGlvbnN9PgogICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT17Y3NzLmdob3N0QnV0dG9ufSBvbkNsaWNrPXtvbkNsb3NlfT57dHQoJ2Zvcm0uY2FuY2VsJyl9PC9idXR0b24+CiAgICAgICAgICB7aW5wdXRNb2RlICE9PSAndmlldycgJiYgKAogICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPXtjc3MuZ2hvc3RCdXR0b259IGRpc2FibGVkPXtzYXZpbmd9IG9uQ2xpY2s9eygpID0+IHsgdm9pZCBzYXZlKCkgfX0+CiAgICAgICAgICAgICAge3R0KCdmb3JtLnNhdmUnKX0KICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICApfQogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogICkKfQ==
+/**
+ * Server create/edit dialog.
+ *
+ * - 表单 (form): field-by-field stdio / Streamable HTTP configuration. On
+ *   EDIT the form fetches the server's FULL stored entry first, so the saved
+ *   args / env / cwd / headers are prefilled — saving never wipes a value
+ *   the user cannot see (the original bug: blank env wiped the API key and
+ *   broke the server).
+ * - 从 JSON 添加 (create only): paste one server object or an array and
+ *   create in bulk.
+ * - 查看 JSON (edit only): read-only view of the stored config (secrets
+ *   included) with a copy button.
+ */
+import { useCallback, useEffect, useState } from 'react'
+import type { McpApi } from '../api.ts'
+import type { McpServerEntry, McpServerPayload, McpServerSummary } from '../../protocol.ts'
+import { errorMessage, tt } from './helpers.ts'
+import css from './panel.module.css'
+
+/** Dialog invocation state. */
+export type ServerDialogState = { mode: 'create' } | { mode: 'edit'; server: McpServerSummary }
+
+/** ServerFormDialog props. */
+export interface ServerFormDialogProps {
+  api: McpApi
+  state: ServerDialogState
+  onClose: () => void
+  onSaved: () => void
+  onError: (message: string) => void
+}
+
+/** Input mode: form / create-from-JSON / read-only JSON view. */
+type InputMode = 'form' | 'json' | 'view'
+
+/** Parse "KEY=VALUE" lines into a record (invalid lines are dropped). */
+function parsePairs(lines: string, separator: RegExp): Record<string, string> {
+  const record: Record<string, string> = {}
+  for (const raw of lines.split(/\r?\n/)) {
+    const line = raw.trim()
+    if (line === '') continue
+    const index = line.search(separator)
+    if (index < 0) continue
+    const key = line.slice(0, index).trim()
+    const value = line.slice(index + 1).trim()
+    if (key === '') continue
+    record[key] = value
+  }
+  return record
+}
+
+/** "KEY: VALUE" lines from a header record. */
+function headersToLines(record: Record<string, string> | undefined): string {
+  if (record === undefined) return ''
+  return Object.entries(record).map(([key, value]) => `${key}: ${value}`).join('\n')
+}
+
+/** "KEY=VALUE" lines from an env record. */
+function envToLines(record: Record<string, string> | undefined): string {
+  if (record === undefined) return ''
+  return Object.entries(record).map(([key, value]) => `${key}=${value}`).join('\n')
+}
+
+/** The add/edit dialog. */
+export function ServerFormDialog({ api, state, onClose, onSaved, onError }: ServerFormDialogProps) {
+  const editing = state.mode === 'edit' ? state.server : undefined
+  const [inputMode, setInputMode] = useState<InputMode>('form')
+  // The full stored entry for edit prefill + JSON view.
+  const [detail, setDetail] = useState<McpServerEntry | null>(null)
+  const [detailError, setDetailError] = useState<string | null>(null)
+
+  const [id, setId] = useState(editing?.id ?? '')
+  const [name, setName] = useState(editing?.name ?? '')
+  const [transportType, setTransportType] = useState<'stdio' | 'streamable-http' | 'sse'>(editing?.transportType ?? 'stdio')
+  const [command, setCommand] = useState(editing?.transportDetail.command ?? '')
+  const [argsText, setArgsText] = useState('')
+  const [envText, setEnvText] = useState('')
+  const [cwd, setCwd] = useState('')
+  const [url, setUrl] = useState(editing?.transportDetail.url ?? '')
+  const [headersText, setHeadersText] = useState('')
+  const [timeout, setTimeoutMs] = useState(editing?.toolCallTimeoutMs ?? 60000)
+  const [oauthEnabled, setOauthEnabled] = useState(false)
+  const [jsonText, setJsonText] = useState('')
+  const [saving, setSaving] = useState(false)
+  const [copied, setCopied] = useState(false)
+
+  // Edit: fetch the FULL stored entry so args/env/cwd/headers prefill from the
+  // saved values (never blank — the original data-loss bug) and the JSON view
+  // shows the real config.
+  const loadDetail = useCallback(async (): Promise<void> => {
+    if (editing === undefined) return
+    try {
+      const entry = await api.getServerDetail(editing.id)
+      setDetail(entry)
+      setDetailError(null)
+      setCommand(entry.transport.type === 'stdio' ? entry.transport.command : command)
+      if (entry.transport.type === 'stdio') {
+        setArgsText(entry.transport.args.join('\n'))
+        setEnvText(envToLines(entry.transport.env))
+        setCwd(entry.transport.cwd)
+      } else {
+        setUrl(entry.transport.url)
+        setHeadersText(headersToLines(entry.transport.headers))
+      }
+      setOauthEnabled(entry.oauth?.enabled ?? false)
+    } catch (cause) {
+      setDetailError(errorMessage(cause))
+    }
+  }, [editing, api])
+
+  useEffect(() => {
+    if (state.mode === 'edit') void loadDetail()
+  }, [state.mode, loadDetail])
+
+  /** Normalize a parsed JSON item into a create payload (or throw). */
+  const normalizeJsonItem = (item: unknown, index: number): McpServerPayload => {
+    if (typeof item !== 'object' || item === null || Array.isArray(item)) {
+      throw new Error(`第 ${index + 1} 项不是对象`)
+    }
+    const record = item as Record<string, unknown>
+    const payload: McpServerPayload = {}
+    if (record.id !== undefined) payload.id = String(record.id)
+    if (record.name !== undefined) payload.name = String(record.name)
+    if (record.enabled !== undefined) payload.enabled = Boolean(record.enabled)
+    if (record.toolCallTimeoutMs !== undefined) payload.toolCallTimeoutMs = Number(record.toolCallTimeoutMs)
+    payload.transport = record.transport as McpServerPayload['transport']
+    return payload
+  }
+
+  const saveFromForm = async (): Promise<void> => {
+    if (id.trim() === '' || name.trim() === '') {
+      onError(tt('form.required'))
+      return
+    }
+    if (!/^[A-Za-z0-9_-]{1,32}$/.test(id.trim())) {
+      onError(tt('form.idInvalid'))
+      return
+    }
+    const payload: McpServerPayload = {
+      name: name.trim(),
+      toolCallTimeoutMs: Number(timeout) || 60000,
+    }
+    if (transportType === 'stdio') {
+      if (command.trim() === '') {
+        onError(tt('form.required'))
+        return
+      }
+      payload.transport = {
+        type: 'stdio',
+        command: command.trim(),
+        args: argsText.split(/\r?\n/).map(line => line.trim()).filter(line => line !== ''),
+        env: parsePairs(envText, /=/),
+        cwd: cwd.trim(),
+      }
+    } else {
+      if (url.trim() === '') {
+        onError(tt('form.required'))
+        return
+      }
+      let parsed: URL
+      try {
+        parsed = new URL(url.trim())
+      } catch {
+        onError(tt('form.urlInvalid'))
+        return
+      }
+      // streamable-http and sse share the url + headers shape; keep the
+      // SELECTED type (the old code hardcoded 'streamable-http' here, so an
+      // SSE selection silently saved as HTTP).
+      payload.transport = {
+        type: transportType,
+        url: parsed.toString(),
+        headers: parsePairs(headersText, /:/),
+      }
+      payload.oauth = { enabled: oauthEnabled }
+    }
+    if (state.mode === 'create') {
+      await api.createServer({ ...payload, id: id.trim() })
+    } else {
+      await api.updateServer(editing!.id, payload)
+    }
+  }
+
+  const saveFromJson = async (): Promise<void> => {
+    let parsed: unknown
+    try {
+      parsed = JSON.parse(jsonText)
+    } catch (cause) {
+      onError(tt('form.json.invalid', { error: errorMessage(cause) }))
+      return
+    }
+    const items = Array.isArray(parsed) ? parsed : [parsed]
+    if (items.length === 0) {
+      onError(tt('form.json.empty'))
+      return
+    }
+    for (const [index, item] of items.entries()) {
+      let payload: McpServerPayload
+      try {
+        payload = normalizeJsonItem(item, index)
+      } catch (cause) {
+        onError(tt('form.json.itemError', { error: errorMessage(cause) }))
+        return
+      }
+      await api.createServer(payload)
+    }
+  }
+
+  const save = async (): Promise<void> => {
+    setSaving(true)
+    try {
+      if (inputMode === 'json') await saveFromJson()
+      else await saveFromForm()
+      onSaved()
+    } catch (error) {
+      onError(errorMessage(error))
+    } finally {
+      setSaving(false)
+    }
+  }
+
+  const copyJson = async (): Promise<void> => {
+    if (detail === null) return
+    try {
+      await navigator.clipboard.writeText(JSON.stringify(detail, null, 2))
+      setCopied(true)
+      setTimeout(() => { setCopied(false) }, 1500)
+    } catch {
+      onError(tt('form.json.copyFailed'))
+    }
+  }
+
+  const jsonView = detail === null
+    ? (detailError ?? tt('common.loading'))
+    : JSON.stringify(detail, null, 2)
+
+  return (
+    <div className={css.overlay}>
+      <div className={css.dialog} role="dialog" aria-modal="true">
+        <h3 className={css.dialogTitle}>
+          {state.mode === 'create' ? tt('form.title.create') : tt('form.title.edit', { id: editing!.id })}
+        </h3>
+
+        <div className={css.modeSwitch}>
+          <button
+            type="button"
+            className={css.modeButton}
+            data-active={inputMode === 'form' ? '' : undefined}
+            onClick={() => { setInputMode('form') }}
+          >
+            {tt('form.mode.form')}
+          </button>
+          {state.mode === 'create' ? (
+            <button
+              type="button"
+              className={css.modeButton}
+              data-active={inputMode === 'json' ? '' : undefined}
+              onClick={() => { setInputMode('json') }}
+            >
+              {tt('form.mode.json')}
+            </button>
+          ) : (
+            <button
+              type="button"
+              className={css.modeButton}
+              data-active={inputMode === 'view' ? '' : undefined}
+              onClick={() => { setInputMode('view') }}
+            >
+              {tt('form.mode.viewJson')}
+            </button>
+          )}
+        </div>
+
+        {inputMode === 'json' ? (
+          <div className={css.field}>
+            <label className={css.fieldLabel}>{tt('form.json.label')}</label>
+            <textarea
+              className={css.textarea}
+              rows={12}
+              value={jsonText}
+              placeholder={tt('form.json.placeholder')}
+              onChange={event => { setJsonText(event.target.value) }}
+            />
+            <span className={css.fieldHint}>{tt('form.json.hint')}</span>
+          </div>
+        ) : inputMode === 'view' ? (
+          <div className={css.field}>
+            <div className={css.fieldLabelRow}>
+              <label className={css.fieldLabel}>{tt('form.json.viewLabel')}</label>
+              <button type="button" className={css.linkButton} disabled={detail === null} onClick={() => { void copyJson() }}>
+                {copied ? tt('form.json.copied') : tt('form.json.copy')}
+              </button>
+            </div>
+            <textarea className={css.textarea} rows={14} readOnly value={jsonView} />
+            <span className={css.fieldHint}>{tt('form.json.viewHint')}</span>
+          </div>
+        ) : (
+          <>
+            <div className={css.field}>
+              <label className={css.fieldLabel}>{tt('form.id')}</label>
+              <input
+                className={css.input}
+                value={id}
+                disabled={editing !== undefined}
+                placeholder="filesystem"
+                onChange={event => { setId(event.target.value) }}
+              />
+              <span className={css.fieldHint}>{tt('form.idHint')}</span>
+            </div>
+
+            <div className={css.field}>
+              <label className={css.fieldLabel}>{tt('form.name')}</label>
+              <input
+                className={css.input}
+                value={name}
+                placeholder="本地文件系统"
+                onChange={event => { setName(event.target.value) }}
+              />
+              <span className={css.fieldHint}>{tt('form.nameHint')}</span>
+            </div>
+
+            <div className={css.field}>
+              <label className={css.fieldLabel}>{tt('form.transport')}</label>
+              <select
+                className={css.select}
+                value={transportType}
+                onChange={event => { setTransportType(event.target.value as 'stdio' | 'streamable-http' | 'sse') }}
+              >
+                <option value="stdio">{tt('form.transport.stdio')}</option>
+                <option value="streamable-http">{tt('form.transport.http')}</option>
+                <option value="sse">{tt('form.transport.sse')}</option>
+              </select>
+            </div>
+
+            {transportType === 'stdio' ? (
+              <>
+                <div className={css.field}>
+                  <label className={css.fieldLabel}>{tt('form.command')}</label>
+                  <input
+                    className={css.input}
+                    value={command}
+                    placeholder="npx -y @modelcontextprotocol/server-filesystem"
+                    onChange={event => { setCommand(event.target.value) }}
+                  />
+                  <span className={css.fieldHint}>{tt('form.commandHint')}</span>
+                </div>
+                <div className={css.field}>
+                  <label className={css.fieldLabel}>{tt('form.args')}</label>
+                  <textarea
+                    className={css.textarea}
+                    value={argsText}
+                    placeholder={'--allowed-dir\n~/Documents'}
+                    onChange={event => { setArgsText(event.target.value) }}
+                  />
+                </div>
+                <div className={css.field}>
+                  <label className={css.fieldLabel}>{tt('form.env')}</label>
+                  <textarea
+                    className={css.textarea}
+                    value={envText}
+                    placeholder={'AMAP_MAPS_API_KEY=xxx'}
+                    onChange={event => { setEnvText(event.target.value) }}
+                  />
+                </div>
+                <div className={css.field}>
+                  <label className={css.fieldLabel}>{tt('form.cwd')}</label>
+                  <input
+                    className={css.input}
+                    value={cwd}
+                    placeholder="~/"
+                    onChange={event => { setCwd(event.target.value) }}
+                  />
+                  <span className={css.fieldHint}>{tt('form.cwdHint')}</span>
+                </div>
+              </>
+            ) : (
+              <>
+                <div className={css.field}>
+                  <label className={css.fieldLabel}>{tt('form.url')}</label>
+                  <input
+                    className={css.input}
+                    value={url}
+                    placeholder="http://127.0.0.1:3001/mcp"
+                    onChange={event => { setUrl(event.target.value) }}
+                  />
+                  <span className={css.fieldHint}>{tt('form.urlHint')}</span>
+                </div>
+                <div className={css.field}>
+                  <label className={css.fieldLabel}>{tt('form.headers')}</label>
+                  <textarea
+                    className={css.textarea}
+                    value={headersText}
+                    placeholder={'Authorization: Bearer xxx'}
+                    onChange={event => { setHeadersText(event.target.value) }}
+                  />
+                  <span className={css.fieldHint}>{tt('form.headersHint')}</span>
+                </div>
+                <div className={css.field}>
+                  <div className={css.fieldLabelRow}>
+                    <label className={css.fieldLabel}>{tt('form.oauth.enabled')}</label>
+                    <button
+                      type="button"
+                      className={css.switch}
+                      data-on={oauthEnabled ? '' : undefined}
+                      aria-label={oauthEnabled ? tt('form.oauth.on') : tt('form.oauth.off')}
+                      onClick={() => { setOauthEnabled(prev => !prev) }}
+                    />
+                  </div>
+                  <span className={css.fieldHint}>{tt('form.oauth.hint')}</span>
+                </div>
+              </>
+            )}
+
+            <div className={css.field}>
+              <label className={css.fieldLabel}>{tt('form.timeout')}</label>
+              <input
+                className={css.input}
+                type="number"
+                min={1000}
+                step={1000}
+                value={timeout}
+                onChange={event => { setTimeoutMs(Number(event.target.value)) }}
+              />
+              <span className={css.fieldHint}>{tt('form.timeoutHint')}</span>
+            </div>
+          </>
+        )}
+
+        <div className={css.dialogActions}>
+          <button type="button" className={css.ghostButton} onClick={onClose}>{tt('form.cancel')}</button>
+          {inputMode !== 'view' && (
+            <button type="button" className={css.ghostButton} disabled={saving} onClick={() => { void save() }}>
+              {tt('form.save')}
+            </button>
+          )}
+        </div>
+      </div>
+    </div>
+  )
+}

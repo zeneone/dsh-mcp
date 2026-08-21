@@ -1,1 +1,54 @@
-LyoqCiAqIExvb3BiYWNrIHRydXN0IGZlbmNlIChnZW5lcmF0ZWQgY29weSBvZiB0aGUgZHNoLXdlYi11aSBzaGFyZWQgaG9zdCBoZWxwZXIpOgogKiBzb2NrZXQgYWRkcmVzcywgSG9zdCBoZWFkZXIsIGFuZCBicm93c2VyIHNhbWUtb3JpZ2luIG1hcmtlcnMuIEV2ZXJ5CiAqIC9hcGkvZHNoLW1jcCByb3V0ZSBydW5zIHRocm91Z2ggdGhpcyBmZW5jZSDigJQgdGhlIGVuZHBvaW50cyBzdGFydCBleHRlcm5hbAogKiBwcm9jZXNzZXMgYW5kIG1ha2UgbmV0d29yayByZXF1ZXN0cywgc28gTEFOLWV4cG9zZWQgZHNoIHdlYiBkZXBsb3ltZW50cwogKiBtdXN0IG5vdCBzZXJ2ZSB0aGVtLgogKi8KCmltcG9ydCB0eXBlIHsgSW5jb21pbmdNZXNzYWdlIH0gZnJvbSAnbm9kZTpodHRwJwoKLyoqIElQdjQgMTI3LzggcHJlZGljYXRlIChmb3VyIGRlY2ltYWwgb2N0ZXRzLCBmaXJzdCA9PSAxMjcpLiAqLwpmdW5jdGlvbiBpc0lQdjRMb29wYmFjayh2NDogc3RyaW5nKTogYm9vbGVhbiB7CiAgY29uc3QgcGFydHMgPSB2NC5zcGxpdCgnLicpCiAgcmV0dXJuIHBhcnRzLmxlbmd0aCA9PT0gNAogICAgJiYgcGFydHNbMF0gPT09ICcxMjcnCiAgICAmJiBwYXJ0cy5ldmVyeShwYXJ0ID0+IC9eXGR7MSwzfSQvLnRlc3QocGFydCkgJiYgTnVtYmVyKHBhcnQpIDw9IDI1NSkKfQoKLyoqIFdoZXRoZXIgYSBzb2NrZXQgcmVtb3RlIGFkZHJlc3MgbmFtZXMgdGhlIGxvb3BiYWNrIHJhbmdlICgxMjcvOCwgOjoxLCBJUHY0LW1hcHBlZCkuICovCmZ1bmN0aW9uIGlzTG9vcGJhY2tBZGRyZXNzKGFkZHJlc3M6IHN0cmluZyB8IHVuZGVmaW5lZCk6IGJvb2xlYW4gewogIGlmIChhZGRyZXNzID09PSB1bmRlZmluZWQpIHJldHVybiBmYWxzZQogIGNvbnN0IG5vcm1hbGl6ZWQgPSBhZGRyZXNzLnRvTG93ZXJDYXNlKCkKICBpZiAobm9ybWFsaXplZCA9PT0gJzo6MScpIHJldHVybiB0cnVlCiAgaWYgKG5vcm1hbGl6ZWQuc3RhcnRzV2l0aCgnOjpmZmZmOicpKSByZXR1cm4gaXNJUHY0TG9vcGJhY2sobm9ybWFsaXplZC5zbGljZSgnOjpmZmZmOicubGVuZ3RoKSkKICByZXR1cm4gaXNJUHY0TG9vcGJhY2sobm9ybWFsaXplZCkKfQoKLyoqIFdoZXRoZXIgYSBub3JtYWxpemVkIFVSTCBob3N0bmFtZSBuYW1lcyB0aGUgbG9vcGJhY2sgYXV0aG9yaXR5LiAqLwpmdW5jdGlvbiBpc0xvb3BiYWNrSG9zdG5hbWUoaG9zdG5hbWU6IHN0cmluZyk6IGJvb2xlYW4gewogIGlmIChob3N0bmFtZSA9PT0gJ2xvY2FsaG9zdCcgfHwgaG9zdG5hbWUgPT09ICdbOjoxXScpIHJldHVybiB0cnVlCiAgcmV0dXJuIGlzSVB2NExvb3BiYWNrKGhvc3RuYW1lKQp9CgovKiogUmVxdWVzdC1sZXZlbCB0cnVzdCBmZW5jZTogbG9vcGJhY2sgc29ja2V0ICsgbG9vcGJhY2sgSG9zdCArIHNhbWUtb3JpZ2luIG1hcmtlcnMuICovCmV4cG9ydCBmdW5jdGlvbiBpc0xvb3BiYWNrUmVxdWVzdChyZXF1ZXN0OiBJbmNvbWluZ01lc3NhZ2UpOiBib29sZWFuIHsKICBpZiAoIWlzTG9vcGJhY2tBZGRyZXNzKHJlcXVlc3Quc29ja2V0LnJlbW90ZUFkZHJlc3MpKSByZXR1cm4gZmFsc2UKICBjb25zdCBob3N0ID0gcmVxdWVzdC5oZWFkZXJzLmhvc3QKICBpZiAodHlwZW9mIGhvc3QgIT09ICdzdHJpbmcnKSByZXR1cm4gZmFsc2UKICBsZXQgaG9zdFVybDogVVJMCiAgdHJ5IHsKICAgIGhvc3RVcmwgPSBuZXcgVVJMKCdodHRwOi8vJyArIGhvc3QpCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gZmFsc2UKICB9CiAgaWYgKCFpc0xvb3BiYWNrSG9zdG5hbWUoaG9zdFVybC5ob3N0bmFtZSkpIHJldHVybiBmYWxzZQogIGlmIChyZXF1ZXN0LmhlYWRlcnNbJ3NlYy1mZXRjaC1zaXRlJ10gPT09ICdjcm9zcy1zaXRlJykgcmV0dXJuIGZhbHNlCiAgY29uc3Qgb3JpZ2luID0gcmVxdWVzdC5oZWFkZXJzLm9yaWdpbgogIGlmIChvcmlnaW4gPT09IHVuZGVmaW5lZCkgcmV0dXJuIHRydWUKICB0cnkgewogICAgcmV0dXJuIG5ldyBVUkwob3JpZ2luKS5ob3N0ID09PSBob3N0VXJsLmhvc3QKICB9IGNhdGNoIHsKICAgIHJldHVybiBmYWxzZQogIH0KfQo=
+/**
+ * Loopback trust fence (generated copy of the dsh-web-ui shared host helper):
+ * socket address, Host header, and browser same-origin markers. Every
+ * /api/dsh-mcp route runs through this fence — the endpoints start external
+ * processes and make network requests, so LAN-exposed dsh web deployments
+ * must not serve them.
+ */
+
+import type { IncomingMessage } from 'node:http'
+
+/** IPv4 127/8 predicate (four decimal octets, first == 127). */
+function isIPv4Loopback(v4: string): boolean {
+  const parts = v4.split('.')
+  return parts.length === 4
+    && parts[0] === '127'
+    && parts.every(part => /^\d{1,3}$/.test(part) && Number(part) <= 255)
+}
+
+/** Whether a socket remote address names the loopback range (127/8, ::1, IPv4-mapped). */
+function isLoopbackAddress(address: string | undefined): boolean {
+  if (address === undefined) return false
+  const normalized = address.toLowerCase()
+  if (normalized === '::1') return true
+  if (normalized.startsWith('::ffff:')) return isIPv4Loopback(normalized.slice('::ffff:'.length))
+  return isIPv4Loopback(normalized)
+}
+
+/** Whether a normalized URL hostname names the loopback authority. */
+function isLoopbackHostname(hostname: string): boolean {
+  if (hostname === 'localhost' || hostname === '[::1]') return true
+  return isIPv4Loopback(hostname)
+}
+
+/** Request-level trust fence: loopback socket + loopback Host + same-origin markers. */
+export function isLoopbackRequest(request: IncomingMessage): boolean {
+  if (!isLoopbackAddress(request.socket.remoteAddress)) return false
+  const host = request.headers.host
+  if (typeof host !== 'string') return false
+  let hostUrl: URL
+  try {
+    hostUrl = new URL('http://' + host)
+  } catch {
+    return false
+  }
+  if (!isLoopbackHostname(hostUrl.hostname)) return false
+  if (request.headers['sec-fetch-site'] === 'cross-site') return false
+  const origin = request.headers.origin
+  if (origin === undefined) return true
+  try {
+    return new URL(origin).host === hostUrl.host
+  } catch {
+    return false
+  }
+}

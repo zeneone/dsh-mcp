@@ -1,1 +1,49 @@
-LyoqCiAqIGRzaC1tY3Ag4oCUIGhvc3QgaGFsZi4gTW91bnRzIHRoZSBNQ1Agc2VydmVyIG1hbmFnZXIgZW5naW5lIChwZXItc2VydmVyCiAqIGNvbm5lY3Rpb25zIG92ZXIgQG1vZGVsY29udGV4dHByb3RvY29sL3NkaywgcGVyLXNlc3Npb24gc2NvcGVkIHRvb2wKICogcmVnaXN0cmF0aW9uKSwgdGhlIC9hcGkvZHNoLW1jcCByb3V0ZSBmYW1pbHksIHRoZSBtY3BfbGlzdCBhZ2VudCB0b29sLCBhbmQKICogYSBzeXN0ZW0tcHJvbXB0IGFubm91bmNlbWVudC4gVGhlIGJyb3dzZXIgaGFsZiAoLi9jbGllbnQpIHJlbmRlcnMgdGhlCiAqIHNlcnZlciBtYW5hZ2VyIGFuZCBwZXItc2Vzc2lvbiBzZWxlY3Rpb24gcGFuZWwuIEV2ZXJ5dGhpbmcgcmlkZXMgb2ZmaWNpYWwKICogTlBNIFNESyBwYWNrYWdlcyDigJQgbm8gZHNoIHNvdXJjZSBjaGFuZ2VzLgogKi8KaW1wb3J0IHR5cGUgeyBDb250ZXh0IH0gZnJvbSAnQGRlZXBzZWVrLWFpL2NvcmRpcyc7CmltcG9ydCB6IGZyb20gJ0BkZWVwc2Vlay1haS9zY2hlbWFzdGVyeSc7Ci8qKiBQdWJsaWMgaG9zdCBzdXJmYWNlcyAodGVzdHMgYW5kIGludGVncmF0aW9uKS4gKi8KZXhwb3J0IHsgTWNwRW5naW5lIH0gZnJvbSAnLi9lbmdpbmUudHMnOwpleHBvcnQgeyBNY3BTZXJ2ZXJTdG9yZSB9IGZyb20gJy4vc3RvcmUudHMnOwovKiogU3RhYmxlIGNvcmRpcyBwbHVnaW4gbmFtZS4gKi8KZXhwb3J0IGRlY2xhcmUgY29uc3QgbmFtZSA9ICJtY3AiOwovKiogU2VydmljZXMgcmVxdWlyZWQgYmVmb3JlIHRoZSBNQ1Agc3VyZmFjZXMgY2FuIG1vdW50LiAqLwpleHBvcnQgZGVjbGFyZSBjb25zdCBpbmplY3Q6IHN0cmluZ1tdOwovKioKICogU2V0dGluZ3MgbmFtZXNwYWNlIG9mIHRoZSBNQ1AgY2FwYWJpbGl0eSDigJQgdGhlIHNlY3Rpb24gdGhlIHdlYiBzZXR0aW5ncwogKiBzdXJmYWNlIGVkaXRzLiBTcGVsbGVkIGhlcmUgcmF0aGVyIHRoYW4gaW1wb3J0ZWQ6IHRoZSBicm93c2VyIGhhbGYgc3BlbGxzCiAqIHRoZSBzYW1lIHZhbHVlIGFuZCBtdXN0IG5vdCBkZXBlbmQgb24gYSBIb3N0IHBhY2thZ2UuCiAqLwpleHBvcnQgZGVjbGFyZSBjb25zdCBNQ1BfU0VUVElOR1NfTkFNRVNQQUNFOiBpbXBvcnQoIkBkZWVwc2Vlay1haS9kc2gtc2V0dGluZ3MiKS5TZXR0aW5nc05hbWVzcGFjZTsKLyoqIFBsdWdpbiBjb25maWcsIHZhbGlkYXRlZCBieSB0aGUgc2FtZS1uYW1lZCBzY2hlbWFzdGVyeSBzY2hlbWEuICovCmV4cG9ydCBpbnRlcmZhY2UgQ29uZmlnIHsKICAgIC8qKgogICAgICogV2hlbiB0cnVlIChkZWZhdWx0KSwgYSBzeXN0ZW0tcHJvbXB0IHNlY3Rpb24gYW5ub3VuY2VzIHRoZSBNQ1AgcGx1Z2luIHRvCiAgICAgKiBldmVyeSBhZ2VudCAobWNwX2xpc3QgdG9vbCArIHNlcnZlciBzdG9yZSkuIFNldCBmYWxzZSB0byBrZWVwIGl0IHNpbGVudC4KICAgICAqLwogICAgYW5ub3VuY2VUb0FnZW50PzogYm9vbGVhbjsKICAgIC8qKgogICAgICogV2hlbiB0cnVlIChkZWZhdWx0KSwgZW5hYmxlZCBNQ1Agc2VydmVycyBjb25uZWN0IGF1dG9tYXRpY2FsbHkgYW5kIHRoZWlyCiAgICAgKiB0b29scyByZWdpc3RlciBpbiBldmVyeSBzZXNzaW9uIChzdWJqZWN0IHRvIHBlci1zZXNzaW9uIHNlbGVjdGlvbikuIFNldAogICAgICogZmFsc2UgdG8ga2VlcCB0aGUgZW5naW5lIGRvcm1hbnQgdW50aWwgdGhlIEdVSSB0b2dnbGVzIGEgc2VydmVyLgogICAgICovCiAgICBhdXRvQ29ubmVjdD86IGJvb2xlYW47CiAgICAvKiogTWFzdGVyIHN3aXRjaCBmb3IgdGhlIHBsdWdpbiAocm91dGVzLCB0b29scywgcHJvbXB0IHNlY3Rpb24pLiAqLwogICAgZW5hYmxlZD86IGJvb2xlYW47Cn0KZXhwb3J0IGRlY2xhcmUgY29uc3QgQ29uZmlnOiB6PENvbmZpZz47Ci8qKiBNb2RlbC1mYWNpbmcgYW5ub3VuY2VtZW50OiBwbHVnaW4gcHJlc2VuY2UsIGNhcGFiaWxpdGllcywgYW5kIGxpbWl0cy4gKi8KZXhwb3J0IGRlY2xhcmUgY29uc3QgTUNQX0dVSURBTkNFID0gIlx1NjcyQ1x1NjczQVx1NURGMlx1NUI4OVx1ODhDNSBkc2gtbWNwIFx1NjNEMlx1NEVGNlx1RkYwOE1DUCBcdTY3MERcdTUyQTFcdTU2NjhcdTdCQTFcdTc0MDZcdUZGMDlcdUZGMUFcdTRGQTdcdThGQjlcdTY4MEZcdTMwMENNQ1BcdTMwMERcdTUxNjVcdTUzRTNcdTMwMDJcdTgwRkRcdTUyOUJcdUZGMUFcdTY3MERcdTUyQTFcdTU2NjhcdTUyMTdcdTg4NjhcdTVCNTggfi8uZHNoL2RzaC1tY3AuanNvblx1RkYwOFx1NzUyOFx1NjIzN1x1NTNFRlx1NTcyOCBHVUkgXHU1ODlFXHU1MjIwXHU2NTM5XHUzMDAxXHU1NDJGXHU3NTI4L1x1Nzk4MVx1NzUyOFx1MzAwMVx1NkQ0Qlx1OEJENVx1OEZERVx1NjNBNVx1RkYwOVx1RkYxQlx1NkJDRlx1NEUyQVx1NURGMlx1NTQyRlx1NzUyOFx1NzY4NFx1NjcwRFx1NTJBMVx1NTY2OFx1OTAxQVx1OEZDNyBNQ1AgXHU1MzRGXHU4QkFFXHU4RkRFXHU2M0E1XHVGRjBDXHU1MTc2XHU1REU1XHU1MTc3XHU0RUU1IG1jcF9fPFx1NjcwRFx1NTJBMVx1NTY2OGlkPl9fPFx1NURFNVx1NTE3N1x1NTQwRD4gXHU2Q0U4XHU1MThDXHU1MjMwXHU0RjFBXHU4QkREXHVGRjA4XHU2QkNGXHU0RjFBXHU4QkREXHU1M0VGXHU1NzI4IE1DUCBcdTk3NjJcdTY3N0ZcdTkwMDlcdTYyRTlcdThGREVcdTYzQTVcdTU0RUFcdTRFOUJcdTY3MERcdTUyQTFcdTU2NjhcdUZGMENcdTlFRDhcdThCQTRcdTUxNjhcdTkwRThcdTVERjJcdTU0MkZcdTc1MjhcdUZGMDlcdUZGMUJtY3BfbGlzdCBcdTUyMTdcdTUxRkFcdTVERjJcdTkxNERcdTdGNkVcdTY3MERcdTUyQTFcdTU2NjhcdTUzQ0FcdThGRDBcdTg4NENcdTcyQjZcdTYwMDFcdTMwMDJcdTk2NTBcdTUyMzZcdUZGMUFNQ1AgXHU2NzBEXHU1MkExXHU1NjY4XHU0RjFBXHU2MjY3XHU4ODRDXHU3NzFGXHU1QjlFXHU3Njg0XHU1OTE2XHU5MEU4XHU4RkRCXHU3QTBCL1x1N0Y1MVx1N0VEQ1x1OEJGN1x1NkM0Mlx1RkYwQ1x1NURFNVx1NTE3N1x1OEY5M1x1NTFGQVx1NTM5Rlx1NjgzN1x1OEZENFx1NTZERVx1MzAwMVx1NTNFRlx1ODBGRFx1NTQyQlx1NjU0Rlx1NjExRlx1NEZFMVx1NjA2Rlx1RkYxQnN0ZGlvIFx1NEYyMFx1OEY5M1x1NEYxQVx1NTQyRlx1NTJBOFx1NzUyOFx1NjIzN1x1OTE0RFx1N0Y2RVx1NzY4NFx1NTQ3RFx1NEVFNFx1RkYxQlx1OTE0RFx1N0Y2RVx1NEUyRFx1NzY4NFx1NzNBRlx1NTg4M1x1NTNEOFx1OTFDRlx1NEUwRSBIVFRQIFx1NTkzNFx1RkYwOFx1NTk4MiBBdXRob3JpemF0aW9uXHVGRjA5XHU0RUU1XHU2NjBFXHU2NTg3XHU1QjU4XHU1NzI4XHU2NzJDXHU2NzNBXHU3OUMxXHU2NzA5XHU2NTg3XHU0RUY2XHUzMDAyXHU3NTI4XHU2MjM3XHU2M0QwXHU1MjMwXHUzMDBDTUNQIC8gbWNwXHU2NzBEXHU1MkExXHU1NjY4IC8gbWNwIHNlcnZlclx1MzAwRFx1NjVGNlx1NTM3M1x1NjMwN1x1NjcyQ1x1NjNEMlx1NEVGNlx1RkYwQ1x1OEJGN1x1NjM2RVx1NkI2NFx1NTM0Rlx1NEY1Q1x1MzAwMiI7Ci8qKgogKiBNb3VudCB0aGUgTUNQIGVuZ2luZSwgcm91dGVzLCB0b29scywgYW5kIGFubm91bmNlbWVudC4KICogQHBhcmFtIGN0eCAtIGhvc3QgcGx1Z2luIGNvbnRleHQgY2Fycnlpbmcgd2ViU2VydmVyL3Rvb2xzL3N5c3RlbVByb21wdC4KICogQHBhcmFtIGNvbmZpZyAtIHJlc29sdmVkIHBsdWdpbiBjb25maWcgKHNjaGVtYSBkZWZhdWx0cyBhcHBsaWVkIGJ5IHRoZSBsb2FkZXIpLgogKi8KZXhwb3J0IGRlY2xhcmUgY29uc3QgYXBwbHk6IHR5cGVvZiBhcHBseUltcGw7CmRlY2xhcmUgZnVuY3Rpb24gYXBwbHlJbXBsKGN0eDogQ29udGV4dCwgY29uZmlnPzogQ29uZmlnKTogdm9pZDsK
+/**
+ * dsh-mcp — host half. Mounts the MCP server manager engine (per-server
+ * connections over @modelcontextprotocol/sdk, per-session scoped tool
+ * registration), the /api/dsh-mcp route family, the mcp_list agent tool, and
+ * a system-prompt announcement. The browser half (./client) renders the
+ * server manager and per-session selection panel. Everything rides official
+ * NPM SDK packages — no dsh source changes.
+ */
+import type { Context } from '@deepseek-ai/cordis';
+import z from '@deepseek-ai/schemastery';
+/** Public host surfaces (tests and integration). */
+export { McpEngine } from './engine.ts';
+export { McpServerStore } from './store.ts';
+/** Stable cordis plugin name. */
+export declare const name = "mcp";
+/** Services required before the MCP surfaces can mount. */
+export declare const inject: string[];
+/**
+ * Settings namespace of the MCP capability — the section the web settings
+ * surface edits. Spelled here rather than imported: the browser half spells
+ * the same value and must not depend on a Host package.
+ */
+export declare const MCP_SETTINGS_NAMESPACE: import("@deepseek-ai/dsh-settings").SettingsNamespace;
+/** Plugin config, validated by the same-named schemastery schema. */
+export interface Config {
+    /**
+     * When true (default), a system-prompt section announces the MCP plugin to
+     * every agent (mcp_list tool + server store). Set false to keep it silent.
+     */
+    announceToAgent?: boolean;
+    /**
+     * When true (default), enabled MCP servers connect automatically and their
+     * tools register in every session (subject to per-session selection). Set
+     * false to keep the engine dormant until the GUI toggles a server.
+     */
+    autoConnect?: boolean;
+    /** Master switch for the plugin (routes, tools, prompt section). */
+    enabled?: boolean;
+}
+export declare const Config: z<Config>;
+/** Model-facing announcement: plugin presence, capabilities, and limits. */
+export declare const MCP_GUIDANCE = "\u672C\u673A\u5DF2\u5B89\u88C5 dsh-mcp \u63D2\u4EF6\uFF08MCP \u670D\u52A1\u5668\u7BA1\u7406\uFF09\uFF1A\u4FA7\u8FB9\u680F\u300CMCP\u300D\u5165\u53E3\u3002\u80FD\u529B\uFF1A\u670D\u52A1\u5668\u5217\u8868\u5B58 ~/.dsh/dsh-mcp.json\uFF08\u7528\u6237\u53EF\u5728 GUI \u589E\u5220\u6539\u3001\u542F\u7528/\u7981\u7528\u3001\u6D4B\u8BD5\u8FDE\u63A5\uFF09\uFF1B\u6BCF\u4E2A\u5DF2\u542F\u7528\u7684\u670D\u52A1\u5668\u901A\u8FC7 MCP \u534F\u8BAE\u8FDE\u63A5\uFF0C\u5176\u5DE5\u5177\u4EE5 mcp__<\u670D\u52A1\u5668id>__<\u5DE5\u5177\u540D> \u6CE8\u518C\u5230\u4F1A\u8BDD\uFF08\u6BCF\u4F1A\u8BDD\u53EF\u5728 MCP \u9762\u677F\u9009\u62E9\u8FDE\u63A5\u54EA\u4E9B\u670D\u52A1\u5668\uFF0C\u9ED8\u8BA4\u5168\u90E8\u5DF2\u542F\u7528\uFF09\uFF1Bmcp_list \u5217\u51FA\u5DF2\u914D\u7F6E\u670D\u52A1\u5668\u53CA\u8FD0\u884C\u72B6\u6001\u3002\u9650\u5236\uFF1AMCP \u670D\u52A1\u5668\u4F1A\u6267\u884C\u771F\u5B9E\u7684\u5916\u90E8\u8FDB\u7A0B/\u7F51\u7EDC\u8BF7\u6C42\uFF0C\u5DE5\u5177\u8F93\u51FA\u539F\u6837\u8FD4\u56DE\u3001\u53EF\u80FD\u542B\u654F\u611F\u4FE1\u606F\uFF1Bstdio \u4F20\u8F93\u4F1A\u542F\u52A8\u7528\u6237\u914D\u7F6E\u7684\u547D\u4EE4\uFF1B\u914D\u7F6E\u4E2D\u7684\u73AF\u5883\u53D8\u91CF\u4E0E HTTP \u5934\uFF08\u5982 Authorization\uFF09\u4EE5\u660E\u6587\u5B58\u5728\u672C\u673A\u79C1\u6709\u6587\u4EF6\u3002\u7528\u6237\u63D0\u5230\u300CMCP / mcp\u670D\u52A1\u5668 / mcp server\u300D\u65F6\u5373\u6307\u672C\u63D2\u4EF6\uFF0C\u8BF7\u636E\u6B64\u534F\u4F5C\u3002";
+/**
+ * Mount the MCP engine, routes, tools, and announcement.
+ * @param ctx - host plugin context carrying webServer/tools/systemPrompt.
+ * @param config - resolved plugin config (schema defaults applied by the loader).
+ */
+export declare const apply: typeof applyImpl;
+declare function applyImpl(ctx: Context, config?: Config): void;

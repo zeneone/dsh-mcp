@@ -1,1 +1,50 @@
-LyoqCiAqIFRoZSBNQ1AgbWFuYWdlbWVudCBwYW5lbCBib2R5OiBhIHR3by10YWIgYmFyIChzZXJ2ZXJzIC8gc2Vzc2lvbikgYW5kIHRoZQogKiBhY3RpdmUgdGFiJ3MgY29udGVudC4gUmVuZGVyZWQgaW5zaWRlIHRoZSBzZXR0aW5ncyAnbWNwJyBzZWN0aW9uIOKAlCB0aGUKICogc2V0dGluZ3Mgc2hlbGwgb3ducyB0aGUgcGFnZSBjaHJvbWUsIG5hdmlnYXRpb24sIGFuZCBjbG9zZS4KICovCmltcG9ydCB7IHVzZVN0YXRlIH0gZnJvbSAncmVhY3QnCmltcG9ydCB0eXBlIHsgU25hcHNob3RTZWxlY3Rvckhvb2sgfSBmcm9tICdAZGVlcHNlZWstYWkvZHNoLWNsaWVudC11aS1zbG90cycKaW1wb3J0IHR5cGUgeyBTZXNzaW9uTGlzdFN0YXRlIH0gZnJvbSAnQGRlZXBzZWVrLWFpL2RzaC1jbGllbnQtcnVudGltZS9jbGllbnQnCmltcG9ydCB0eXBlIHsgTWNwQXBpIH0gZnJvbSAnLi4vYXBpLnRzJwppbXBvcnQgeyB0dCB9IGZyb20gJy4vaGVscGVycy50cycKaW1wb3J0IHsgU2VydmVyc1RhYiB9IGZyb20gJy4vU2VydmVyc1RhYi50c3gnCmltcG9ydCB7IFNlc3Npb25UYWIgfSBmcm9tICcuL1Nlc3Npb25UYWIudHN4JwppbXBvcnQgY3NzIGZyb20gJy4vcGFuZWwubW9kdWxlLmNzcycKCi8qKiBUaGUgcGFuZWwncyB0YWIgaWRlbnRpZmllcnMuICovCmV4cG9ydCB0eXBlIE1jcFRhYiA9ICdzZXJ2ZXJzJyB8ICdzZXNzaW9uJwoKLyoqIFBhbmVsIHNoZWxsIHByb3BzLiAqLwpleHBvcnQgaW50ZXJmYWNlIE1jcFBhbmVsUHJvcHMgewogIGFwaTogTWNwQXBpCiAgLyoqIFRoZSBzZXNzaW9uLWxpc3Qgc2VsZWN0b3IgaG9vayAoZnJhbWV3b3JrIHN0YW5kYXJkIGtpdCkuICovCiAgdXNlU2Vzc2lvbnM6IFNuYXBzaG90U2VsZWN0b3JIb29rPFNlc3Npb25MaXN0U3RhdGU+Cn0KCi8qKiBUaGUgdGFiIGJhciBkZWZpbml0aW9uIChsYWJlbHMgcmVzb2x2ZWQgYXQgcmVuZGVyIHRpbWUpLiAqLwpjb25zdCBUQUJTOiBSZWFkb25seUFycmF5PHsgaWQ6IE1jcFRhYjsgbGFiZWw6ICgpID0+IHN0cmluZyB9PiA9IFsKICB7IGlkOiAnc2VydmVycycsIGxhYmVsOiAoKSA9PiB0dCgndGFiLnNlcnZlcnMnKSB9LAogIHsgaWQ6ICdzZXNzaW9uJywgbGFiZWw6ICgpID0+IHR0KCd0YWIuc2Vzc2lvbicpIH0sCl0KCi8qKiBUaGUgdGFiYmVkIE1DUCBwYW5lbC4gKi8KZXhwb3J0IGZ1bmN0aW9uIE1jcFBhbmVsKHsgYXBpLCB1c2VTZXNzaW9ucyB9OiBNY3BQYW5lbFByb3BzKSB7CiAgY29uc3QgW2FjdGl2ZVRhYiwgc2V0QWN0aXZlVGFiXSA9IHVzZVN0YXRlPE1jcFRhYj4oJ3NlcnZlcnMnKQoKICByZXR1cm4gKAogICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5wYW5lbH0+CiAgICAgIDxkaXYgY2xhc3NOYW1lPXtjc3MudGFiQmFyfSByb2xlPSJ0YWJsaXN0Ij4KICAgICAgICB7VEFCUy5tYXAodGFiID0+ICgKICAgICAgICAgIDxidXR0b24ga2V5PXt0YWIuaWR9IHR5cGU9ImJ1dHRvbiIgcm9sZT0idGFiIiBhcmlhLXNlbGVjdGVkPXthY3RpdmVUYWIgPT09IHRhYi5pZH0gZGF0YS1hY3RpdmU9e2FjdGl2ZVRhYiA9PT0gdGFiLmlkID8gJycgOiB1bmRlZmluZWR9IGNsYXNzTmFtZT17Y3NzLnRhYn0gb25DbGljaz17KCkgPT4geyBzZXRBY3RpdmVUYWIodGFiLmlkKSB9fT4KICAgICAgICAgICAge3RhYi5sYWJlbCgpfQogICAgICAgICAgPC9idXR0b24+CiAgICAgICAgKSl9CiAgICAgIDwvZGl2PgogICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLnBhbmVsQ29udGVudH0+CiAgICAgICAge2FjdGl2ZVRhYiA9PT0gJ3NlcnZlcnMnICYmIDxTZXJ2ZXJzVGFiIGFwaT17YXBpfSAvPn0KICAgICAgICB7YWN0aXZlVGFiID09PSAnc2Vzc2lvbicgJiYgPFNlc3Npb25UYWIgYXBpPXthcGl9IHVzZVNlc3Npb25zPXt1c2VTZXNzaW9uc30gLz59CiAgICAgIDwvZGl2PgogICAgPC9kaXY+CiAgKQp9Cg==
+/**
+ * The MCP management panel body: a two-tab bar (servers / session) and the
+ * active tab's content. Rendered inside the settings 'mcp' section — the
+ * settings shell owns the page chrome, navigation, and close.
+ */
+import { useState } from 'react'
+import type { SnapshotSelectorHook } from '@deepseek-ai/dsh-client-ui-slots'
+import type { SessionListState } from '@deepseek-ai/dsh-client-runtime/client'
+import type { McpApi } from '../api.ts'
+import { tt } from './helpers.ts'
+import { ServersTab } from './ServersTab.tsx'
+import { SessionTab } from './SessionTab.tsx'
+import css from './panel.module.css'
+
+/** The panel's tab identifiers. */
+export type McpTab = 'servers' | 'session'
+
+/** Panel shell props. */
+export interface McpPanelProps {
+  api: McpApi
+  /** The session-list selector hook (framework standard kit). */
+  useSessions: SnapshotSelectorHook<SessionListState>
+}
+
+/** The tab bar definition (labels resolved at render time). */
+const TABS: ReadonlyArray<{ id: McpTab; label: () => string }> = [
+  { id: 'servers', label: () => tt('tab.servers') },
+  { id: 'session', label: () => tt('tab.session') },
+]
+
+/** The tabbed MCP panel. */
+export function McpPanel({ api, useSessions }: McpPanelProps) {
+  const [activeTab, setActiveTab] = useState<McpTab>('servers')
+
+  return (
+    <div className={css.panel}>
+      <div className={css.tabBar} role="tablist">
+        {TABS.map(tab => (
+          <button key={tab.id} type="button" role="tab" aria-selected={activeTab === tab.id} data-active={activeTab === tab.id ? '' : undefined} className={css.tab} onClick={() => { setActiveTab(tab.id) }}>
+            {tab.label()}
+          </button>
+        ))}
+      </div>
+      <div className={css.panelContent}>
+        {activeTab === 'servers' && <ServersTab api={api} />}
+        {activeTab === 'session' && <SessionTab api={api} useSessions={useSessions} />}
+      </div>
+    </div>
+  )
+}

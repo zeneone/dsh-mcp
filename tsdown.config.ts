@@ -1,1 +1,177 @@
-LyoqCiAqIFN0YW5kYWxvbmUgYnVpbGQgY29uZmlnIGZvciB0aGUgZHNoLW1jcCBwbHVnaW4gKHNlbGYtY29udGFpbmVkIGNvcHkgb2YgdGhlCiAqIGRzaC13ZWItdWkgZmFtaWx5IHNoYXJlZC90c2Rvd24uY2xpZW50LnRzIHByZXNldCk6IHRoZSBub2RlLWhhbGYgbGliLwogKiAoaG9zdCBNQ1AgZW5naW5lICsgcm91dGVzICsgYWdlbnQgdG9vbHMpIHBsdXMgdGhlIGJyb3dzZXIgYnVuZGxlCiAqIGxpYi9jbGllbnQuanMgKGNsb3N1cmUtZmFjdG9yeSBhcnRpZmFjdCBmb3IgdGhlIEdVSSdzIF9fTW9kdWxlTG9hZGVyX18sCiAqIENTUyBNb2R1bGVzIGlubGluZWQgd2l0aCBhdXRvLWluamVjdGVkIDxzdHlsZSBkYXRhLXBsdWdpbj4pLiBUaGUgY2xpZW50CiAqIGVudHJ5IGlzIGF1dG8tZGV0ZWN0ZWQgYXQgc3JjL2NsaWVudC9pbmRleC50cy4KICovCmltcG9ydCB7IHJlYWRGaWxlIH0gZnJvbSAnbm9kZTpmcy9wcm9taXNlcycKaW1wb3J0IHsgZXhpc3RzU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IGJhc2VuYW1lLCBkaXJuYW1lLCBpc0Fic29sdXRlLCByZWxhdGl2ZSwgcmVzb2x2ZSBhcyByZXNvbHZlUGF0aCwgc2VwIH0gZnJvbSAnbm9kZTpwYXRoJwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAnbm9kZTp1cmwnCmltcG9ydCB0eXBlIHsgVXNlckNvbmZpZyB9IGZyb20gJ3RzZG93bicKaW1wb3J0IHsgdHJhbnNmb3JtIH0gZnJvbSAnbGlnaHRuaW5nY3NzJwoKLyoqIFRoZSBtb2R1bGUgc3BlY2lmaWVycyB0aGUgc2hlbGwgc2hhcmVzIGludG8gdGhlIGZyb3plbiBtb2R1bGUgdGFibGUuICovCmNvbnN0IFBMQVRGT1JNX01PRFVMRVMgPSBbCiAgJ3JlYWN0JywgJ3JlYWN0L2pzeC1ydW50aW1lJywgJ3JlYWN0LWRvbScsICdyZWFjdC1kb20vY2xpZW50JywgJ0BkZWVwc2Vlay1haS9jb3JkaXMnLAogICdAZGVlcHNlZWstYWkvZHNoLWNsaWVudC11aS1zbG90cycsCiAgJ0BkZWVwc2Vlay1haS9kc2gtY2xpZW50LXdlYi1yZWFjdCcsCiAgJ0BkZWVwc2Vlay1haS9kc2gtY2xpZW50LXVpLXByaW1pdGl2ZXMnLAogICdAZGVlcHNlZWstYWkvZHNoLWNsaWVudC1zY2hlbWEtZm9ybScsCl0gYXMgY29uc3QKCi8qKgogKiBXaXJlL3R5cGUgbGF5ZXJzIGEgY2xpZW50IGJ1bmRsZSBtYXkgaW5saW5lOiBicm93c2VyLXNhZmUgY29udHJhY3Qgc3VyZmFjZXMKICogd2l0aCBubyBydW50aW1lIGlkZW50aXR5IHRvIHNoYXJlLiBFdmVyeXRoaW5nIGVsc2UgdW5kZXIgQGRlZXBzZWVrLWFpLyogaXMKICogZWl0aGVyIGEgbW9kdWxlLXRhYmxlIGVudHJ5IChleHRlcm5hbCkgb3IgYSBsZWFrIHRoZSBwdXJpdHkgZ2F0ZSByZWplY3RzLgogKi8KY29uc3QgSU5MSU5FX1NBRkUgPSAvXkBkZWVwc2Vlay1haVwvZHNoLShob3N0LWFwaXByb3h5fHNlc3Npb258bGxtfHRvb2xzfGJyYW5kKShcL3wkKS8KCi8qKiBHZW5lcmF0ZWQgZGVzY3JpcHRvci9jb2RlYyBjb250cmlidXRpb24gd2l0aCBubyBzaGFyZWQgcnVudGltZSBpZGVudGl0eS4gKi8KY29uc3QgR0VORVJBVEVEX1JFTU9URSA9IC9eQGRlZXBzZWVrLWFpXC9kc2gtW2EtejAtOV0rKD86LVthLXowLTldKykqXC9yZW1vdGUkLwoKLyoqIERvY3VtZW50ZWQgcnVudGltZSBleGVtcHRpb246IHRoZSBzbmFwc2hvdC1zdG9yZSBlbmdpbmUgcmVob21lZCBwZW5kaW5nLiAqLwpjb25zdCBSVU5USU1FX1NUT1JFX0VYRU1QVElPTiA9ICdAZGVlcHNlZWstYWkvZHNoLWNsaWVudC1ydW50aW1lL2NsaWVudCcKCmNvbnN0IENMSUVOVF9FWFRFUk5BTFM6IHJlYWRvbmx5IHN0cmluZ1tdID0gWy4uLlBMQVRGT1JNX01PRFVMRVMsIFJVTlRJTUVfU1RPUkVfRVhFTVBUSU9OXQoKY29uc3QgUkVQT1NJVE9SWV9ST09UID0gZmlsZVVSTFRvUGF0aChuZXcgVVJMKCcuJywgaW1wb3J0Lm1ldGEudXJsKSkKCi8qKiBSZWJhc2UgYSBwaHlzaWNhbCBwYXRoIG9udG8gYSBwYWNrYWdlLXJlbGF0aXZlIGlkIHdoZW4gaXQgbGl2ZXMgdW5kZXIgdGhlIHBhY2thZ2UuICovCmZ1bmN0aW9uIHJlcG9zaXRvcnlSZWxhdGl2ZVBhdGgocGh5c2ljYWw6IHN0cmluZyk6IHN0cmluZyB7CiAgaWYgKCFpc0Fic29sdXRlKHBoeXNpY2FsKSkgcmV0dXJuIHBoeXNpY2FsCiAgY29uc3QgcmVwb3NpdG9yeVBhdGggPSByZWxhdGl2ZShSRVBPU0lUT1JZX1JPT1QsIHBoeXNpY2FsKS5zcGxpdChzZXApLmpvaW4oJy8nKQogIHJldHVybiByZXBvc2l0b3J5UGF0aC5zdGFydHNXaXRoKCcuLi8nKSA/IHBoeXNpY2FsIDogcmVwb3NpdG9yeVBhdGgKfQoKLyoqIFJlYmFzZSBhIHBoeXNpY2FsIGxpYi1yZWxhdGl2ZSBzb3VyY2Ugb250byBhIGJyb3dzZXIgVVJMIHRoYXQgbWlycm9ycyB0aGUgcGFja2FnZSBkaXJlY3Rvcmllcy4gKi8KZnVuY3Rpb24gYnJvd3NlclNvdXJjZVBhdGgoc291cmNlOiBzdHJpbmcsIHNvdXJjZW1hcFBhdGg6IHN0cmluZyk6IHN0cmluZyB7CiAgaWYgKCFzb3VyY2Uuc3RhcnRzV2l0aCgnLicpKSByZXR1cm4gc291cmNlCiAgY29uc3QgcGh5c2ljYWxTb3VyY2UgPSByZXNvbHZlUGF0aChkaXJuYW1lKHNvdXJjZW1hcFBhdGgpLCBzb3VyY2UpCiAgY29uc3QgcmVwb3NpdG9yeVBhdGggPSByZWxhdGl2ZShSRVBPU0lUT1JZX1JPT1QsIHBoeXNpY2FsU291cmNlKS5zcGxpdChzZXApLmpvaW4oJy8nKQogIHJldHVybiByZXBvc2l0b3J5UGF0aC5zdGFydHNXaXRoKCdzcmMvJykgPyBgLi4vLi4vLi4vJHtyZXBvc2l0b3J5UGF0aH1gIDogc291cmNlCn0KCi8qKiBDU1MgTW9kdWxlcyB2aXJ0dWFsIGlkIHdyYXBwZXIgKHRoZSBzdWZmaXggbXVzdCBub3QgZW5kIGluIC5jc3MpLiAqLwpjb25zdCBDU1NfVklSVFVBTF9QUkVGSVggPSAnXDBkc2gtY3NzOicKY29uc3QgQ1NTX1ZJUlRVQUxfU1VGRklYID0gJy5tanMnCgovKiogUmVzb2x2ZSBhbiBlbWl0dGVkIEpTIGFzc2V0IGltcG9ydCBhZ2FpbnN0IGl0cyBzb3VyY2UtdHJlZSBjb3VudGVycGFydC4gKi8KZnVuY3Rpb24gc291cmNlQXNzZXRQYXRoKHNvdXJjZTogc3RyaW5nLCBpbXBvcnRlcjogc3RyaW5nKTogc3RyaW5nIHsKICBjb25zdCBlbWl0dGVkID0gcmVzb2x2ZVBhdGgoZGlybmFtZShpbXBvcnRlciksIHNvdXJjZSkKICBpZiAoZXhpc3RzU3luYyhlbWl0dGVkKSkgcmV0dXJuIGVtaXR0ZWQKICBjb25zdCBtYXJrZXIgPSBgJHtzZXB9bGliJHtzZXB9dHlwZXMke3NlcH1gCiAgY29uc3QgYm91bmRhcnkgPSBlbWl0dGVkLmluZGV4T2YobWFya2VyKQogIGlmIChib3VuZGFyeSA8IDApIHJldHVybiBlbWl0dGVkCiAgcmV0dXJuIHJlc29sdmVQYXRoKGVtaXR0ZWQuc2xpY2UoMCwgYm91bmRhcnkpLCAnc3JjJywgZW1pdHRlZC5zbGljZShib3VuZGFyeSArIG1hcmtlci5sZW5ndGgpKQp9Cgpjb25zdCBJRCA9ICdkc2gtbWNwJwoKLyoqIE5vZGUtaGFsZiBleHRlcm5hbHM6IHRoZSBjb3JkaXMgZnJhbWV3b3JrIGFuZCB0aGUgZHNoIFNESyBwZWVycyByZXNvbHZlIGF0CiAqIHJ1bnRpbWUgZnJvbSB0aGUgZHNoIHByb2ZpbGUgdHJlZSwgbmV2ZXIgZnJvbSB0aGlzIHBhY2thZ2UncyBpbnN0YWxsLiAqLwpjb25zdCBMSUJfRVhURVJOQUxTOiByZWFkb25seSAoc3RyaW5nIHwgUmVnRXhwKVtdID0gWwogICdAZGVlcHNlZWstYWkvY29yZGlzJywKICAnQGRlZXBzZWVrLWFpL2RzaC1ob3N0LXdlYnNlcnZlcicsCiAgJ0BkZWVwc2Vlay1haS9kc2gtbGxtJywKICAnQGRlZXBzZWVrLWFpL2RzaC1zZXR0aW5ncycsCiAgJ0BkZWVwc2Vlay1haS9kc2gtc3lzdGVtLXByb21wdCcsCiAgJ0BkZWVwc2Vlay1haS9kc2gtdG9vbHMnLAogICdAZGVlcHNlZWstYWkvZHNoLWFnZW50JywKICAnQGRlZXBzZWVrLWFpL2RzaC1zZXNzaW9uJywKXQoKY29uc3QgbGliQ29uZmlnOiBVc2VyQ29uZmlnID0gewogIG5hbWU6IElELAogIGVudHJ5OiBbJ3NyYy9pbmRleC50cycsICdzcmMvc3RvcmUudHMnLCAnc3JjL2VuZ2luZS9icmlkZ2UudHMnXSwKICBvdXREaXI6ICdsaWInLAogIGZvcm1hdDogWydlc20nXSwKICBwbGF0Zm9ybTogJ25vZGUnLAogIHRhcmdldDogJ2VzMjAyNCcsCiAgZml4ZWRFeHRlbnNpb246IGZhbHNlLAogIGR0czogZmFsc2UsCiAgY2xlYW46IGZhbHNlLAogIGV4dGVybmFsOiBbLi4uTElCX0VYVEVSTkFMU10sCn0KCmNvbnN0IGNsaWVudENvbmZpZzogVXNlckNvbmZpZyA9IHsKICBuYW1lOiBgJHtJRH0vY2xpZW50YCwKICBlbnRyeTogeyBjbGllbnQ6ICdzcmMvY2xpZW50L2luZGV4LnRzJyB9LAogIG91dERpcjogJ2xpYicsCiAgZm9ybWF0OiAnY2pzJywKICBwbGF0Zm9ybTogJ2Jyb3dzZXInLAogIHNvdXJjZW1hcDogdHJ1ZSwKICBjbGVhbjogZmFsc2UsCiAgZXh0ZXJuYWw6IFsuLi5DTElFTlRfRVhURVJOQUxTXSwKICBkZWZpbmU6IHsKICAgICdwcm9jZXNzLmVudi5OT0RFX0VOVic6IEpTT04uc3RyaW5naWZ5KHByb2Nlc3MuZW52Lk5PREVfRU5WID8/ICdwcm9kdWN0aW9uJyksCiAgICAnaW1wb3J0Lm1ldGEuZW52Lk1PREUnOiBKU09OLnN0cmluZ2lmeShwcm9jZXNzLmVudi5OT0RFX0VOViA/PyAncHJvZHVjdGlvbicpLAogICAgJ2ltcG9ydC5tZXRhLmVudic6IEpTT04uc3RyaW5naWZ5KHsgTU9ERTogcHJvY2Vzcy5lbnYuTk9ERV9FTlYgPz8gJ3Byb2R1Y3Rpb24nIH0pLAogIH0sCiAgbm9FeHRlcm5hbDogKGlkOiBzdHJpbmcpID0+IChDTElFTlRfRVhURVJOQUxTLmluY2x1ZGVzKGlkKSA/IHVuZGVmaW5lZCA6IHRydWUpLAogIHBsdWdpbnM6IFt7CiAgICAvLyBCdW5kbGUgcHVyaXR5IGdhdGU6IHBsYXRmb3JtIHNlZWQgZW50cmllcyBzdGF5IGV4dGVybmFsLCBpbmxpbmUtc2FmZQogICAgLy8gd2lyZSBsYXllcnMgaW5saW5lLCBhbmQgZXZlcnkgb3RoZXIgQGRlZXBzZWVrLWFpIHZhbHVlIGltcG9ydCBpcyBhCiAgICAvLyBidWlsZCBlcnJvciAoY3Jvc3MtcGx1Z2luIGNvbGxhYm9yYXRpb24gZ29lcyB0aHJvdWdoIGNvcmRpcyBzZXJ2aWNlcykuCiAgICBuYW1lOiAnZHNoLWNsaWVudC1idW5kbGUtcHVyaXR5JywKICAgIHJlc29sdmVJZChzb3VyY2U6IHN0cmluZykgewogICAgICBpZiAoIXNvdXJjZS5zdGFydHNXaXRoKCdAZGVlcHNlZWstYWkvJykpIHJldHVybiBudWxsCiAgICAgIGlmIChDTElFTlRfRVhURVJOQUxTLmluY2x1ZGVzKHNvdXJjZSkpIHJldHVybiBudWxsCiAgICAgIGlmIChJTkxJTkVfU0FGRS50ZXN0KHNvdXJjZSkgfHwgR0VORVJBVEVEX1JFTU9URS50ZXN0KHNvdXJjZSkpIHJldHVybiBudWxsCiAgICAgIHRocm93IG5ldyBFcnJvcigKICAgICAgICBgY2xpZW50IGJ1bmRsZSBwdXJpdHk6ICIke3NvdXJjZX0iIGlzIG5vdCBhIHBsYXRmb3JtIG1vZHVsZSwgYW4gaW5saW5lLXNhZmUgd2lyZSBsYXllciwgb3IgYSBnZW5lcmF0ZWQgL3JlbW90ZSBjb250cmlidXRpb24g4oCUIGAgKwogICAgICAgICdjcm9zcy1wbHVnaW4gdmFsdWUgaW1wb3J0cyBhcmUgZm9yYmlkZGVuOyBjb2xsYWJvcmF0ZSB0aHJvdWdoIGNvcmRpcyBzZXJ2aWNlcyAodHlwZS1vbmx5IGltcG9ydHMgYXJlIGVyYXNlZCknLAogICAgICApCiAgICB9LAogIH0sIHsKICAgIG5hbWU6ICdkc2gtY3NzLW1vZHVsZXMtaW5saW5lJywKICAgIHJlc29sdmVJZChzb3VyY2U6IHN0cmluZywgaW1wb3J0ZXI6IHN0cmluZyB8IHVuZGVmaW5lZCkgewogICAgICBpZiAoIXNvdXJjZS5lbmRzV2l0aCgnLm1vZHVsZS5jc3MnKSkgcmV0dXJuIG51bGwKICAgICAgY29uc3QgYWJzID0gaW1wb3J0ZXIgIT09IHVuZGVmaW5lZCA/IHNvdXJjZUFzc2V0UGF0aChzb3VyY2UsIGltcG9ydGVyKSA6IHNvdXJjZQogICAgICByZXR1cm4gQ1NTX1ZJUlRVQUxfUFJFRklYICsgcmVwb3NpdG9yeVJlbGF0aXZlUGF0aChhYnMpICsgQ1NTX1ZJUlRVQUxfU1VGRklYCiAgICB9LAogICAgYXN5bmMgbG9hZCh2aXJ0dWFsSWQ6IHN0cmluZykgewogICAgICBpZiAoIXZpcnR1YWxJZC5zdGFydHNXaXRoKENTU19WSVJUVUFMX1BSRUZJWCkpIHJldHVybiBudWxsCiAgICAgIGNvbnN0IGZpbGVJZCA9IHZpcnR1YWxJZC5zbGljZShDU1NfVklSVFVBTF9QUkVGSVgubGVuZ3RoLCAtQ1NTX1ZJUlRVQUxfU1VGRklYLmxlbmd0aCkKICAgICAgY29uc3QgcGh5c2ljYWwgPSBpc0Fic29sdXRlKGZpbGVJZCkgPyBmaWxlSWQgOiByZXNvbHZlUGF0aChSRVBPU0lUT1JZX1JPT1QsIGZpbGVJZCkKICAgICAgdGhpcy5hZGRXYXRjaEZpbGUocGh5c2ljYWwpCiAgICAgIGNvbnN0IHNvdXJjZSA9IGF3YWl0IHJlYWRGaWxlKHBoeXNpY2FsKQogICAgICBjb25zdCB7IGNvZGUsIGV4cG9ydHM6IGNzc0V4cG9ydHMgfSA9IHRyYW5zZm9ybSh7CiAgICAgICAgZmlsZW5hbWU6IGZpbGVJZCwKICAgICAgICBjb2RlOiBzb3VyY2UsCiAgICAgICAgY3NzTW9kdWxlczogeyBwYXR0ZXJuOiAnW2hhc2hdX1tsb2NhbF0nIH0sCiAgICAgICAgbWluaWZ5OiB0cnVlLAogICAgICB9KQogICAgICBjb25zdCBjbGFzc01hcDogUmVjb3JkPHN0cmluZywgc3RyaW5nPiA9IHt9CiAgICAgIGZvciAoY29uc3QgW2xvY2FsLCBleHBdIG9mIE9iamVjdC5lbnRyaWVzKGNzc0V4cG9ydHMgPz8ge30pLnNvcnQoKFthXSwgW2JdKSA9PiBhIDwgYiA/IC0xIDogYSA+IGIgPyAxIDogMCkpIHsKICAgICAgICBjbGFzc01hcFtsb2NhbF0gPSBleHAubmFtZQogICAgICB9CiAgICAgIGNvbnN0IHRhZ0lkID0gYCR7SUR9LyR7YmFzZW5hbWUoZmlsZUlkKX1gCiAgICAgIHJldHVybiBbCiAgICAgICAgYGNvbnN0IGNzcyA9ICR7SlNPTi5zdHJpbmdpZnkoY29kZS50b1N0cmluZygpKX07YCwKICAgICAgICBgY29uc3QgdGFnSWQgPSAke0pTT04uc3RyaW5naWZ5KHRhZ0lkKX07YCwKICAgICAgICBgaWYgKHR5cGVvZiBkb2N1bWVudCAhPT0gXCd1bmRlZmluZWRcJyAmJiBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKFwnc3R5bGVbZGF0YS1wbHVnaW4tY3NzPVwnICsgSlNPTi5zdHJpbmdpZnkodGFnSWQpICsgXCddXCcpID09PSBudWxsKSB7YCwKICAgICAgICBgICBjb25zdCB0YWcgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwnc3R5bGVcJyk7YCwKICAgICAgICBgICB0YWcuZGF0YXNldC5wbHVnaW4gPSAke0pTT04uc3RyaW5naWZ5KElEKX07YCwKICAgICAgICBgICB0YWcuZGF0YXNldC5wbHVnaW5Dc3MgPSB0YWdJZDtgLAogICAgICAgIGAgIHRhZy50ZXh0Q29udGVudCA9IGNzcztgLAogICAgICAgIGAgIGRvY3VtZW50LmhlYWQuYXBwZW5kQ2hpbGQodGFnKTtgLAogICAgICAgIGB9YCwKICAgICAgICBgZXhwb3J0IGRlZmF1bHQgJHtKU09OLnN0cmluZ2lmeShjbGFzc01hcCl9O2AsCiAgICAgIF0uam9pbignXG4nKQogICAgfSwKICB9XSwKICBvdXRwdXRPcHRpb25zOiB7CiAgICBlbnRyeUZpbGVOYW1lczogJ2NsaWVudC5qcycsCiAgICBzb3VyY2VtYXBQYXRoVHJhbnNmb3JtOiBicm93c2VyU291cmNlUGF0aCwKICAgIGJhbm5lcjogYHdpbmRvdy5fX01vZHVsZUxvYWRlcl9fLmxvYWQoeyBpZDogJHtKU09OLnN0cmluZ2lmeShJRCl9LCBmYWN0b3J5OiAocmVxdWlyZSkgPT4ge2AsCiAgICBmb290ZXI6ICdyZXR1cm4gbW9kdWxlLmV4cG9ydHM7IH0gfSk7JywKICAgIGludHJvOiAndmFyIG1vZHVsZSA9IHsgZXhwb3J0czoge30gfTsgdmFyIGV4cG9ydHMgPSBtb2R1bGUuZXhwb3J0czsnLAogIH0sCn0KCmV4cG9ydCBkZWZhdWx0IChwcm9jZXNzLmVudi5EU0hfQlVJTERfRkFDRSA9PT0gJ2hvc3QnKQogID8gW2xpYkNvbmZpZ10KICA6IFtsaWJDb25maWcsIGNsaWVudENvbmZpZ10K
+/**
+ * Standalone build config for the dsh-mcp plugin (self-contained copy of the
+ * dsh-web-ui family shared/tsdown.client.ts preset): the node-half lib/
+ * (host MCP engine + routes + agent tools) plus the browser bundle
+ * lib/client.js (closure-factory artifact for the GUI's __ModuleLoader__,
+ * CSS Modules inlined with auto-injected <style data-plugin>). The client
+ * entry is auto-detected at src/client/index.ts.
+ */
+import { readFile } from 'node:fs/promises'
+import { existsSync } from 'node:fs'
+import { basename, dirname, isAbsolute, relative, resolve as resolvePath, sep } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import type { UserConfig } from 'tsdown'
+import { transform } from 'lightningcss'
+
+/** The module specifiers the shell shares into the frozen module table. */
+const PLATFORM_MODULES = [
+  'react', 'react/jsx-runtime', 'react-dom', 'react-dom/client', '@deepseek-ai/cordis',
+  '@deepseek-ai/dsh-client-ui-slots',
+  '@deepseek-ai/dsh-client-web-react',
+  '@deepseek-ai/dsh-client-ui-primitives',
+  '@deepseek-ai/dsh-client-schema-form',
+] as const
+
+/**
+ * Wire/type layers a client bundle may inline: browser-safe contract surfaces
+ * with no runtime identity to share. Everything else under @deepseek-ai/* is
+ * either a module-table entry (external) or a leak the purity gate rejects.
+ */
+const INLINE_SAFE = /^@deepseek-ai\/dsh-(host-apiproxy|session|llm|tools|brand)(\/|$)/
+
+/** Generated descriptor/codec contribution with no shared runtime identity. */
+const GENERATED_REMOTE = /^@deepseek-ai\/dsh-[a-z0-9]+(?:-[a-z0-9]+)*\/remote$/
+
+/** Documented runtime exemption: the snapshot-store engine rehomed pending. */
+const RUNTIME_STORE_EXEMPTION = '@deepseek-ai/dsh-client-runtime/client'
+
+const CLIENT_EXTERNALS: readonly string[] = [...PLATFORM_MODULES, RUNTIME_STORE_EXEMPTION]
+
+const REPOSITORY_ROOT = fileURLToPath(new URL('.', import.meta.url))
+
+/** Rebase a physical path onto a package-relative id when it lives under the package. */
+function repositoryRelativePath(physical: string): string {
+  if (!isAbsolute(physical)) return physical
+  const repositoryPath = relative(REPOSITORY_ROOT, physical).split(sep).join('/')
+  return repositoryPath.startsWith('../') ? physical : repositoryPath
+}
+
+/** Rebase a physical lib-relative source onto a browser URL that mirrors the package directories. */
+function browserSourcePath(source: string, sourcemapPath: string): string {
+  if (!source.startsWith('.')) return source
+  const physicalSource = resolvePath(dirname(sourcemapPath), source)
+  const repositoryPath = relative(REPOSITORY_ROOT, physicalSource).split(sep).join('/')
+  return repositoryPath.startsWith('src/') ? `../../../${repositoryPath}` : source
+}
+
+/** CSS Modules virtual id wrapper (the suffix must not end in .css). */
+const CSS_VIRTUAL_PREFIX = '\0dsh-css:'
+const CSS_VIRTUAL_SUFFIX = '.mjs'
+
+/** Resolve an emitted JS asset import against its source-tree counterpart. */
+function sourceAssetPath(source: string, importer: string): string {
+  const emitted = resolvePath(dirname(importer), source)
+  if (existsSync(emitted)) return emitted
+  const marker = `${sep}lib${sep}types${sep}`
+  const boundary = emitted.indexOf(marker)
+  if (boundary < 0) return emitted
+  return resolvePath(emitted.slice(0, boundary), 'src', emitted.slice(boundary + marker.length))
+}
+
+const ID = 'dsh-mcp'
+
+/** Node-half externals: the cordis framework and the dsh SDK peers resolve at
+ * runtime from the dsh profile tree, never from this package's install. */
+const LIB_EXTERNALS: readonly (string | RegExp)[] = [
+  '@deepseek-ai/cordis',
+  '@deepseek-ai/dsh-host-webserver',
+  '@deepseek-ai/dsh-llm',
+  '@deepseek-ai/dsh-settings',
+  '@deepseek-ai/dsh-system-prompt',
+  '@deepseek-ai/dsh-tools',
+  '@deepseek-ai/dsh-agent',
+  '@deepseek-ai/dsh-session',
+]
+
+const libConfig: UserConfig = {
+  name: ID,
+  entry: ['src/index.ts', 'src/store.ts', 'src/engine/bridge.ts'],
+  outDir: 'lib',
+  format: ['esm'],
+  platform: 'node',
+  target: 'es2024',
+  fixedExtension: false,
+  dts: false,
+  clean: false,
+  external: [...LIB_EXTERNALS],
+}
+
+const clientConfig: UserConfig = {
+  name: `${ID}/client`,
+  entry: { client: 'src/client/index.ts' },
+  outDir: 'lib',
+  format: 'cjs',
+  platform: 'browser',
+  sourcemap: true,
+  clean: false,
+  external: [...CLIENT_EXTERNALS],
+  define: {
+    'process.env.NODE_ENV': JSON.stringify(process.env.NODE_ENV ?? 'production'),
+    'import.meta.env.MODE': JSON.stringify(process.env.NODE_ENV ?? 'production'),
+    'import.meta.env': JSON.stringify({ MODE: process.env.NODE_ENV ?? 'production' }),
+  },
+  noExternal: (id: string) => (CLIENT_EXTERNALS.includes(id) ? undefined : true),
+  plugins: [{
+    // Bundle purity gate: platform seed entries stay external, inline-safe
+    // wire layers inline, and every other @deepseek-ai value import is a
+    // build error (cross-plugin collaboration goes through cordis services).
+    name: 'dsh-client-bundle-purity',
+    resolveId(source: string) {
+      if (!source.startsWith('@deepseek-ai/')) return null
+      if (CLIENT_EXTERNALS.includes(source)) return null
+      if (INLINE_SAFE.test(source) || GENERATED_REMOTE.test(source)) return null
+      throw new Error(
+        `client bundle purity: "${source}" is not a platform module, an inline-safe wire layer, or a generated /remote contribution — ` +
+        'cross-plugin value imports are forbidden; collaborate through cordis services (type-only imports are erased)',
+      )
+    },
+  }, {
+    name: 'dsh-css-modules-inline',
+    resolveId(source: string, importer: string | undefined) {
+      if (!source.endsWith('.module.css')) return null
+      const abs = importer !== undefined ? sourceAssetPath(source, importer) : source
+      return CSS_VIRTUAL_PREFIX + repositoryRelativePath(abs) + CSS_VIRTUAL_SUFFIX
+    },
+    async load(virtualId: string) {
+      if (!virtualId.startsWith(CSS_VIRTUAL_PREFIX)) return null
+      const fileId = virtualId.slice(CSS_VIRTUAL_PREFIX.length, -CSS_VIRTUAL_SUFFIX.length)
+      const physical = isAbsolute(fileId) ? fileId : resolvePath(REPOSITORY_ROOT, fileId)
+      this.addWatchFile(physical)
+      const source = await readFile(physical)
+      const { code, exports: cssExports } = transform({
+        filename: fileId,
+        code: source,
+        cssModules: { pattern: '[hash]_[local]' },
+        minify: true,
+      })
+      const classMap: Record<string, string> = {}
+      for (const [local, exp] of Object.entries(cssExports ?? {}).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0)) {
+        classMap[local] = exp.name
+      }
+      const tagId = `${ID}/${basename(fileId)}`
+      return [
+        `const css = ${JSON.stringify(code.toString())};`,
+        `const tagId = ${JSON.stringify(tagId)};`,
+        `if (typeof document !== \'undefined\' && document.querySelector(\'style[data-plugin-css=\' + JSON.stringify(tagId) + \']\') === null) {`,
+        `  const tag = document.createElement(\'style\');`,
+        `  tag.dataset.plugin = ${JSON.stringify(ID)};`,
+        `  tag.dataset.pluginCss = tagId;`,
+        `  tag.textContent = css;`,
+        `  document.head.appendChild(tag);`,
+        `}`,
+        `export default ${JSON.stringify(classMap)};`,
+      ].join('\n')
+    },
+  }],
+  outputOptions: {
+    entryFileNames: 'client.js',
+    sourcemapPathTransform: browserSourcePath,
+    banner: `window.__ModuleLoader__.load({ id: ${JSON.stringify(ID)}, factory: (require) => {`,
+    footer: 'return module.exports; } });',
+    intro: 'var module = { exports: {} }; var exports = module.exports;',
+  },
+}
+
+export default (process.env.DSH_BUILD_FACE === 'host')
+  ? [libConfig]
+  : [libConfig, clientConfig]

@@ -1,1 +1,330 @@
-LyoqCiAqIE1DUCBzZXJ2ZXIgY29uZmlnIHN0b3JlOiBvbmUgSlNPTiBmaWxlIChgfi8uZHNoL2RzaC1tY3AuanNvbmApIGhvbGRpbmcKICogZXZlcnkgTUNQIHNlcnZlciBlbnRyeSBwbHVzIHRoZSBwZXItc2Vzc2lvbiBjb25uZWN0aW9uIHNlbGVjdGlvbnMsIHdyaXR0ZW4KICogYXRvbWljYWxseSAodG1wICsgcmVuYW1lKS4gVHJhbnNwb3J0IHNlY3JldHMgKHN0ZGlvIGVudiB2YWx1ZXMsIEhUVFAgaGVhZGVyCiAqIHZhbHVlcyBzdWNoIGFzIEF1dGhvcml6YXRpb24pIGxpdmUgaW4gdGhpcyB1c2VyLW93bmVkIGZpbGUgaW4gcGxhaW50ZXh0IOKAlAogKiB0aGUgc2FtZSB0cnVzdCBtb2RlbCBhcyBkc2gtc3NoJ3MgcGFzc3dvcmQgc3RvcmU7IGRvY3VtZW50IGl0LCBuZXZlciBsb2cKICogaXQsIGFuZCBuZXZlciByZXR1cm4gaXQgdG8gdGhlIGJyb3dzZXIgb3IgdGhlIG1vZGVsLgogKi8KCmltcG9ydCB7IGV4aXN0c1N5bmMsIG1rZGlyU3luYywgcmVhZEZpbGVTeW5jLCByZW5hbWVTeW5jLCBzdGF0U3luYywgd3JpdGVGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IGhvbWVkaXIgfSBmcm9tICdub2RlOm9zJwppbXBvcnQgeyBkaXJuYW1lLCBqb2luLCByZXNvbHZlIH0gZnJvbSAnbm9kZTpwYXRoJwppbXBvcnQgdHlwZSB7IE1jcE9BdXRoQ29uZmlnLCBNY3BTZXJ2ZXJFbnRyeSwgTWNwU2VydmVyUGF5bG9hZCwgTWNwVHJhbnNwb3J0Q29uZmlnIH0gZnJvbSAnLi9wcm90b2NvbC50cycKCi8qKiBGaWxlIGZvcm1hdCB2ZXJzaW9uLiAqLwpjb25zdCBGT1JNQVRfVkVSU0lPTiA9IDEKCi8qKiBTdG9yZSBmaWxlIGxvY2F0aW9uOiA8aG9tZT4vLmRzaC9kc2gtbWNwLmpzb24uICovCmV4cG9ydCBmdW5jdGlvbiBzdG9yZVBhdGgoKTogc3RyaW5nIHsKICByZXR1cm4gam9pbihob21lZGlyKCksICcuZHNoJywgJ2RzaC1tY3AuanNvbicpCn0KCi8qKiBTZXJ2ZXIgaWQgZ3JhbW1hcjogdGhlIHNhbWUgbmFtZXNwYWNlIHJ1bGUgdGhlIHRvb2wtbmFtZSBjb250cmFjdCBuZWVkcy4gKi8KY29uc3QgSURfUkUgPSAvXlthLXpBLVowLTlfLV17MSwzMn0kLwoKLyoqIFZhbGlkYXRlIGEgc2VydmVyIGlkIGZvciBjcmVhdGlvbi9yZW5hbWluZy4gKi8KZXhwb3J0IGZ1bmN0aW9uIHZhbGlkYXRlU2VydmVySWQoaWQ6IHN0cmluZyk6IHN0cmluZyB8IHVuZGVmaW5lZCB7CiAgaWYgKCFJRF9SRS50ZXN0KGlkKSkgcmV0dXJuICdpZCBtdXN0IGJlIDEtMzIgbGV0dGVycywgZGlnaXRzLCBoeXBoZW5zIG9yIHVuZGVyc2NvcmVzJwogIHJldHVybiB1bmRlZmluZWQKfQoKLyoqIERlZmF1bHQgcGVyLXRvb2wtY2FsbCB0aW1lb3V0IChtcykuICovCmV4cG9ydCBjb25zdCBERUZBVUxUX1RPT0xfQ0FMTF9USU1FT1VUX01TID0gNjBfMDAwCgovKiogVmFsaWRhdGUgYSB0cmFuc3BvcnQgY29uZmlnOyByZXR1cm5zIGEgbWVzc2FnZSBvciB1bmRlZmluZWQuICovCmV4cG9ydCBmdW5jdGlvbiB2YWxpZGF0ZVRyYW5zcG9ydCh0cmFuc3BvcnQ6IHVua25vd24pOiBzdHJpbmcgfCB1bmRlZmluZWQgewogIGlmICh0eXBlb2YgdHJhbnNwb3J0ICE9PSAnb2JqZWN0JyB8fCB0cmFuc3BvcnQgPT09IG51bGwpIHJldHVybiAndHJhbnNwb3J0IGlzIHJlcXVpcmVkJwogIGNvbnN0IHQgPSB0cmFuc3BvcnQgYXMgUmVjb3JkPHN0cmluZywgdW5rbm93bj4KICBpZiAodC50eXBlID09PSAnc3RkaW8nKSB7CiAgICBpZiAodHlwZW9mIHQuY29tbWFuZCAhPT0gJ3N0cmluZycgfHwgdC5jb21tYW5kLnRyaW0oKSA9PT0gJycpIHJldHVybiAndHJhbnNwb3J0LmNvbW1hbmQgaXMgcmVxdWlyZWQgZm9yIHN0ZGlvJwogICAgaWYgKHQuYXJncyAhPT0gdW5kZWZpbmVkICYmICghQXJyYXkuaXNBcnJheSh0LmFyZ3MpIHx8IHQuYXJncy5zb21lKHggPT4gdHlwZW9mIHggIT09ICdzdHJpbmcnKSkpIHJldHVybiAndHJhbnNwb3J0LmFyZ3MgbXVzdCBiZSBhbiBhcnJheSBvZiBzdHJpbmdzJwogICAgaWYgKHQuZW52ICE9PSB1bmRlZmluZWQgJiYgKHR5cGVvZiB0LmVudiAhPT0gJ29iamVjdCcgfHwgdC5lbnYgPT09IG51bGwgfHwgQXJyYXkuaXNBcnJheSh0LmVudikpKSByZXR1cm4gJ3RyYW5zcG9ydC5lbnYgbXVzdCBiZSBhbiBvYmplY3Qgb2Ygc3RyaW5ncycKICAgIGlmICh0LmN3ZCAhPT0gdW5kZWZpbmVkICYmIHR5cGVvZiB0LmN3ZCAhPT0gJ3N0cmluZycpIHJldHVybiAndHJhbnNwb3J0LmN3ZCBtdXN0IGJlIGEgc3RyaW5nJwogICAgcmV0dXJuIHVuZGVmaW5lZAogIH0KICBpZiAodC50eXBlID09PSAnc3RyZWFtYWJsZS1odHRwJyB8fCB0LnR5cGUgPT09ICdzc2UnKSB7CiAgICBpZiAodHlwZW9mIHQudXJsICE9PSAnc3RyaW5nJyB8fCB0LnVybC50cmltKCkgPT09ICcnKSByZXR1cm4gYHRyYW5zcG9ydC51cmwgaXMgcmVxdWlyZWQgZm9yICR7dC50eXBlfWAKICAgIHRyeSB7CiAgICAgIG5ldyBVUkwodC51cmwpCiAgICB9IGNhdGNoIHsKICAgICAgcmV0dXJuICd0cmFuc3BvcnQudXJsIG11c3QgYmUgYSB2YWxpZCBVUkwnCiAgICB9CiAgICBpZiAodC5oZWFkZXJzICE9PSB1bmRlZmluZWQgJiYgKHR5cGVvZiB0LmhlYWRlcnMgIT09ICdvYmplY3QnIHx8IHQuaGVhZGVycyA9PT0gbnVsbCB8fCBBcnJheS5pc0FycmF5KHQuaGVhZGVycykpKSByZXR1cm4gJ3RyYW5zcG9ydC5oZWFkZXJzIG11c3QgYmUgYW4gb2JqZWN0IG9mIHN0cmluZ3MnCiAgICByZXR1cm4gdW5kZWZpbmVkCiAgfQogIHJldHVybiAndHJhbnNwb3J0LnR5cGUgbXVzdCBiZSBzdGRpbywgc3RyZWFtYWJsZS1odHRwIG9yIHNzZScKfQoKLyoqIFZhbGlkYXRlIGFuIE9BdXRoIGNvbmZpZzsgcmV0dXJucyBhIG1lc3NhZ2Ugb3IgdW5kZWZpbmVkLiAqLwpleHBvcnQgZnVuY3Rpb24gdmFsaWRhdGVPQXV0aCh2YWx1ZTogdW5rbm93bik6IHN0cmluZyB8IHVuZGVmaW5lZCB7CiAgaWYgKHR5cGVvZiB2YWx1ZSAhPT0gJ29iamVjdCcgfHwgdmFsdWUgPT09IG51bGwgfHwgQXJyYXkuaXNBcnJheSh2YWx1ZSkpIHJldHVybiAnb2F1dGggbXVzdCBiZSBhbiBvYmplY3QnCiAgY29uc3Qgb2F1dGggPSB2YWx1ZSBhcyBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPgogIGlmICh0eXBlb2Ygb2F1dGguZW5hYmxlZCAhPT0gJ2Jvb2xlYW4nKSByZXR1cm4gJ29hdXRoLmVuYWJsZWQgbXVzdCBiZSBhIGJvb2xlYW4nCiAgcmV0dXJuIHVuZGVmaW5lZAp9CgovKiogTm9ybWFsaXplIGFuIE9BdXRoIGNvbmZpZyBwYXlsb2FkIHRvIGl0cyBzdG9yZWQgc2hhcGUuICovCmZ1bmN0aW9uIG5vcm1hbGl6ZU9BdXRoKHZhbHVlOiBNY3BPQXV0aENvbmZpZyk6IE1jcE9BdXRoQ29uZmlnIHsKICByZXR1cm4geyBlbmFibGVkOiB2YWx1ZS5lbmFibGVkID09PSB0cnVlIH0KfQoKLyoqIE5vcm1hbGl6ZSBhIHRyYW5zcG9ydCBwYXlsb2FkIHRvIGl0cyBzdG9yZWQgc2hhcGUuICovCmZ1bmN0aW9uIG5vcm1hbGl6ZVRyYW5zcG9ydCh0cmFuc3BvcnQ6IE1jcFRyYW5zcG9ydENvbmZpZyk6IE1jcFRyYW5zcG9ydENvbmZpZyB7CiAgaWYgKHRyYW5zcG9ydC50eXBlID09PSAnc3RkaW8nKSB7CiAgICByZXR1cm4gewogICAgICB0eXBlOiAnc3RkaW8nLAogICAgICBjb21tYW5kOiB0cmFuc3BvcnQuY29tbWFuZC50cmltKCksCiAgICAgIGFyZ3M6IFsuLi4odHJhbnNwb3J0LmFyZ3MgPz8gW10pXSwKICAgICAgZW52OiB7IC4uLih0cmFuc3BvcnQuZW52ID8/IHt9KSB9LAogICAgICBjd2Q6IHRyYW5zcG9ydC5jd2QgPz8gJycsCiAgICB9CiAgfQogIHJldHVybiB7CiAgICB0eXBlOiB0cmFuc3BvcnQudHlwZSwKICAgIHVybDogdHJhbnNwb3J0LnVybC50cmltKCksCiAgICBoZWFkZXJzOiB7IC4uLih0cmFuc3BvcnQuaGVhZGVycyA/PyB7fSkgfSwKICB9Cn0KCmludGVyZmFjZSBTdG9yZUZpbGUgewogIHZlcnNpb246IG51bWJlcgogIHNlcnZlcnM6IE1jcFNlcnZlckVudHJ5W10KICAvKiogc2Vzc2lvbklkIC0+IHNlcnZlciBpZHMgY29ubmVjdGVkIGluIHRoYXQgc2Vzc2lvbiAoYWJzZW50ID0gYWxsIGVuYWJsZWQpLiAqLwogIHNlc3Npb25TZWxlY3Rpb25zOiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmdbXT4KfQoKLyoqCiAqIFRoZSBNQ1Agc2VydmVyIHN0b3JlLiBQdXJlIGZpbGUgSS9PIOKAlCBubyBjb3JkaXMgZGVwZW5kZW5jeSwgdW5pdC10ZXN0YWJsZS4KICovCmV4cG9ydCBjbGFzcyBNY3BTZXJ2ZXJTdG9yZSB7CiAgLyoqIFRoZSBKU09OIGZpbGUgcGF0aC4gKi8KICByZWFkb25seSBwYXRoOiBzdHJpbmcKCiAgLyoqCiAgICogQHBhcmFtIHBhdGggLSBzdG9yZSBmaWxlIHBhdGggKGRlZmF1bHRzIHRvIHRoZSBzdGFuZGFyZCBsb2NhdGlvbikuCiAgICovCiAgY29uc3RydWN0b3IocGF0aD86IHN0cmluZykgewogICAgdGhpcy5wYXRoID0gcmVzb2x2ZShwYXRoID8/IHN0b3JlUGF0aCgpKQogIH0KCiAgLyoqIExvYWQgYWxsIGVudHJpZXMgKGVtcHR5IHN0b3JlIHdoZW4gdGhlIGZpbGUgaXMgYWJzZW50KS4gKi8KICBsaXN0KCk6IE1jcFNlcnZlckVudHJ5W10gewogICAgcmV0dXJuIHRoaXMubG9hZCgpLnNlcnZlcnMKICB9CgogIC8qKiBGaW5kIG9uZSBlbnRyeSBieSBpZC4gKi8KICBmaW5kKGlkOiBzdHJpbmcpOiBNY3BTZXJ2ZXJFbnRyeSB8IHVuZGVmaW5lZCB7CiAgICByZXR1cm4gdGhpcy5saXN0KCkuZmluZChlbnRyeSA9PiBlbnRyeS5pZCA9PT0gaWQpCiAgfQoKICAvKiogQ3JlYXRlIG9uZSBlbnRyeS4gVGhyb3dzIG9uIGlkIGNvbGxpc2lvbiBvciBpbnZhbGlkIHBheWxvYWQuICovCiAgY3JlYXRlKHBheWxvYWQ6IE1jcFNlcnZlclBheWxvYWQpOiBNY3BTZXJ2ZXJFbnRyeSB7CiAgICBjb25zdCBpZCA9IHBheWxvYWQuaWQ/LnRyaW0oKQogICAgaWYgKCFpZCkgdGhyb3cgbmV3IEVycm9yKCdpZCBpcyByZXF1aXJlZCcpCiAgICBjb25zdCBpZEVycm9yID0gdmFsaWRhdGVTZXJ2ZXJJZChpZCkKICAgIGlmIChpZEVycm9yICE9PSB1bmRlZmluZWQpIHRocm93IG5ldyBFcnJvcihpZEVycm9yKQogICAgaWYgKHR5cGVvZiBwYXlsb2FkLm5hbWUgIT09ICdzdHJpbmcnIHx8IHBheWxvYWQubmFtZS50cmltKCkgPT09ICcnKSB0aHJvdyBuZXcgRXJyb3IoJ25hbWUgaXMgcmVxdWlyZWQnKQogICAgaWYgKHBheWxvYWQudHJhbnNwb3J0ID09PSB1bmRlZmluZWQpIHRocm93IG5ldyBFcnJvcigndHJhbnNwb3J0IGlzIHJlcXVpcmVkJykKICAgIGNvbnN0IHRyYW5zcG9ydEVycm9yID0gdmFsaWRhdGVUcmFuc3BvcnQocGF5bG9hZC50cmFuc3BvcnQpCiAgICBpZiAodHJhbnNwb3J0RXJyb3IgIT09IHVuZGVmaW5lZCkgdGhyb3cgbmV3IEVycm9yKHRyYW5zcG9ydEVycm9yKQogICAgaWYgKHBheWxvYWQub2F1dGggIT09IHVuZGVmaW5lZCkgewogICAgICBjb25zdCBvYXV0aEVycm9yID0gdmFsaWRhdGVPQXV0aChwYXlsb2FkLm9hdXRoKQogICAgICBpZiAob2F1dGhFcnJvciAhPT0gdW5kZWZpbmVkKSB0aHJvdyBuZXcgRXJyb3Iob2F1dGhFcnJvcikKICAgICAgaWYgKHBheWxvYWQub2F1dGguZW5hYmxlZCAmJiBub3JtYWxpemVUcmFuc3BvcnQocGF5bG9hZC50cmFuc3BvcnQpLnR5cGUgPT09ICdzdGRpbycpIHsKICAgICAgICB0aHJvdyBuZXcgRXJyb3IoJ09BdXRoIGlzIG9ubHkgc3VwcG9ydGVkIGZvciBzdHJlYW1hYmxlLWh0dHAgYW5kIHNzZSB0cmFuc3BvcnRzJykKICAgICAgfQogICAgfQogICAgY29uc3QgZmlsZSA9IHRoaXMubG9hZCgpCiAgICBpZiAoZmlsZS5zZXJ2ZXJzLnNvbWUoZW50cnkgPT4gZW50cnkuaWQgPT09IGlkKSkgdGhyb3cgbmV3IEVycm9yKGBzZXJ2ZXIgaWQgJyR7aWR9JyBhbHJlYWR5IGV4aXN0c2ApCiAgICBjb25zdCBub3cgPSBEYXRlLm5vdygpCiAgICBjb25zdCBlbnRyeTogTWNwU2VydmVyRW50cnkgPSB7CiAgICAgIGlkLAogICAgICBuYW1lOiBwYXlsb2FkLm5hbWUudHJpbSgpLAogICAgICBlbmFibGVkOiBwYXlsb2FkLmVuYWJsZWQgPz8gdHJ1ZSwKICAgICAgdHJhbnNwb3J0OiBub3JtYWxpemVUcmFuc3BvcnQocGF5bG9hZC50cmFuc3BvcnQpLAogICAgICB0b29sQ2FsbFRpbWVvdXRNczogbm9ybWFsaXplVGltZW91dChwYXlsb2FkLnRvb2xDYWxsVGltZW91dE1zKSwKICAgICAgLi4uKHBheWxvYWQub2F1dGggIT09IHVuZGVmaW5lZCA/IHsgb2F1dGg6IG5vcm1hbGl6ZU9BdXRoKHBheWxvYWQub2F1dGgpIH0gOiB7fSksCiAgICAgIGNyZWF0ZWRBdDogbm93LAogICAgICB1cGRhdGVkQXQ6IG5vdywKICAgIH0KICAgIGZpbGUuc2VydmVycy5wdXNoKGVudHJ5KQogICAgdGhpcy5zYXZlKGZpbGUpCiAgICByZXR1cm4gZW50cnkKICB9CgogIC8qKgogICAqIFVwZGF0ZSB0aGUgZmllbGRzIHByZXNlbnQgaW4gYHBhdGNoYDsgdW5rbm93biBpZHMgdGhyb3cuCiAgICoKICAgKiBJTVBPUlRBTlQ6IGJ1aWxkcyBhIEZSRVNIIGVudHJ5IG9iamVjdCBhbmQgUkVQTEFDRVMgdGhlIHN0b3JlZCBvbmUuIFRoZQogICAqIGxpdmUgU2VydmVyQ29ubmVjdGlvbnMgaG9sZCB0aGUgcHJldmlvdXMgZW50cnkgb2JqZWN0IGJ5IHJlZmVyZW5jZSDigJQgYW4KICAgKiBpbi1wbGFjZSBtdXRhdGlvbiB3b3VsZCBzaWxlbnRseSB1cGRhdGUgdGhvc2UgcmVmZXJlbmNlcywgbWFraW5nIHRoZQogICAqIGVuZ2luZSdzIHNhbWVUcmFuc3BvcnQoKSBjb21wYXJpc29uIHNlZSAidW5jaGFuZ2VkIiBhbmQgbmV2ZXIgcmVjb25maWd1cmUKICAgKiAodGhlIG9yaWdpbmFsICJlZGl0IGRvZXMgbm90IHVwZGF0ZSIgYnVnKS4KICAgKi8KICB1cGRhdGUoaWQ6IHN0cmluZywgcGF0Y2g6IE1jcFNlcnZlclBheWxvYWQpOiBNY3BTZXJ2ZXJFbnRyeSB7CiAgICBjb25zdCBmaWxlID0gdGhpcy5sb2FkKCkKICAgIGNvbnN0IGluZGV4ID0gZmlsZS5zZXJ2ZXJzLmZpbmRJbmRleChjYW5kaWRhdGUgPT4gY2FuZGlkYXRlLmlkID09PSBpZCkKICAgIGlmIChpbmRleCA8IDApIHRocm93IG5ldyBFcnJvcihgc2VydmVyICcke2lkfScgbm90IGZvdW5kYCkKICAgIGNvbnN0IGN1cnJlbnQgPSBmaWxlLnNlcnZlcnNbaW5kZXhdCgogICAgbGV0IG5leHRJZCA9IGN1cnJlbnQuaWQKICAgIGxldCBuZXh0TmFtZSA9IGN1cnJlbnQubmFtZQogICAgbGV0IG5leHRFbmFibGVkID0gY3VycmVudC5lbmFibGVkCiAgICBsZXQgbmV4dFRyYW5zcG9ydCA9IGN1cnJlbnQudHJhbnNwb3J0CiAgICBsZXQgbmV4dE9hdXRoID0gY3VycmVudC5vYXV0aAogICAgbGV0IG5leHRUaW1lb3V0ID0gY3VycmVudC50b29sQ2FsbFRpbWVvdXRNcwoKICAgIGlmIChwYXRjaC5uYW1lICE9PSB1bmRlZmluZWQpIHsKICAgICAgaWYgKHR5cGVvZiBwYXRjaC5uYW1lICE9PSAnc3RyaW5nJyB8fCBwYXRjaC5uYW1lLnRyaW0oKSA9PT0gJycpIHRocm93IG5ldyBFcnJvcignbmFtZSBpcyByZXF1aXJlZCcpCiAgICAgIG5leHROYW1lID0gcGF0Y2gubmFtZS50cmltKCkKICAgIH0KICAgIGlmIChwYXRjaC5pZCAhPT0gdW5kZWZpbmVkICYmIHBhdGNoLmlkICE9PSBpZCkgewogICAgICBjb25zdCBjYW5kaWRhdGUgPSBwYXRjaC5pZC50cmltKCkKICAgICAgY29uc3QgaWRFcnJvciA9IHZhbGlkYXRlU2VydmVySWQoY2FuZGlkYXRlKQogICAgICBpZiAoaWRFcnJvciAhPT0gdW5kZWZpbmVkKSB0aHJvdyBuZXcgRXJyb3IoaWRFcnJvcikKICAgICAgaWYgKGZpbGUuc2VydmVycy5zb21lKGVudHJ5ID0+IGVudHJ5LmlkID09PSBjYW5kaWRhdGUpKSB0aHJvdyBuZXcgRXJyb3IoYHNlcnZlciBpZCAnJHtjYW5kaWRhdGV9JyBhbHJlYWR5IGV4aXN0c2ApCiAgICAgIG5leHRJZCA9IGNhbmRpZGF0ZQogICAgfQogICAgaWYgKHBhdGNoLmVuYWJsZWQgIT09IHVuZGVmaW5lZCkgewogICAgICBpZiAodHlwZW9mIHBhdGNoLmVuYWJsZWQgIT09ICdib29sZWFuJykgdGhyb3cgbmV3IEVycm9yKCdlbmFibGVkIG11c3QgYmUgYSBib29sZWFuJykKICAgICAgbmV4dEVuYWJsZWQgPSBwYXRjaC5lbmFibGVkCiAgICB9CiAgICBpZiAocGF0Y2gudHJhbnNwb3J0ICE9PSB1bmRlZmluZWQpIHsKICAgICAgY29uc3QgdHJhbnNwb3J0RXJyb3IgPSB2YWxpZGF0ZVRyYW5zcG9ydChwYXRjaC50cmFuc3BvcnQpCiAgICAgIGlmICh0cmFuc3BvcnRFcnJvciAhPT0gdW5kZWZpbmVkKSB0aHJvdyBuZXcgRXJyb3IodHJhbnNwb3J0RXJyb3IpCiAgICAgIG5leHRUcmFuc3BvcnQgPSBub3JtYWxpemVUcmFuc3BvcnQocGF0Y2gudHJhbnNwb3J0KQogICAgfQogICAgaWYgKHBhdGNoLnRvb2xDYWxsVGltZW91dE1zICE9PSB1bmRlZmluZWQpIG5leHRUaW1lb3V0ID0gbm9ybWFsaXplVGltZW91dChwYXRjaC50b29sQ2FsbFRpbWVvdXRNcykKICAgIGlmIChwYXRjaC5vYXV0aCAhPT0gdW5kZWZpbmVkKSB7CiAgICAgIGNvbnN0IG9hdXRoRXJyb3IgPSB2YWxpZGF0ZU9BdXRoKHBhdGNoLm9hdXRoKQogICAgICBpZiAob2F1dGhFcnJvciAhPT0gdW5kZWZpbmVkKSB0aHJvdyBuZXcgRXJyb3Iob2F1dGhFcnJvcikKICAgICAgbmV4dE9hdXRoID0gbm9ybWFsaXplT0F1dGgocGF0Y2gub2F1dGgpCiAgICB9CiAgICAvLyBPQXV0aCBvbmx5IG1ha2VzIHNlbnNlIG92ZXIgSFRUUC9TU0U6IHJlamVjdCBlbmFibGluZyBpdCBvbiBzdGRpbyBhZnRlcgogICAgLy8gdGhlIG1lcmdlICh0cmFuc3BvcnQgbWF5IGhhdmUgY2hhbmdlZCBpbiB0aGUgc2FtZSBwYXRjaCkuCiAgICBpZiAobmV4dE9hdXRoICE9PSB1bmRlZmluZWQgJiYgbmV4dE9hdXRoLmVuYWJsZWQgJiYgbmV4dFRyYW5zcG9ydC50eXBlID09PSAnc3RkaW8nKSB7CiAgICAgIHRocm93IG5ldyBFcnJvcignT0F1dGggaXMgb25seSBzdXBwb3J0ZWQgZm9yIHN0cmVhbWFibGUtaHR0cCBhbmQgc3NlIHRyYW5zcG9ydHMnKQogICAgfQoKICAgIGNvbnN0IG5leHQ6IE1jcFNlcnZlckVudHJ5ID0gewogICAgICBpZDogbmV4dElkLAogICAgICBuYW1lOiBuZXh0TmFtZSwKICAgICAgZW5hYmxlZDogbmV4dEVuYWJsZWQsCiAgICAgIHRyYW5zcG9ydDogbmV4dFRyYW5zcG9ydCwKICAgICAgdG9vbENhbGxUaW1lb3V0TXM6IG5leHRUaW1lb3V0LAogICAgICAuLi4obmV4dE9hdXRoICE9PSB1bmRlZmluZWQgPyB7IG9hdXRoOiBuZXh0T2F1dGggfSA6IHt9KSwKICAgICAgY3JlYXRlZEF0OiBjdXJyZW50LmNyZWF0ZWRBdCwKICAgICAgdXBkYXRlZEF0OiBEYXRlLm5vdygpLAogICAgfQogICAgZmlsZS5zZXJ2ZXJzW2luZGV4XSA9IG5leHQKICAgIHRoaXMuc2F2ZShmaWxlKQogICAgcmV0dXJuIG5leHQKICB9CgogIC8qKiBSZW1vdmUgb25lIGVudHJ5IGFuZCBkcm9wIGl0IGZyb20gZXZlcnkgc2Vzc2lvbiBzZWxlY3Rpb24uICovCiAgZGVsZXRlKGlkOiBzdHJpbmcpOiB2b2lkIHsKICAgIGNvbnN0IGZpbGUgPSB0aGlzLmxvYWQoKQogICAgY29uc3QgaW5kZXggPSBmaWxlLnNlcnZlcnMuZmluZEluZGV4KGNhbmRpZGF0ZSA9PiBjYW5kaWRhdGUuaWQgPT09IGlkKQogICAgaWYgKGluZGV4IDwgMCkgdGhyb3cgbmV3IEVycm9yKGBzZXJ2ZXIgJyR7aWR9JyBub3QgZm91bmRgKQogICAgZmlsZS5zZXJ2ZXJzLnNwbGljZShpbmRleCwgMSkKICAgIGZvciAoY29uc3Qga2V5IG9mIE9iamVjdC5rZXlzKGZpbGUuc2Vzc2lvblNlbGVjdGlvbnMpKSB7CiAgICAgIGNvbnN0IGlkcyA9IGZpbGUuc2Vzc2lvblNlbGVjdGlvbnNba2V5XQogICAgICBpZiAoaWRzLmluY2x1ZGVzKGlkKSkgewogICAgICAgIC8vIEFuIGVtcHR5IHNlbGVjdGlvbiBzdGF5cyBzdG9yZWQ6IGl0IGlzIHRoZSBleHBsaWNpdCAiY29ubmVjdCBubwogICAgICAgIC8vIE1DUCBzZXJ2ZXJzIiBzdGF0ZSwgZGlzdGluY3QgZnJvbSB0aGUgZGVmYXVsdCAobm8gZW50cnkpLgogICAgICAgIGZpbGUuc2Vzc2lvblNlbGVjdGlvbnNba2V5XSA9IGlkcy5maWx0ZXIoY2FuZGlkYXRlID0+IGNhbmRpZGF0ZSAhPT0gaWQpCiAgICAgIH0KICAgIH0KICAgIHRoaXMuc2F2ZShmaWxlKQogIH0KCiAgLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBzZXNzaW9uIHNlbGVjdGlvbnMKCiAgLyoqCiAgICogVGhlIHNlcnZlciBpZHMgc2VsZWN0ZWQgZm9yIG9uZSBzZXNzaW9uLCBvciB1bmRlZmluZWQgd2hlbiB0aGUgc2Vzc2lvbgogICAqIGZvbGxvd3MgdGhlIGRlZmF1bHQgKGFsbCBlbmFibGVkIHNlcnZlcnMpLiBBIHN0b3JlZCBlbXB0eSBhcnJheSBpcyB0aGUKICAgKiBleHBsaWNpdCAiY29ubmVjdCBubyBzZXJ2ZXJzIiBjaG9pY2UuCiAgICovCiAgZ2V0U2VsZWN0aW9uKHNlc3Npb25JZDogc3RyaW5nKTogc3RyaW5nW10gfCB1bmRlZmluZWQgewogICAgY29uc3QgZmlsZSA9IHRoaXMubG9hZCgpCiAgICBjb25zdCBpZHMgPSBmaWxlLnNlc3Npb25TZWxlY3Rpb25zW3Nlc3Npb25JZF0KICAgIHJldHVybiBpZHMgPT09IHVuZGVmaW5lZCA/IHVuZGVmaW5lZCA6IFsuLi5pZHNdCiAgfQoKICAvKioKICAgKiBTZXQgdGhlIHNlcnZlciBpZHMgZm9yIG9uZSBzZXNzaW9uLiBVbmtub3duIGlkcyBhcmUgZHJvcHBlZCAoYSBzZXJ2ZXIgbWF5CiAgICogaGF2ZSBiZWVuIGRlbGV0ZWQpOyBhbiBlbXB0eSBhcnJheSBtZWFucyAiY29ubmVjdCBubyBNQ1Agc2VydmVycyIuCiAgICovCiAgc2V0U2VsZWN0aW9uKHNlc3Npb25JZDogc3RyaW5nLCBzZXJ2ZXJJZHM6IHN0cmluZ1tdKTogdm9pZCB7CiAgICBpZiAodHlwZW9mIHNlc3Npb25JZCAhPT0gJ3N0cmluZycgfHwgc2Vzc2lvbklkID09PSAnJykgdGhyb3cgbmV3IEVycm9yKCdzZXNzaW9uIGlzIHJlcXVpcmVkJykKICAgIGlmICghQXJyYXkuaXNBcnJheShzZXJ2ZXJJZHMpIHx8IHNlcnZlcklkcy5zb21lKHggPT4gdHlwZW9mIHggIT09ICdzdHJpbmcnKSkgdGhyb3cgbmV3IEVycm9yKCdzZXJ2ZXJJZHMgbXVzdCBiZSBhbiBhcnJheSBvZiBzdHJpbmdzJykKICAgIGNvbnN0IGZpbGUgPSB0aGlzLmxvYWQoKQogICAgY29uc3Qga25vd24gPSBuZXcgU2V0KGZpbGUuc2VydmVycy5tYXAoZW50cnkgPT4gZW50cnkuaWQpKQogICAgY29uc3QgaWRzID0gWy4uLm5ldyBTZXQoc2VydmVySWRzKV0uZmlsdGVyKGlkID0+IGtub3duLmhhcyhpZCkpCiAgICAvLyBTdG9yZSB0aGUgc2VsZWN0aW9uIHZlcmJhdGltIOKAlCBpbmNsdWRpbmcgW10gKCJjb25uZWN0IG5vIHNlcnZlcnMiKSDigJQKICAgIC8vIHNvIGFuIGV4cGxpY2l0IGVtcHR5IGNob2ljZSBuZXZlciBmYWxscyBiYWNrIHRvIHRoZSBkZWZhdWx0LgogICAgZmlsZS5zZXNzaW9uU2VsZWN0aW9uc1tzZXNzaW9uSWRdID0gaWRzCiAgICB0aGlzLnNhdmUoZmlsZSkKICB9CgogIC8qKiBDbGVhciBhIHNlc3Npb24ncyBzZWxlY3Rpb247IHRoZSBzZXNzaW9uIGZhbGxzIGJhY2sgdG8gYWxsIGVuYWJsZWQgc2VydmVycy4gKi8KICBjbGVhclNlbGVjdGlvbihzZXNzaW9uSWQ6IHN0cmluZyk6IHZvaWQgewogICAgY29uc3QgZmlsZSA9IHRoaXMubG9hZCgpCiAgICBpZiAoZmlsZS5zZXNzaW9uU2VsZWN0aW9uc1tzZXNzaW9uSWRdICE9PSB1bmRlZmluZWQpIHsKICAgICAgZGVsZXRlIGZpbGUuc2Vzc2lvblNlbGVjdGlvbnNbc2Vzc2lvbklkXQogICAgICB0aGlzLnNhdmUoZmlsZSkKICAgIH0KICB9CgogIC8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gaW50ZXJuYWxzCgogIHByaXZhdGUgY2FjaGU6IHsgbXRpbWVNczogbnVtYmVyOyBzaXplOiBudW1iZXI7IGZpbGU6IFN0b3JlRmlsZSB9IHwgdW5kZWZpbmVkCgogIHByaXZhdGUgbG9hZCgpOiBTdG9yZUZpbGUgewogICAgbGV0IHN0YXRzOiB7IG10aW1lTXM6IG51bWJlcjsgc2l6ZTogbnVtYmVyIH0KICAgIHRyeSB7CiAgICAgIHN0YXRzID0gc3RhdFN5bmModGhpcy5wYXRoKQogICAgfSBjYXRjaCB7CiAgICAgIHRoaXMuY2FjaGUgPSB1bmRlZmluZWQKICAgICAgcmV0dXJuIHsgdmVyc2lvbjogRk9STUFUX1ZFUlNJT04sIHNlcnZlcnM6IFtdLCBzZXNzaW9uU2VsZWN0aW9uczoge30gfQogICAgfQogICAgaWYgKHRoaXMuY2FjaGUgIT09IHVuZGVmaW5lZCAmJiB0aGlzLmNhY2hlLm10aW1lTXMgPT09IHN0YXRzLm10aW1lTXMgJiYgdGhpcy5jYWNoZS5zaXplID09PSBzdGF0cy5zaXplKSB7CiAgICAgIHJldHVybiB0aGlzLmNhY2hlLmZpbGUKICAgIH0KICAgIHRyeSB7CiAgICAgIGNvbnN0IHBhcnNlZCA9IEpTT04ucGFyc2UocmVhZEZpbGVTeW5jKHRoaXMucGF0aCwgJ3V0ZjgnKSkgYXMgU3RvcmVGaWxlCiAgICAgIGlmICh0eXBlb2YgcGFyc2VkICE9PSAnb2JqZWN0JyB8fCBwYXJzZWQgPT09IG51bGwgfHwgIUFycmF5LmlzQXJyYXkocGFyc2VkLnNlcnZlcnMpKSB7CiAgICAgICAgdGhyb3cgbmV3IEVycm9yKCdzdG9yZSBmaWxlIHNoYXBlIGludmFsaWQnKQogICAgICB9CiAgICAgIHRoaXMuY2FjaGUgPSB7IG10aW1lTXM6IHN0YXRzLm10aW1lTXMsIHNpemU6IHN0YXRzLnNpemUsIGZpbGU6IHBhcnNlZCB9CiAgICAgIHJldHVybiBwYXJzZWQKICAgIH0gY2F0Y2ggewogICAgICAvLyBBIGNvcnJ1cHQgc3RvcmUgbXVzdCBub3QgYnJpY2sgdGhlIHBsdWdpbiDigJQgcmVuYW1lIGl0IGFzaWRlIGZvciBtYW51YWwKICAgICAgLy8gcmVjb3ZlcnkgYW5kIHN0YXJ0IGZyb20gYW4gZW1wdHkgbGlzdC4KICAgICAgdGhpcy5jYWNoZSA9IHVuZGVmaW5lZAogICAgICB0cnkgewogICAgICAgIHJlbmFtZVN5bmModGhpcy5wYXRoLCBgJHt0aGlzLnBhdGh9LmNvcnJ1cHQtJHtEYXRlLm5vdygpfWApCiAgICAgIH0gY2F0Y2ggeyAvKiBiZXN0IGVmZm9ydCAqLyB9CiAgICAgIHJldHVybiB7IHZlcnNpb246IEZPUk1BVF9WRVJTSU9OLCBzZXJ2ZXJzOiBbXSwgc2Vzc2lvblNlbGVjdGlvbnM6IHt9IH0KICAgIH0KICB9CgogIHByaXZhdGUgc2F2ZShmaWxlOiBTdG9yZUZpbGUpOiB2b2lkIHsKICAgIGNvbnN0IGRpciA9IGRpcm5hbWUodGhpcy5wYXRoKQogICAgaWYgKCFleGlzdHNTeW5jKGRpcikpIG1rZGlyU3luYyhkaXIsIHsgcmVjdXJzaXZlOiB0cnVlLCBtb2RlOiAwbzcwMCB9KQogICAgY29uc3QgdG1wID0gdGhpcy5wYXRoICsgJy50bXAnCiAgICAvLyBTZWNyZXRzIGxpdmUgaW4gdGhpcyBmaWxlOiBrZWVwIGl0IHJlYWRhYmxlIGJ5IHRoZSBvd25lciBvbmx5LiBUaGUgdG1wCiAgICAvLyBmaWxlIGNhcnJpZXMgdGhlIDA2MDAgbW9kZSB0aHJvdWdoIHRoZSByZW5hbWUuCiAgICB3cml0ZUZpbGVTeW5jKHRtcCwgSlNPTi5zdHJpbmdpZnkoZmlsZSwgbnVsbCwgMikgKyAnXG4nLCB7IGVuY29kaW5nOiAndXRmOCcsIG1vZGU6IDBvNjAwIH0pCiAgICByZW5hbWVTeW5jKHRtcCwgdGhpcy5wYXRoKQogICAgdGhpcy5jYWNoZSA9IHVuZGVmaW5lZAogIH0KfQoKLyoqIENsYW1wL25vcm1hbGl6ZSBhIHRvb2wtY2FsbCB0aW1lb3V0IHRvIGEgcG9zaXRpdmUgaW50ZWdlci4gKi8KZnVuY3Rpb24gbm9ybWFsaXplVGltZW91dCh2YWx1ZTogbnVtYmVyIHwgdW5kZWZpbmVkKTogbnVtYmVyIHsKICBpZiAodmFsdWUgPT09IHVuZGVmaW5lZCkgcmV0dXJuIERFRkFVTFRfVE9PTF9DQUxMX1RJTUVPVVRfTVMKICBpZiAoIU51bWJlci5pc0Zpbml0ZSh2YWx1ZSkgfHwgdmFsdWUgPD0gMCkgdGhyb3cgbmV3IEVycm9yKCd0b29sQ2FsbFRpbWVvdXRNcyBtdXN0IGJlIGEgcG9zaXRpdmUgbnVtYmVyJykKICByZXR1cm4gTWF0aC5yb3VuZCh2YWx1ZSkKfQ==
+/**
+ * MCP server config store: one JSON file (`~/.dsh/dsh-mcp.json`) holding
+ * every MCP server entry plus the per-session connection selections, written
+ * atomically (tmp + rename). Transport secrets (stdio env values, HTTP header
+ * values such as Authorization) live in this user-owned file in plaintext —
+ * the same trust model as dsh-ssh's password store; document it, never log
+ * it, and never return it to the browser or the model.
+ */
+
+import { existsSync, mkdirSync, readFileSync, renameSync, statSync, writeFileSync } from 'node:fs'
+import { homedir } from 'node:os'
+import { dirname, join, resolve } from 'node:path'
+import type { McpOAuthConfig, McpServerEntry, McpServerPayload, McpTransportConfig } from './protocol.ts'
+
+/** File format version. */
+const FORMAT_VERSION = 1
+
+/** Store file location: <home>/.dsh/dsh-mcp.json. */
+export function storePath(): string {
+  return join(homedir(), '.dsh', 'dsh-mcp.json')
+}
+
+/** Server id grammar: the same namespace rule the tool-name contract needs. */
+const ID_RE = /^[a-zA-Z0-9_-]{1,32}$/
+
+/** Validate a server id for creation/renaming. */
+export function validateServerId(id: string): string | undefined {
+  if (!ID_RE.test(id)) return 'id must be 1-32 letters, digits, hyphens or underscores'
+  return undefined
+}
+
+/** Default per-tool-call timeout (ms). */
+export const DEFAULT_TOOL_CALL_TIMEOUT_MS = 60_000
+
+/** Validate a transport config; returns a message or undefined. */
+export function validateTransport(transport: unknown): string | undefined {
+  if (typeof transport !== 'object' || transport === null) return 'transport is required'
+  const t = transport as Record<string, unknown>
+  if (t.type === 'stdio') {
+    if (typeof t.command !== 'string' || t.command.trim() === '') return 'transport.command is required for stdio'
+    if (t.args !== undefined && (!Array.isArray(t.args) || t.args.some(x => typeof x !== 'string'))) return 'transport.args must be an array of strings'
+    if (t.env !== undefined && (typeof t.env !== 'object' || t.env === null || Array.isArray(t.env))) return 'transport.env must be an object of strings'
+    if (t.cwd !== undefined && typeof t.cwd !== 'string') return 'transport.cwd must be a string'
+    return undefined
+  }
+  if (t.type === 'streamable-http' || t.type === 'sse') {
+    if (typeof t.url !== 'string' || t.url.trim() === '') return `transport.url is required for ${t.type}`
+    try {
+      new URL(t.url)
+    } catch {
+      return 'transport.url must be a valid URL'
+    }
+    if (t.headers !== undefined && (typeof t.headers !== 'object' || t.headers === null || Array.isArray(t.headers))) return 'transport.headers must be an object of strings'
+    return undefined
+  }
+  return 'transport.type must be stdio, streamable-http or sse'
+}
+
+/** Validate an OAuth config; returns a message or undefined. */
+export function validateOAuth(value: unknown): string | undefined {
+  if (typeof value !== 'object' || value === null || Array.isArray(value)) return 'oauth must be an object'
+  const oauth = value as Record<string, unknown>
+  if (typeof oauth.enabled !== 'boolean') return 'oauth.enabled must be a boolean'
+  return undefined
+}
+
+/** Normalize an OAuth config payload to its stored shape. */
+function normalizeOAuth(value: McpOAuthConfig): McpOAuthConfig {
+  return { enabled: value.enabled === true }
+}
+
+/** Normalize a transport payload to its stored shape. */
+function normalizeTransport(transport: McpTransportConfig): McpTransportConfig {
+  if (transport.type === 'stdio') {
+    return {
+      type: 'stdio',
+      command: transport.command.trim(),
+      args: [...(transport.args ?? [])],
+      env: { ...(transport.env ?? {}) },
+      cwd: transport.cwd ?? '',
+    }
+  }
+  return {
+    type: transport.type,
+    url: transport.url.trim(),
+    headers: { ...(transport.headers ?? {}) },
+  }
+}
+
+interface StoreFile {
+  version: number
+  servers: McpServerEntry[]
+  /** sessionId -> server ids connected in that session (absent = all enabled). */
+  sessionSelections: Record<string, string[]>
+}
+
+/**
+ * The MCP server store. Pure file I/O — no cordis dependency, unit-testable.
+ */
+export class McpServerStore {
+  /** The JSON file path. */
+  readonly path: string
+
+  /**
+   * @param path - store file path (defaults to the standard location).
+   */
+  constructor(path?: string) {
+    this.path = resolve(path ?? storePath())
+  }
+
+  /** Load all entries (empty store when the file is absent). */
+  list(): McpServerEntry[] {
+    return this.load().servers
+  }
+
+  /** Find one entry by id. */
+  find(id: string): McpServerEntry | undefined {
+    return this.list().find(entry => entry.id === id)
+  }
+
+  /** Create one entry. Throws on id collision or invalid payload. */
+  create(payload: McpServerPayload): McpServerEntry {
+    const id = payload.id?.trim()
+    if (!id) throw new Error('id is required')
+    const idError = validateServerId(id)
+    if (idError !== undefined) throw new Error(idError)
+    if (typeof payload.name !== 'string' || payload.name.trim() === '') throw new Error('name is required')
+    if (payload.transport === undefined) throw new Error('transport is required')
+    const transportError = validateTransport(payload.transport)
+    if (transportError !== undefined) throw new Error(transportError)
+    if (payload.oauth !== undefined) {
+      const oauthError = validateOAuth(payload.oauth)
+      if (oauthError !== undefined) throw new Error(oauthError)
+      if (payload.oauth.enabled && normalizeTransport(payload.transport).type === 'stdio') {
+        throw new Error('OAuth is only supported for streamable-http and sse transports')
+      }
+    }
+    const file = this.load()
+    if (file.servers.some(entry => entry.id === id)) throw new Error(`server id '${id}' already exists`)
+    const now = Date.now()
+    const entry: McpServerEntry = {
+      id,
+      name: payload.name.trim(),
+      enabled: payload.enabled ?? true,
+      transport: normalizeTransport(payload.transport),
+      toolCallTimeoutMs: normalizeTimeout(payload.toolCallTimeoutMs),
+      ...(payload.oauth !== undefined ? { oauth: normalizeOAuth(payload.oauth) } : {}),
+      createdAt: now,
+      updatedAt: now,
+    }
+    file.servers.push(entry)
+    this.save(file)
+    return entry
+  }
+
+  /**
+   * Update the fields present in `patch`; unknown ids throw.
+   *
+   * IMPORTANT: builds a FRESH entry object and REPLACES the stored one. The
+   * live ServerConnections hold the previous entry object by reference — an
+   * in-place mutation would silently update those references, making the
+   * engine's sameTransport() comparison see "unchanged" and never reconfigure
+   * (the original "edit does not update" bug).
+   */
+  update(id: string, patch: McpServerPayload): McpServerEntry {
+    const file = this.load()
+    const index = file.servers.findIndex(candidate => candidate.id === id)
+    if (index < 0) throw new Error(`server '${id}' not found`)
+    const current = file.servers[index]
+
+    let nextId = current.id
+    let nextName = current.name
+    let nextEnabled = current.enabled
+    let nextTransport = current.transport
+    let nextOauth = current.oauth
+    let nextTimeout = current.toolCallTimeoutMs
+
+    if (patch.name !== undefined) {
+      if (typeof patch.name !== 'string' || patch.name.trim() === '') throw new Error('name is required')
+      nextName = patch.name.trim()
+    }
+    if (patch.id !== undefined && patch.id !== id) {
+      const candidate = patch.id.trim()
+      const idError = validateServerId(candidate)
+      if (idError !== undefined) throw new Error(idError)
+      if (file.servers.some(entry => entry.id === candidate)) throw new Error(`server id '${candidate}' already exists`)
+      nextId = candidate
+    }
+    if (patch.enabled !== undefined) {
+      if (typeof patch.enabled !== 'boolean') throw new Error('enabled must be a boolean')
+      nextEnabled = patch.enabled
+    }
+    if (patch.transport !== undefined) {
+      const transportError = validateTransport(patch.transport)
+      if (transportError !== undefined) throw new Error(transportError)
+      nextTransport = normalizeTransport(patch.transport)
+    }
+    if (patch.toolCallTimeoutMs !== undefined) nextTimeout = normalizeTimeout(patch.toolCallTimeoutMs)
+    if (patch.oauth !== undefined) {
+      const oauthError = validateOAuth(patch.oauth)
+      if (oauthError !== undefined) throw new Error(oauthError)
+      nextOauth = normalizeOAuth(patch.oauth)
+    }
+    // OAuth only makes sense over HTTP/SSE: reject enabling it on stdio after
+    // the merge (transport may have changed in the same patch).
+    if (nextOauth !== undefined && nextOauth.enabled && nextTransport.type === 'stdio') {
+      throw new Error('OAuth is only supported for streamable-http and sse transports')
+    }
+
+    const next: McpServerEntry = {
+      id: nextId,
+      name: nextName,
+      enabled: nextEnabled,
+      transport: nextTransport,
+      toolCallTimeoutMs: nextTimeout,
+      ...(nextOauth !== undefined ? { oauth: nextOauth } : {}),
+      createdAt: current.createdAt,
+      updatedAt: Date.now(),
+    }
+    file.servers[index] = next
+    this.save(file)
+    return next
+  }
+
+  /** Remove one entry and drop it from every session selection. */
+  delete(id: string): void {
+    const file = this.load()
+    const index = file.servers.findIndex(candidate => candidate.id === id)
+    if (index < 0) throw new Error(`server '${id}' not found`)
+    file.servers.splice(index, 1)
+    for (const key of Object.keys(file.sessionSelections)) {
+      const ids = file.sessionSelections[key]
+      if (ids.includes(id)) {
+        // An empty selection stays stored: it is the explicit "connect no
+        // MCP servers" state, distinct from the default (no entry).
+        file.sessionSelections[key] = ids.filter(candidate => candidate !== id)
+      }
+    }
+    this.save(file)
+  }
+
+  // ------------------------------------------------- session selections
+
+  /**
+   * The server ids selected for one session, or undefined when the session
+   * follows the default (all enabled servers). A stored empty array is the
+   * explicit "connect no servers" choice.
+   */
+  getSelection(sessionId: string): string[] | undefined {
+    const file = this.load()
+    const ids = file.sessionSelections[sessionId]
+    return ids === undefined ? undefined : [...ids]
+  }
+
+  /**
+   * Set the server ids for one session. Unknown ids are dropped (a server may
+   * have been deleted); an empty array means "connect no MCP servers".
+   */
+  setSelection(sessionId: string, serverIds: string[]): void {
+    if (typeof sessionId !== 'string' || sessionId === '') throw new Error('session is required')
+    if (!Array.isArray(serverIds) || serverIds.some(x => typeof x !== 'string')) throw new Error('serverIds must be an array of strings')
+    const file = this.load()
+    const known = new Set(file.servers.map(entry => entry.id))
+    const ids = [...new Set(serverIds)].filter(id => known.has(id))
+    // Store the selection verbatim — including [] ("connect no servers") —
+    // so an explicit empty choice never falls back to the default.
+    file.sessionSelections[sessionId] = ids
+    this.save(file)
+  }
+
+  /** Clear a session's selection; the session falls back to all enabled servers. */
+  clearSelection(sessionId: string): void {
+    const file = this.load()
+    if (file.sessionSelections[sessionId] !== undefined) {
+      delete file.sessionSelections[sessionId]
+      this.save(file)
+    }
+  }
+
+  // ------------------------------------------------------------- internals
+
+  private cache: { mtimeMs: number; size: number; file: StoreFile } | undefined
+
+  private load(): StoreFile {
+    let stats: { mtimeMs: number; size: number }
+    try {
+      stats = statSync(this.path)
+    } catch {
+      this.cache = undefined
+      return { version: FORMAT_VERSION, servers: [], sessionSelections: {} }
+    }
+    if (this.cache !== undefined && this.cache.mtimeMs === stats.mtimeMs && this.cache.size === stats.size) {
+      return this.cache.file
+    }
+    try {
+      const parsed = JSON.parse(readFileSync(this.path, 'utf8')) as StoreFile
+      if (typeof parsed !== 'object' || parsed === null || !Array.isArray(parsed.servers)) {
+        throw new Error('store file shape invalid')
+      }
+      this.cache = { mtimeMs: stats.mtimeMs, size: stats.size, file: parsed }
+      return parsed
+    } catch {
+      // A corrupt store must not brick the plugin — rename it aside for manual
+      // recovery and start from an empty list.
+      this.cache = undefined
+      try {
+        renameSync(this.path, `${this.path}.corrupt-${Date.now()}`)
+      } catch { /* best effort */ }
+      return { version: FORMAT_VERSION, servers: [], sessionSelections: {} }
+    }
+  }
+
+  private save(file: StoreFile): void {
+    const dir = dirname(this.path)
+    if (!existsSync(dir)) mkdirSync(dir, { recursive: true, mode: 0o700 })
+    const tmp = this.path + '.tmp'
+    // Secrets live in this file: keep it readable by the owner only. The tmp
+    // file carries the 0600 mode through the rename.
+    writeFileSync(tmp, JSON.stringify(file, null, 2) + '\n', { encoding: 'utf8', mode: 0o600 })
+    renameSync(tmp, this.path)
+    this.cache = undefined
+  }
+}
+
+/** Clamp/normalize a tool-call timeout to a positive integer. */
+function normalizeTimeout(value: number | undefined): number {
+  if (value === undefined) return DEFAULT_TOOL_CALL_TIMEOUT_MS
+  if (!Number.isFinite(value) || value <= 0) throw new Error('toolCallTimeoutMs must be a positive number')
+  return Math.round(value)
+}

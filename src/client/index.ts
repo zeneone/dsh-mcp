@@ -1,1 +1,80 @@
-LyoqCiAqIEJyb3dzZXItaGFsZiBlbnRyeSBmb3IgdGhlIGRzaC1tY3AgcGx1Z2luIOKAlCBydW5zIGluc2lkZSB0aGUgZHNoIHdlYiBHVUkuCiAqCiAqIE1vdW50cyB0d28gb2ZmaWNpYWwgc2xvdCBzdXJmYWNlcyBpbnN0ZWFkIG9mIERPTSBzdXJnZXJ5OgogKiAgMS4gYHNldHRpbmdzLnNlY3Rpb25gICgnbWNwJykg4oCUIHRoZSBNQ1AgbWFuYWdlbWVudCBwYWdlIChzZXJ2ZXIgbGlzdCArCiAqICAgICBwZXItc2Vzc2lvbiBzZWxlY3Rpb24pIGluIHRoZSBTRVRUSU5HUyBzaWRlYmFyIG5hdmlnYXRpb24uCiAqICAyLiBgY29udmVyc2F0aW9uLnNlc3Npb24uaGVhZGVyLmFjdGlvbnNgICgnbWNwLXNlc3Npb24tc2VsZWN0b3InKSDigJQgYQogKiAgICAgcGVyLXNlc3Npb24gTUNQIHNlcnZlciBzZWxlY3RvciBpbiB0aGUgc2Vzc2lvbiBiYXIsIHNvIGVhY2ggc2Vzc2lvbiBjYW4KICogICAgIHBpY2sgd2hpY2ggYWRkZWQgTUNQIHNlcnZlcnMgaXQgY29ubmVjdHMgdG8gKHVuc2VsZWN0ZWQgc2VydmVycyBhcmUgbm90CiAqICAgICB1c2VkIGluIHRoYXQgc2Vzc2lvbikuCiAqCiAqIEZhaWx1cmUgcG9saWN5OiByZWdpc3RyYXRpb24gcHJvYmxlbXMgYXJlIGxvZ2dlZCwgbmV2ZXIgdGhyb3duIOKAlCBhbgogKiBleHRlcm5hbCBwbHVnaW4gbXVzdCBub3QgdGFrZSB0aGUgR1VJIGRvd24uCiAqLwppbXBvcnQgdHlwZSB7IENsaWVudENvbnRleHQgfSBmcm9tICdAZGVlcHNlZWstYWkvZHNoLWNsaWVudC1ydW50aW1lL2NsaWVudCcKLy8gVHlwZS1vbmx5OiBwdWxscyB0aGUgbG9jYWxlIHBsdWdpbidzIENvbnRleHQgbWVyZ2UgKGN0eC5sb2NhbGUpLgppbXBvcnQgdHlwZSB7fSBmcm9tICdAZGVlcHNlZWstYWkvZHNoLWNsaWVudC1sb2NhbGUvY2xpZW50JwovLyBUeXBlLW9ubHk6IHB1bGxzIHRoZSBMb2NhbGVOYW1lc3BhY2VNYXAgKyBTbG90TWFwIG1lcmdlIHRhYmxlcy4KaW1wb3J0IHR5cGUge30gZnJvbSAnQGRlZXBzZWVrLWFpL2RzaC1jbGllbnQtdWktc2xvdHMnCi8vIE5hbWVkIHR5cGUgaW1wb3J0cyBsb2FkIHRoZSBzbG90LWNvbnRyYWN0IG1vZHVsZSBhdWdtZW50YXRpb25zCi8vIChzZXR0aW5ncy5zZWN0aW9uIC8gY29udmVyc2F0aW9uLnNlc3Npb24uaGVhZGVyLmFjdGlvbnMpIGludG8gdGhlIHByb2dyYW0uCmltcG9ydCB0eXBlIHsgU2V0dGluZ3NTZWN0aW9uT3duZXJQcm9wcyB9IGZyb20gJ0BkZWVwc2Vlay1haS9kc2gtY2xpZW50LXVpLXNldHRpbmdzL2NsaWVudCcKaW1wb3J0IHR5cGUgeyBDb252Vmlld093bmVyUHJvcHMgfSBmcm9tICdAZGVlcHNlZWstYWkvZHNoLWNsaWVudC11aS1jb252ZXJzYXRpb24vY2xpZW50JwppbXBvcnQgeyBNY3BBcGkgfSBmcm9tICcuL2FwaS50cycKaW1wb3J0IHsgZW4sIHpoLCB0eXBlIE1jcEtleSB9IGZyb20gJy4vbG9jYWxlcy50cycKaW1wb3J0IHsgTWNwU2V0dGluZ3NTZWN0aW9uIH0gZnJvbSAnLi9wYW5lbC9NY3BTZXR0aW5nc1NlY3Rpb24udHN4JwppbXBvcnQgeyBNY3BTZXNzaW9uU2VsZWN0b3IgfSBmcm9tICcuL3BhbmVsL01jcFNlc3Npb25TZWxlY3Rvci50c3gnCgovKiogTG9jYWxlIG5hbWVzcGFjZSB0aGlzIHBsdWdpbiBvd25zLiAqLwpjb25zdCBOUyA9ICdkc2gtbWNwJwoKZGVjbGFyZSBtb2R1bGUgJ0BkZWVwc2Vlay1haS9kc2gtY2xpZW50LXVpLXNsb3RzJyB7CiAgaW50ZXJmYWNlIExvY2FsZU5hbWVzcGFjZU1hcCB7CiAgICAvKiogZHNoLW1jcCBzdXJmYWNlIGNvcHkuICovCiAgICAnZHNoLW1jcCc6IE1jcEtleQogIH0KfQoKLyoqIFJlcXVpcmVkIHNlcnZpY2VzIChmaWJlciBpbmplY3Qgd2FpdGluZyDigJQgdGhlIHJ1bnRpbWUgbXVzdCBiZSB1cCBmaXJzdCkuICovCmV4cG9ydCBjb25zdCBpbmplY3QgPSBbJ3Nsb3RzJywgJ2xvY2FsZSddCgovKiogVHlwZS1vbmx5IHN1cmZhY2UgKGV4cG9ydCBkaXNjaXBsaW5lOiBubyB2YWx1ZSBleHBvcnRzIGJleW9uZCB0aGUgcGx1Z2luIGNvbnRyYWN0KS4gKi8KZXhwb3J0IHR5cGUgeyBNY3BTZXR0aW5nc1NlY3Rpb25Qcm9wcyB9IGZyb20gJy4vcGFuZWwvTWNwU2V0dGluZ3NTZWN0aW9uLnRzeCcKZXhwb3J0IHR5cGUgeyBNY3BTZXNzaW9uU2VsZWN0b3JQcm9wcyB9IGZyb20gJy4vcGFuZWwvTWNwU2Vzc2lvblNlbGVjdG9yLnRzeCcKZXhwb3J0IHR5cGUgeyBNY3BQYW5lbFByb3BzIH0gZnJvbSAnLi9wYW5lbC9NY3BQYW5lbC50c3gnCmV4cG9ydCB0eXBlIHsgU2VydmVyc1RhYlByb3BzIH0gZnJvbSAnLi9wYW5lbC9TZXJ2ZXJzVGFiLnRzeCcKZXhwb3J0IHR5cGUgeyBTZXJ2ZXJGb3JtRGlhbG9nUHJvcHMsIFNlcnZlckRpYWxvZ1N0YXRlIH0gZnJvbSAnLi9wYW5lbC9TZXJ2ZXJGb3JtRGlhbG9nLnRzeCcKZXhwb3J0IHR5cGUgeyBTZXNzaW9uVGFiUHJvcHMgfSBmcm9tICcuL3BhbmVsL1Nlc3Npb25UYWIudHN4JwpleHBvcnQgdHlwZSB7IE1jcEtleSB9IGZyb20gJy4vbG9jYWxlcy50cycKCi8qKgogKiBNb3VudCB0aGUgTUNQIHN1cmZhY2VzLgogKiBAcGFyYW0gY3R4IC0gY2xpZW50IHJvb3QgY29udGV4dCAobG9jYWxlICsgc2xvdHMgc2VydmljZXMpLgogKi8KZXhwb3J0IGZ1bmN0aW9uIGFwcGx5KGN0eDogQ2xpZW50Q29udGV4dCk6IHZvaWQgewogIGN0eC5lZmZlY3QoKCkgPT4gY3R4LmxvY2FsZS5yZWdpc3RlcihOUywgeyB6aCwgZW4gfSksICdkc2gtbWNwOiBkaWN0aW9uYXJpZXMnKQoKICBjb25zdCBhcGkgPSBuZXcgTWNwQXBpKCkKCiAgLy8gVGhlIE1DUCBtYW5hZ2VtZW50IHBhZ2UgaW4gdGhlIHNldHRpbmdzIHNpZGViYXIuCiAgY3R4LnNsb3RzLmluamVjdCgnc2V0dGluZ3Muc2VjdGlvbicsICgpID0+CiAgICBjdHguc2xvdHMucmVnaXN0ZXIoewogICAgICBuYW1lOiAnc2V0dGluZ3Muc2VjdGlvbicsCiAgICAgIGlkOiAnbWNwJywKICAgICAgb3JkZXI6IDEyMCwKICAgICAgbGFiZWw6ICgpID0+IGN0eC5sb2NhbGUuYmluZChOUykoJ2VudHJ5LmxhYmVsJyksCiAgICAgIGxvY2FsZTogTlMsCiAgICAgIGluamVjdDogKCkgPT4gKHsgYXBpIH0pLAogICAgfSwgTWNwU2V0dGluZ3NTZWN0aW9uKSkKCiAgLy8gVGhlIHBlci1zZXNzaW9uIE1DUCBzZWxlY3RvciBpbiB0aGUgc2Vzc2lvbiBiYXIuCiAgY3R4LnNsb3RzLmluamVjdCgnY29udmVyc2F0aW9uLnNlc3Npb24uaGVhZGVyLmFjdGlvbnMnLCAoKSA9PgogICAgY3R4LnNsb3RzLnJlZ2lzdGVyKHsKICAgICAgbmFtZTogJ2NvbnZlcnNhdGlvbi5zZXNzaW9uLmhlYWRlci5hY3Rpb25zJywKICAgICAgaWQ6ICdtY3Atc2Vzc2lvbi1zZWxlY3RvcicsCiAgICAgIG9yZGVyOiA2MCwKICAgICAgbG9jYWxlOiBOUywKICAgICAgaW5qZWN0OiAoKSA9PiAoeyBhcGkgfSksCiAgICB9LCBNY3BTZXNzaW9uU2VsZWN0b3IpKQp9Cg==
+/**
+ * Browser-half entry for the dsh-mcp plugin — runs inside the dsh web GUI.
+ *
+ * Mounts two official slot surfaces instead of DOM surgery:
+ *  1. `settings.section` ('mcp') — the MCP management page (server list +
+ *     per-session selection) in the SETTINGS sidebar navigation.
+ *  2. `conversation.session.header.actions` ('mcp-session-selector') — a
+ *     per-session MCP server selector in the session bar, so each session can
+ *     pick which added MCP servers it connects to (unselected servers are not
+ *     used in that session).
+ *
+ * Failure policy: registration problems are logged, never thrown — an
+ * external plugin must not take the GUI down.
+ */
+import type { ClientContext } from '@deepseek-ai/dsh-client-runtime/client'
+// Type-only: pulls the locale plugin's Context merge (ctx.locale).
+import type {} from '@deepseek-ai/dsh-client-locale/client'
+// Type-only: pulls the LocaleNamespaceMap + SlotMap merge tables.
+import type {} from '@deepseek-ai/dsh-client-ui-slots'
+// Named type imports load the slot-contract module augmentations
+// (settings.section / conversation.session.header.actions) into the program.
+import type { SettingsSectionOwnerProps } from '@deepseek-ai/dsh-client-ui-settings/client'
+import type { ConvViewOwnerProps } from '@deepseek-ai/dsh-client-ui-conversation/client'
+import { McpApi } from './api.ts'
+import { en, zh, type McpKey } from './locales.ts'
+import { McpSettingsSection } from './panel/McpSettingsSection.tsx'
+import { McpSessionSelector } from './panel/McpSessionSelector.tsx'
+
+/** Locale namespace this plugin owns. */
+const NS = 'dsh-mcp'
+
+declare module '@deepseek-ai/dsh-client-ui-slots' {
+  interface LocaleNamespaceMap {
+    /** dsh-mcp surface copy. */
+    'dsh-mcp': McpKey
+  }
+}
+
+/** Required services (fiber inject waiting — the runtime must be up first). */
+export const inject = ['slots', 'locale']
+
+/** Type-only surface (export discipline: no value exports beyond the plugin contract). */
+export type { McpSettingsSectionProps } from './panel/McpSettingsSection.tsx'
+export type { McpSessionSelectorProps } from './panel/McpSessionSelector.tsx'
+export type { McpPanelProps } from './panel/McpPanel.tsx'
+export type { ServersTabProps } from './panel/ServersTab.tsx'
+export type { ServerFormDialogProps, ServerDialogState } from './panel/ServerFormDialog.tsx'
+export type { SessionTabProps } from './panel/SessionTab.tsx'
+export type { McpKey } from './locales.ts'
+
+/**
+ * Mount the MCP surfaces.
+ * @param ctx - client root context (locale + slots services).
+ */
+export function apply(ctx: ClientContext): void {
+  ctx.effect(() => ctx.locale.register(NS, { zh, en }), 'dsh-mcp: dictionaries')
+
+  const api = new McpApi()
+
+  // The MCP management page in the settings sidebar.
+  ctx.slots.inject('settings.section', () =>
+    ctx.slots.register({
+      name: 'settings.section',
+      id: 'mcp',
+      order: 120,
+      label: () => ctx.locale.bind(NS)('entry.label'),
+      locale: NS,
+      inject: () => ({ api }),
+    }, McpSettingsSection))
+
+  // The per-session MCP selector in the session bar.
+  ctx.slots.inject('conversation.session.header.actions', () =>
+    ctx.slots.register({
+      name: 'conversation.session.header.actions',
+      id: 'mcp-session-selector',
+      order: 60,
+      locale: NS,
+      inject: () => ({ api }),
+    }, McpSessionSelector))
+}

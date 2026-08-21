@@ -1,1 +1,221 @@
-LyoqCiAqIE1DUCBPQXV0aCBicm93c2VyIGF1dGhvcml6YXRpb24gKFJGQyA5NzI4IHByb3RlY3RlZC1yZXNvdXJjZSBkaXNjb3ZlcnksCiAqIFJGQyA4NDE0IGF1dGhvcml6YXRpb24tc2VydmVyIG1ldGFkYXRhLCBSRkMgNzU5MSBkeW5hbWljIGNsaWVudAogKiByZWdpc3RyYXRpb24sIFJGQyA3NjM2IFBLQ0UpLiBCcmlkZ2VzIHRoZSBTREsncyBPQXV0aENsaWVudFByb3ZpZGVyCiAqIGNvbnRyYWN0IGludG8gdGhpcyBwbHVnaW46CiAqCiAqIC0gQSBzdHJlYW1hYmxlLWh0dHAgLyBzc2UgdHJhbnNwb3J0IHRoYXQgYW5zd2VycyA0MDEgd2l0aCBhCiAqICAgYFdXVy1BdXRoZW50aWNhdGU6IEJlYXJlcmAgY2hhbGxlbmdlIG1ha2VzIHRoZSBTREsgdHJhbnNwb3J0IGNhbGwKICogICBhdXRoKHByb3ZpZGVyKSBhdXRvbWF0aWNhbGx5OyB3aXRoIGEgc3RvcmVkIHRva2VuIHRoZSByZXF1ZXN0IGlzCiAqICAgcmV0cmllZCB3aXRoIGBBdXRob3JpemF0aW9uOiBCZWFyZXIgPGFjY2Vzc190b2tlbj5gLgogKiAtIFdoZW4gdGhlIHByb3ZpZGVyIGhvbGRzIG5vIHVzYWJsZSB0b2tlbiwgdGhlIFNESyBidWlsZHMgdGhlCiAqICAgYXV0aG9yaXphdGlvbiBVUkwgYW5kIGNhbGxzIHByb3ZpZGVyLnJlZGlyZWN0VG9BdXRob3JpemF0aW9uKCkgLSB0aGlzCiAqICAgaW1wbGVtZW50YXRpb24gb3BlbnMgdGhlIHN5c3RlbSBicm93c2VyLgogKiAtIFRoZSB1c2VyIGF1dGhvcml6ZXMgaW4gdGhlIGJyb3dzZXIsIHdoaWNoIHJlZGlyZWN0cyB0byBhIGxvY2FsCiAqICAgbG9vcGJhY2sgY2FsbGJhY2sgc2VydmVyICh0aGUgcHJvdmlkZXIncyByZWRpcmVjdF91cmkpLiBUaGUgY2FsbGJhY2sKICogICBjYXB0dXJlcyB0aGUgY29kZSBhbmQgZXhjaGFuZ2VzIGl0IGZvciB0b2tlbnMgdmlhCiAqICAgYXV0aChwcm92aWRlciwgeyBhdXRob3JpemF0aW9uQ29kZSB9KS4KICogLSBUb2tlbnMgcGVyc2lzdCBwZXIgc2VydmVyIHVuZGVyIH4vLmRzaC9kc2gtbWNwLW9hdXRoLzxzZXJ2ZXJJZD4uanNvbgogKiAgICgwNjAwLCBzYW1lIHRydXN0IG1vZGVsIGFzIGRzaC1tY3AuanNvbjogcGxhaW50ZXh0IG9uIHRoZSB1c2VyJ3Mgb3duCiAqICAgbWFjaGluZSAtIHJlZnJlc2ggdG9rZW5zIEFSRSBzdG9yZWQgaGVyZSkuCiAqLwppbXBvcnQgeyB0eXBlIE9BdXRoQ2xpZW50UHJvdmlkZXIsIHR5cGUgT0F1dGhEaXNjb3ZlcnlTdGF0ZSB9IGZyb20gJ0Btb2RlbGNvbnRleHRwcm90b2NvbC9zZGsvY2xpZW50L2F1dGguanMnOwppbXBvcnQgdHlwZSB7IE9BdXRoQ2xpZW50SW5mb3JtYXRpb25NaXhlZCwgT0F1dGhDbGllbnRNZXRhZGF0YSwgT0F1dGhUb2tlbnMgfSBmcm9tICdAbW9kZWxjb250ZXh0cHJvdG9jb2wvc2RrL3NoYXJlZC9hdXRoLmpzJzsKaW1wb3J0IHR5cGUgeyBNY3BTZXJ2ZXJFbnRyeSwgT0F1dGhTdGFydFJlc3VsdCwgT0F1dGhTdGF0dXNSZXN1bHQgfSBmcm9tICcuL3Byb3RvY29sLnRzJzsKaW1wb3J0IHR5cGUgeyBNY3BTZXJ2ZXJTdG9yZSB9IGZyb20gJy4vc3RvcmUudHMnOwovKiogTWluaW1hbCBsb2dnZXIgZmFjZSAodGhlIHBsdWdpbiBwYXNzZXMgY3R4LmxvZ2dlcikuICovCmV4cG9ydCBpbnRlcmZhY2UgT0F1dGhMb2dnZXIgewogICAgd2FybihtZXNzYWdlOiBzdHJpbmcpOiB2b2lkOwogICAgZXJyb3IobWVzc2FnZTogc3RyaW5nKTogdm9pZDsKICAgIGluZm8/KG1lc3NhZ2U6IHN0cmluZyk6IHZvaWQ7Cn0KLyoqIFBlci1zZXJ2ZXIgT0F1dGggc2Vzc2lvbiBmaWxlIHNoYXBlICh+Ly5kc2gvZHNoLW1jcC1vYXV0aC88c2VydmVySWQ+Lmpzb24pLiAqLwpleHBvcnQgaW50ZXJmYWNlIE9BdXRoU2Vzc2lvbkZpbGUgewogICAgLyoqIENsaWVudCByZWdpc3RlcmVkIHdpdGggdGhlIGF1dGhvcml6YXRpb24gc2VydmVyIChSRkMgNzU5MSkuICovCiAgICBjbGllbnRJbmZvcm1hdGlvbj86IE9BdXRoQ2xpZW50SW5mb3JtYXRpb25NaXhlZDsKICAgIC8qKiBBY2Nlc3MvcmVmcmVzaCB0b2tlbnMgKHRoZSBhdXRob3JpemF0aW9uIHNlc3Npb24pLiAqLwogICAgdG9rZW5zPzogT0F1dGhUb2tlbnM7CiAgICAvKiogUEtDRSBjb2RlIHZlcmlmaWVyIGZvciB0aGUgaW4tZmxpZ2h0IGF1dGhvcml6YXRpb24uICovCiAgICBjb2RlVmVyaWZpZXI/OiBzdHJpbmc7CiAgICAvKiogQ2FjaGVkIFJGQyA5NzI4Lzg0MTQgZGlzY292ZXJ5IHN0YXRlIChhdm9pZHMgcmUtZGlzY292ZXJ5KS4gKi8KICAgIGRpc2NvdmVyeVN0YXRlPzogT0F1dGhEaXNjb3ZlcnlTdGF0ZTsKICAgIC8qKiBUaGUgbW9zdCByZWNlbnQgYXV0aG9yaXphdGlvbiBmbG93J3MgYm9va2tlZXBpbmcuICovCiAgICBwZW5kaW5nQXV0aD86IHsKICAgICAgICBzZXJ2ZXJVcmw6IHN0cmluZzsKICAgICAgICAvKiogUkZDIDk3MjggcHJvdGVjdGVkLXJlc291cmNlIG1ldGFkYXRhIFVSTCAocHJvYmVkKSwga2VwdCBmb3IgdGhlIGNvZGUgZXhjaGFuZ2UuICovCiAgICAgICAgcmVzb3VyY2VNZXRhZGF0YVVybD86IHN0cmluZzsKICAgICAgICAvKioKICAgICAgICAgKiBQS0NFIHZlcmlmaWVyIHNuYXBzaG90IGNhcHR1cmVkIHdoZW4gdGhlIGF1dGhvcml6YXRpb24gVVJMIHdhcyBidWlsdC4KICAgICAgICAgKiBUaGUgY29kZSBleGNoYW5nZSBNVVNUIHVzZSB0aGlzIHNuYXBzaG90OiBzdGFsZSBjb25uZWN0aW9ucycgaW4tZmxpZ2h0CiAgICAgICAgICogYXV0aCgpIGNhbGxzIChub3QgY2FuY2VsbGFibGUgdGhyb3VnaCB0aGUgU0RLIHRyYW5zcG9ydCBjbG9zZSkgb3ZlcndyaXRlCiAgICAgICAgICogdG9rZW5TdG9yZS5jb2RlVmVyaWZpZXIsIHdoaWNoIHdvdWxkIGJyZWFrIHRoZSB2ZXJpZmllci9jaGFsbGVuZ2UgbWF0Y2guCiAgICAgICAgICovCiAgICAgICAgdmVyaWZpZXI/OiBzdHJpbmc7CiAgICAgICAgc3RhcnRlZEF0OiBudW1iZXI7CiAgICAgICAgc3RhdHVzOiAncGVuZGluZycgfCAnY29tcGxldGVkJyB8ICdlcnJvcic7CiAgICAgICAgZXJyb3I/OiBzdHJpbmc7CiAgICAgICAgY29tcGxldGVkQXQ/OiBudW1iZXI7CiAgICB9Owp9Ci8qKgogKiBQcmVmZXJyZWQgbG9vcGJhY2sgcG9ydCBmb3IgdGhlIHNoYXJlZCBjYWxsYmFjayBzZXJ2ZXIuIEEgU1RBQkxFIHBvcnQKICoga2VlcHMgdGhlIHJlZ2lzdGVyZWQgY2xpZW50J3MgcmVkaXJlY3RfdXJpcyB2YWxpZCBhY3Jvc3MgZHNoIHJlc3RhcnRzCiAqIChhIHJhbmRvbSBwb3J0IHdvdWxkIGNoYW5nZSBvbiBldmVyeSByZXN0YXJ0LCBhbmQgdGhlIGF1dGhvcml6YXRpb24KICogc2VydmVyIHJlamVjdHMgdGhlIG5ldyByZWRpcmVjdF91cmkgYWdhaW5zdCB0aGUgb2xkIHJlZ2lzdHJhdGlvbiDigJQgdGhlCiAqICJpbnZhbGlkIHJlZGlyZWN0X3VyaSIgZmFpbHVyZSkuIEZhbGxzIGJhY2sgdG8gYW4gT1MtYXNzaWduZWQgcG9ydCB3aGVuCiAqIHRha2VuLgogKi8KZXhwb3J0IGRlY2xhcmUgY29uc3QgT0FVVEhfQ0FMTEJBQ0tfUE9SVCA9IDMwODU7Ci8qKiBEZWZhdWx0IE9BdXRoIHNlc3Npb24gZGlyZWN0b3J5OiA8aG9tZT4vLmRzaC9kc2gtbWNwLW9hdXRoLiAqLwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiBvYXV0aFN0b3JlRGlyKCk6IHN0cmluZzsKLyoqCiAqIFBlci1zZXJ2ZXIgT0F1dGggcGVyc2lzdGVuY2UuIE9uZSBKU09OIGZpbGUgcGVyIHNlcnZlciwgd3JpdHRlbgogKiBhdG9taWNhbGx5ICh0bXAgKyByZW5hbWUpIHdpdGggMDYwMCBwZXJtaXNzaW9ucy4gVG9rZW5zLCBjbGllbnQgc2VjcmV0cwogKiBhbmQgUEtDRSB2ZXJpZmllcnMgYXJlIHNlbnNpdGl2ZSBidXQgaW50ZW50aW9uYWxseSBwbGFpbnRleHQgLSB0aGUgc2FtZQogKiB0cnVzdCBtb2RlbCB0aGUgcGx1Z2luIGFscmVhZHkgYXBwbGllcyB0byB+Ly5kc2gvZHNoLW1jcC5qc29uLgogKi8KZXhwb3J0IGRlY2xhcmUgY2xhc3MgT0F1dGhUb2tlblN0b3JlIHsKICAgIHJlYWRvbmx5IGRpcjogc3RyaW5nOwogICAgY29uc3RydWN0b3IoZGlyPzogc3RyaW5nKTsKICAgIHBhdGhGb3Ioc2VydmVySWQ6IHN0cmluZyk6IHN0cmluZzsKICAgIC8qKiBMb2FkIG9uZSBzZXJ2ZXIncyBzZXNzaW9uIGZpbGUgKGVtcHR5IG9iamVjdCB3aGVuIGFic2VudC9jb3JydXB0KS4gKi8KICAgIGxvYWQoc2VydmVySWQ6IHN0cmluZyk6IE9BdXRoU2Vzc2lvbkZpbGU7CiAgICAvKiogUGVyc2lzdCBvbmUgc2VydmVyJ3Mgc2Vzc2lvbiBmaWxlIGF0b21pY2FsbHkuICovCiAgICBzYXZlKHNlcnZlcklkOiBzdHJpbmcsIGZpbGU6IE9BdXRoU2Vzc2lvbkZpbGUpOiB2b2lkOwogICAgLyoqIFdoZXRoZXIgYSB1c2FibGUgYWNjZXNzIHRva2VuIGV4aXN0cyBmb3IgYSBzZXJ2ZXIuICovCiAgICBoYXNUb2tlbnMoc2VydmVySWQ6IHN0cmluZyk6IGJvb2xlYW47CiAgICAvKiogRHJvcCBhIHNlcnZlcidzIHdob2xlIE9BdXRoIHNlc3Npb24gKGNsaWVudCArIHRva2VucyArIHZlcmlmaWVyKS4gKi8KICAgIGNsZWFyKHNlcnZlcklkOiBzdHJpbmcpOiB2b2lkOwp9Ci8qKgogKiBTaW5nbGUgbG9vcGJhY2sgY2FsbGJhY2sgc2VydmVyIHNoYXJlZCBieSBldmVyeSBzZXJ2ZXIncyBhdXRob3JpemF0aW9uCiAqIGZsb3cuIExpc3RlbmluZyBvbiAxMjcuMC4wLjEgd2l0aCBhbiBPUy1hc3NpZ25lZCBwb3J0IGtlZXBzIHRoZQogKiByZWRpcmVjdF91cmkgc3RhYmxlIGFjcm9zcyBmbG93cyAoZHluYW1pYyBjbGllbnQgcmVnaXN0cmF0aW9uIHJlcXVpcmVzCiAqIHRoZSBleGFjdCByZWRpcmVjdF91cmkgdG8gc3RheSBjb25zdGFudCkuIFRoZSBgc3RhdGVgIHBhcmFtZXRlciBjYXJyaWVzCiAqIHRoZSBzZXJ2ZXIgaWQgc28gb25lIGxpc3RlbmVyIGNhbiByb3V0ZSBjYWxsYmFja3MgdG8gdGhlaXIgZmxvdy4KICovCmV4cG9ydCBkZWNsYXJlIGNsYXNzIE9BdXRoQ2FsbGJhY2tTZXJ2ZXIgewogICAgcHJpdmF0ZSByZWFkb25seSBwcmVmZXJyZWRQb3J0OwogICAgcHJpdmF0ZSBzZXJ2ZXI7CiAgICBwcml2YXRlIHBvcnQ7CiAgICAvKiogc2VydmVySWQgLT4gbGF0ZXN0IGJyb3dzZXIgY2FsbGJhY2sgY2FwdHVyZWQuICovCiAgICBwcml2YXRlIHJlYWRvbmx5IGNhbGxiYWNrczsKICAgIC8qKgogICAgICogQHBhcmFtIHByZWZlcnJlZFBvcnQgLSBsb29wYmFjayBwb3J0IHRyaWVkIGZpcnN0IChkZWZhdWx0cyB0bwogICAgICogT0FVVEhfQ0FMTEJBQ0tfUE9SVCk7IGZhbGxzIGJhY2sgdG8gYW4gT1MtYXNzaWduZWQgcG9ydCB3aGVuIHRha2VuLgogICAgICovCiAgICBjb25zdHJ1Y3RvcihwcmVmZXJyZWRQb3J0PzogbnVtYmVyKTsKICAgIC8qKiBUaGUgbG9vcGJhY2sgcmVkaXJlY3QgVVJMICh1bmRlZmluZWQgYmVmb3JlIHRoZSBsaXN0ZW5lciBpcyB1cCkuICovCiAgICBnZXQgcmVkaXJlY3RVcmwoKTogc3RyaW5nIHwgdW5kZWZpbmVkOwogICAgLyoqIFN0YXJ0IHRoZSBsaXN0ZW5lciBvbmNlIGFuZCByZXR1cm4gdGhlIHJlZGlyZWN0IFVSTC4gKi8KICAgIGVuc3VyZVN0YXJ0ZWQoKTogUHJvbWlzZTxzdHJpbmc+OwogICAgLyoqIFRyeSBsaXN0ZW5pbmcgb24gb25lIHBvcnQ7IHJlc29sdmVzIHRoZSBib3VuZCBwb3J0IG9yIHVuZGVmaW5lZCBvbiBmYWlsdXJlLiAqLwogICAgcHJpdmF0ZSB0cnlMaXN0ZW47CiAgICAvKiogVGhlIGNhcHR1cmVkIGNhbGxiYWNrIGZvciBvbmUgc2VydmVyLCB3aXRob3V0IGNvbnN1bWluZyBpdC4gKi8KICAgIHBlZWsoc2VydmVySWQ6IHN0cmluZyk6IHsKICAgICAgICBjb2RlPzogc3RyaW5nOwogICAgICAgIGVycm9yPzogc3RyaW5nOwogICAgICAgIHRzOiBudW1iZXI7CiAgICB9IHwgdW5kZWZpbmVkOwogICAgLyoqCiAgICAgKiBXYWl0IGZvciB0aGUgYnJvd3NlciBjYWxsYmFjayBvZiBvbmUgc2VydmVyLiBSZXNvbHZlcyB3aXRoIHRoZSBjb2RlCiAgICAgKiAob3IgdGhlIGVycm9yIHRoZSBwcm92aWRlciBzZW50IGJhY2spOyByZWplY3RzIG9uIHRpbWVvdXQuCiAgICAgKi8KICAgIHdhaXRGb3JDYWxsYmFjayhzZXJ2ZXJJZDogc3RyaW5nLCB0aW1lb3V0TXM/OiBudW1iZXIpOiBQcm9taXNlPHsKICAgICAgICBjb2RlOiBzdHJpbmc7CiAgICB9IHwgewogICAgICAgIGVycm9yOiBzdHJpbmc7CiAgICB9PjsKICAgIGNsb3NlKCk6IFByb21pc2U8dm9pZD47CiAgICBwcml2YXRlIGhhbmRsZTsKfQovKiogT3BlbiBhIFVSTCBpbiB0aGUgc3lzdGVtIGRlZmF1bHQgYnJvd3NlciAoZmlyZSBhbmQgZm9yZ2V0KS4gKi8KZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gb3BlbkJyb3dzZXIodXJsOiBzdHJpbmcpOiB2b2lkOwovKioKICogUHJvYmUgdGhlIFJGQyA5NzI4IHByb3RlY3RlZC1yZXNvdXJjZSBtZXRhZGF0YSBVUkwgZm9yIG9uZSBzZXJ2ZXIuCiAqCiAqIFRoZSBTREsncyBvd24gZGlzY292ZXJ5IHByb2JlcyB0aGUgd2VsbC1rbm93biBwYXRoIEFQUEVOREVEIHRvIHRoZSBzZXJ2ZXIKICogcGF0aCwgdGhlbiBmYWxscyBiYWNrIHRvIHRoZSBvcmlnaW4gcm9vdC4gU29tZSBnYXRld2F5cyAoU3VwYWJhc2UgRWRnZQogKiBGdW5jdGlvbnMpIG9ubHkgc2VydmUgdGhlIHdlbGwta25vd24gZG9jIFBSRVBFTkRFRCB0byB0aGUgcmVzb3VyY2UgcGF0aAogKiAoYC9mdW5jdGlvbnMvdjEvbWNwLy53ZWxsLWtub3duL29hdXRoLXByb3RlY3RlZC1yZXNvdXJjZWApLCB3aGljaCB0aGUgU0RLCiAqIG5ldmVyIGZpbmRzIHdpdGhvdXQgYSA0MDEgY2hhbGxlbmdlLiBTbyB3ZSBwcm9iZSBpbiBvcmRlcjoKICogIDEuIGEgcmVhbCA0MDEgY2hhbGxlbmdlIChpbml0aWFsaXplIHdpdGhvdXQgYSB0b2tlbikgLSB0aGUgYXV0aG9yaXRhdGl2ZQogKiAgICAgV1dXLUF1dGhlbnRpY2F0ZSByZXNvdXJjZV9tZXRhZGF0YSB0aGUgdHJhbnNwb3J0IHdvdWxkIGhhdmUgZXh0cmFjdGVkLAogKiAgMi4gdGhlIHByZXBlbmRlZCB3ZWxsLWtub3duIHBhdGgsCiAqICAzLiB0aGUgb3JpZ2luLXJvb3Qgd2VsbC1rbm93biBwYXRoLgogKi8KZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gcHJvYmVSZXNvdXJjZU1ldGFkYXRhVXJsKHNlcnZlclVybDogc3RyaW5nLCBmZXRjaEZuPzogdHlwZW9mIGZldGNoLCB0aW1lb3V0TXM/OiBudW1iZXIpOiBQcm9taXNlPFVSTCB8IHVuZGVmaW5lZD47Ci8qKgogKiBPQXV0aENsaWVudFByb3ZpZGVyIGltcGxlbWVudGF0aW9uIGJhY2tlZCBieSBPQXV0aFRva2VuU3RvcmUuIFN0YXRlbGVzcwogKiBhY3Jvc3MgY29uc3RydWN0aW9ucyAoZXZlcnkgYWNjZXNzIHJlYWRzL3dyaXRlcyB0aGUgc3RvcmUpLCBzbyBhIGZyZXNoCiAqIHByb3ZpZGVyIGNhbiBiZSBidWlsdCBwZXIgY29ubmVjdGlvbiBhdHRlbXB0IHdpdGhvdXQgbG9zaW5nIHN0YXRlLgogKi8KZXhwb3J0IGRlY2xhcmUgY2xhc3MgTWNwT0F1dGhQcm92aWRlciBpbXBsZW1lbnRzIE9BdXRoQ2xpZW50UHJvdmlkZXIgewogICAgcmVhZG9ubHkgc2VydmVySWQ6IHN0cmluZzsKICAgIHByaXZhdGUgcmVhZG9ubHkgc3RvcmU7CiAgICBwcml2YXRlIHJlYWRvbmx5IGNhbGxiYWNrczsKICAgIC8qKiBDYXB0dXJlcyB0aGUgYXV0aG9yaXphdGlvbiBVUkwgaW5zdGVhZCBvZiBhdXRvLW9wZW5pbmcgYSBicm93c2VyLiAqLwogICAgcHJpdmF0ZSByZWFkb25seSBvbkF1dGhvcml6YXRpb25Vcmw7CiAgICAvKiogQ2FwdHVyZXMgdGhlIFBLQ0UgdmVyaWZpZXIgZm9yIHRoZSBhdXRob3JpemF0aW9uIFVSTCAoc25hcHNob3QgZm9yIGV4Y2hhbmdlKS4gKi8KICAgIHByaXZhdGUgcmVhZG9ubHkgb25Db2RlVmVyaWZpZXI7CiAgICBjb25zdHJ1Y3RvcihzZXJ2ZXJJZDogc3RyaW5nLCBzdG9yZTogT0F1dGhUb2tlblN0b3JlLCBjYWxsYmFja3M6IE9BdXRoQ2FsbGJhY2tTZXJ2ZXIsIG9uQXV0aG9yaXphdGlvblVybD86ICh1cmw6IHN0cmluZykgPT4gdm9pZCwgb25Db2RlVmVyaWZpZXI/OiAodmVyaWZpZXI6IHN0cmluZykgPT4gdm9pZCk7CiAgICBnZXQgcmVkaXJlY3RVcmwoKTogc3RyaW5nIHwgVVJMIHwgdW5kZWZpbmVkOwogICAgZ2V0IGNsaWVudE1ldGFkYXRhKCk6IE9BdXRoQ2xpZW50TWV0YWRhdGE7CiAgICAvKiogc3RhdGUgPSAiPHNlcnZlcklkPjo8dXVpZD4iIHNvIHRoZSBzaGFyZWQgY2FsbGJhY2sgbGlzdGVuZXIgY2FuIHJvdXRlLiAqLwogICAgc3RhdGUoKTogc3RyaW5nOwogICAgY2xpZW50SW5mb3JtYXRpb24oKTogUHJvbWlzZTxPQXV0aENsaWVudEluZm9ybWF0aW9uTWl4ZWQgfCB1bmRlZmluZWQ+OwogICAgc2F2ZUNsaWVudEluZm9ybWF0aW9uKGNsaWVudEluZm9ybWF0aW9uOiBPQXV0aENsaWVudEluZm9ybWF0aW9uTWl4ZWQpOiBQcm9taXNlPHZvaWQ+OwogICAgdG9rZW5zKCk6IFByb21pc2U8T0F1dGhUb2tlbnMgfCB1bmRlZmluZWQ+OwogICAgc2F2ZVRva2Vucyh0b2tlbnM6IE9BdXRoVG9rZW5zKTogUHJvbWlzZTx2b2lkPjsKICAgIHJlZGlyZWN0VG9BdXRob3JpemF0aW9uKGF1dGhvcml6YXRpb25Vcmw6IFVSTCk6IHZvaWQgfCBQcm9taXNlPHZvaWQ+OwogICAgc2F2ZUNvZGVWZXJpZmllcihjb2RlVmVyaWZpZXI6IHN0cmluZyk6IFByb21pc2U8dm9pZD47CiAgICBjb2RlVmVyaWZpZXIoKTogUHJvbWlzZTxzdHJpbmc+OwogICAgc2F2ZURpc2NvdmVyeVN0YXRlKHN0YXRlOiBPQXV0aERpc2NvdmVyeVN0YXRlKTogUHJvbWlzZTx2b2lkPjsKICAgIGRpc2NvdmVyeVN0YXRlKCk6IFByb21pc2U8T0F1dGhEaXNjb3ZlcnlTdGF0ZSB8IHVuZGVmaW5lZD47CiAgICBpbnZhbGlkYXRlQ3JlZGVudGlhbHMoc2NvcGU6ICdhbGwnIHwgJ2NsaWVudCcgfCAndG9rZW5zJyB8ICd2ZXJpZmllcicgfCAnZGlzY292ZXJ5Jyk6IFByb21pc2U8dm9pZD47Cn0KZXhwb3J0IGludGVyZmFjZSBNY3BPQXV0aFNlcnZpY2VEZXBzIHsKICAgIHN0b3JlOiBNY3BTZXJ2ZXJTdG9yZTsKICAgIHRva2VuU3RvcmU6IE9BdXRoVG9rZW5TdG9yZTsKICAgIGNhbGxiYWNrczogT0F1dGhDYWxsYmFja1NlcnZlcjsKICAgIGxvZ2dlcj86IE9BdXRoTG9nZ2VyOwp9Ci8qKgogKiBPQXV0aCBvcmNoZXN0cmF0aW9uIGZvciB0aGUgcGx1Z2luOiBzdGFydHMgYXV0aG9yaXphdGlvbiBmbG93cyAod2hpY2gKICogb3BlbiB0aGUgYnJvd3NlciBhbmQgZXhjaGFuZ2UgdGhlIHJldHVybmVkIGNvZGUgaW4gdGhlIGJhY2tncm91bmQpLAogKiByZXBvcnRzIHN0YXR1cywgcmVzZXRzIHNlc3Npb25zLCBhbmQgaGFuZHMgb3V0IHByb3ZpZGVycyBmb3IgdHJhbnNwb3J0cy4KICovCmV4cG9ydCBkZWNsYXJlIGNsYXNzIE1jcE9BdXRoU2VydmljZSB7CiAgICAvKioKICAgICAqIEludm9rZWQgYWZ0ZXIgYW4gYXV0aG9yaXphdGlvbiBmbG93IGNvbXBsZXRlcyAodG9rZW5zIHBlcnNpc3RlZCkuIFRoZQogICAgICogZW5naW5lIHVzZXMgaXQgdG8gcmVzdGFydCB0aGUgc2VydmVyIGNvbm5lY3Rpb24gc28gdGhlIGZyZXNoIHRva2VuCiAgICAgKiB0YWtlcyBlZmZlY3QgaW1tZWRpYXRlbHkuCiAgICAgKi8KICAgIG9uQXV0aG9yaXplZD86IChzZXJ2ZXJJZDogc3RyaW5nKSA9PiB2b2lkOwogICAgcHJpdmF0ZSByZWFkb25seSBzdG9yZTsKICAgIHByaXZhdGUgcmVhZG9ubHkgdG9rZW5TdG9yZTsKICAgIHByaXZhdGUgcmVhZG9ubHkgY2FsbGJhY2tzOwogICAgcHJpdmF0ZSByZWFkb25seSBsb2dnZXI7CiAgICAvKiogc2VydmVySWQgLT4gYXV0aG9yaXphdGlvbiBVUkwgY2FwdHVyZWQgZnJvbSB0aGUgbGFzdCBmbG93IChmb3IgdGhlIEdVSSBwYW5lbCkuICovCiAgICBwcml2YXRlIHJlYWRvbmx5IHBlbmRpbmdVcmxzOwogICAgLyoqIHNlcnZlcklkIC0+IGluLWZsaWdodCBiYWNrZ3JvdW5kIGNvbXBsZXRpb24gcHJvbWlzZS4gKi8KICAgIHByaXZhdGUgcmVhZG9ubHkgZmxvd3M7CiAgICBjb25zdHJ1Y3RvcihkZXBzOiBNY3BPQXV0aFNlcnZpY2VEZXBzKTsKICAgIC8qKiBQcm92aWRlciBmb3Igb25lIGVudHJ5LCBvciB1bmRlZmluZWQgd2hlbiBPQXV0aCBpcyBvZmYgLyBub3QgYXBwbGljYWJsZS4gKi8KICAgIHByb3ZpZGVyRm9yKGVudHJ5OiBNY3BTZXJ2ZXJFbnRyeSk6IE1jcE9BdXRoUHJvdmlkZXIgfCB1bmRlZmluZWQ7CiAgICAvKiogV2hldGhlciBhIHNlcnZlciBob2xkcyBhIHVzYWJsZSBhY2Nlc3MgdG9rZW4uICovCiAgICBhdXRob3JpemVkKHNlcnZlcklkOiBzdHJpbmcpOiBib29sZWFuOwogICAgLyoqCiAgICAgKiBTdGFydCAob3IgcmVzdW1lKSB0aGUgYXV0aG9yaXphdGlvbiBmbG93IGZvciBvbmUgc2VydmVyLiBPcGVucyB0aGUKICAgICAqIHN5c3RlbSBicm93c2VyIHdoZW4gdXNlciBpbnRlcmFjdGlvbiBpcyByZXF1aXJlZDsgdGhlIGNvZGUgZXhjaGFuZ2UKICAgICAqIGNvbnRpbnVlcyBpbiB0aGUgYmFja2dyb3VuZCBhbmQgc3RhdHVzKCkgcmVwb3J0cyB0aGUgb3V0Y29tZS4KICAgICAqLwogICAgc3RhcnQoc2VydmVySWQ6IHN0cmluZyk6IFByb21pc2U8T0F1dGhTdGFydFJlc3VsdD47CiAgICAvKiogQ3VycmVudCBhdXRob3JpemF0aW9uIHN0YXR1cyBvZiBvbmUgc2VydmVyIChmb3IgdGhlIEdVSSBiYWRnZSkuICovCiAgICBzdGF0dXMoc2VydmVySWQ6IHN0cmluZyk6IFByb21pc2U8T0F1dGhTdGF0dXNSZXN1bHQ+OwogICAgLyoqIERyb3Agb25lIHNlcnZlcidzIE9BdXRoIHNlc3Npb24gKGNsaWVudCArIHRva2VucyArIHBlbmRpbmcgZmxvdykuICovCiAgICByZXNldChzZXJ2ZXJJZDogc3RyaW5nKTogUHJvbWlzZTx2b2lkPjsKICAgIGRpc3Bvc2UoKTogUHJvbWlzZTx2b2lkPjsKICAgIHByaXZhdGUgY29tcGxldGVBZnRlckNhbGxiYWNrOwogICAgcHJpdmF0ZSBtYXJrOwp9Cg==
+/**
+ * MCP OAuth browser authorization (RFC 9728 protected-resource discovery,
+ * RFC 8414 authorization-server metadata, RFC 7591 dynamic client
+ * registration, RFC 7636 PKCE). Bridges the SDK's OAuthClientProvider
+ * contract into this plugin:
+ *
+ * - A streamable-http / sse transport that answers 401 with a
+ *   `WWW-Authenticate: Bearer` challenge makes the SDK transport call
+ *   auth(provider) automatically; with a stored token the request is
+ *   retried with `Authorization: Bearer <access_token>`.
+ * - When the provider holds no usable token, the SDK builds the
+ *   authorization URL and calls provider.redirectToAuthorization() - this
+ *   implementation opens the system browser.
+ * - The user authorizes in the browser, which redirects to a local
+ *   loopback callback server (the provider's redirect_uri). The callback
+ *   captures the code and exchanges it for tokens via
+ *   auth(provider, { authorizationCode }).
+ * - Tokens persist per server under ~/.dsh/dsh-mcp-oauth/<serverId>.json
+ *   (0600, same trust model as dsh-mcp.json: plaintext on the user's own
+ *   machine - refresh tokens ARE stored here).
+ */
+import { type OAuthClientProvider, type OAuthDiscoveryState } from '@modelcontextprotocol/sdk/client/auth.js';
+import type { OAuthClientInformationMixed, OAuthClientMetadata, OAuthTokens } from '@modelcontextprotocol/sdk/shared/auth.js';
+import type { McpServerEntry, OAuthStartResult, OAuthStatusResult } from './protocol.ts';
+import type { McpServerStore } from './store.ts';
+/** Minimal logger face (the plugin passes ctx.logger). */
+export interface OAuthLogger {
+    warn(message: string): void;
+    error(message: string): void;
+    info?(message: string): void;
+}
+/** Per-server OAuth session file shape (~/.dsh/dsh-mcp-oauth/<serverId>.json). */
+export interface OAuthSessionFile {
+    /** Client registered with the authorization server (RFC 7591). */
+    clientInformation?: OAuthClientInformationMixed;
+    /** Access/refresh tokens (the authorization session). */
+    tokens?: OAuthTokens;
+    /** PKCE code verifier for the in-flight authorization. */
+    codeVerifier?: string;
+    /** Cached RFC 9728/8414 discovery state (avoids re-discovery). */
+    discoveryState?: OAuthDiscoveryState;
+    /** The most recent authorization flow's bookkeeping. */
+    pendingAuth?: {
+        serverUrl: string;
+        /** RFC 9728 protected-resource metadata URL (probed), kept for the code exchange. */
+        resourceMetadataUrl?: string;
+        /**
+         * PKCE verifier snapshot captured when the authorization URL was built.
+         * The code exchange MUST use this snapshot: stale connections' in-flight
+         * auth() calls (not cancellable through the SDK transport close) overwrite
+         * tokenStore.codeVerifier, which would break the verifier/challenge match.
+         */
+        verifier?: string;
+        startedAt: number;
+        status: 'pending' | 'completed' | 'error';
+        error?: string;
+        completedAt?: number;
+    };
+}
+/**
+ * Preferred loopback port for the shared callback server. A STABLE port
+ * keeps the registered client's redirect_uris valid across dsh restarts
+ * (a random port would change on every restart, and the authorization
+ * server rejects the new redirect_uri against the old registration — the
+ * "invalid redirect_uri" failure). Falls back to an OS-assigned port when
+ * taken.
+ */
+export declare const OAUTH_CALLBACK_PORT = 3085;
+/** Default OAuth session directory: <home>/.dsh/dsh-mcp-oauth. */
+export declare function oauthStoreDir(): string;
+/**
+ * Per-server OAuth persistence. One JSON file per server, written
+ * atomically (tmp + rename) with 0600 permissions. Tokens, client secrets
+ * and PKCE verifiers are sensitive but intentionally plaintext - the same
+ * trust model the plugin already applies to ~/.dsh/dsh-mcp.json.
+ */
+export declare class OAuthTokenStore {
+    readonly dir: string;
+    constructor(dir?: string);
+    pathFor(serverId: string): string;
+    /** Load one server's session file (empty object when absent/corrupt). */
+    load(serverId: string): OAuthSessionFile;
+    /** Persist one server's session file atomically. */
+    save(serverId: string, file: OAuthSessionFile): void;
+    /** Whether a usable access token exists for a server. */
+    hasTokens(serverId: string): boolean;
+    /** Drop a server's whole OAuth session (client + tokens + verifier). */
+    clear(serverId: string): void;
+}
+/**
+ * Single loopback callback server shared by every server's authorization
+ * flow. Listening on 127.0.0.1 with an OS-assigned port keeps the
+ * redirect_uri stable across flows (dynamic client registration requires
+ * the exact redirect_uri to stay constant). The `state` parameter carries
+ * the server id so one listener can route callbacks to their flow.
+ */
+export declare class OAuthCallbackServer {
+    private readonly preferredPort;
+    private server;
+    private port;
+    /** serverId -> latest browser callback captured. */
+    private readonly callbacks;
+    /**
+     * @param preferredPort - loopback port tried first (defaults to
+     * OAUTH_CALLBACK_PORT); falls back to an OS-assigned port when taken.
+     */
+    constructor(preferredPort?: number);
+    /** The loopback redirect URL (undefined before the listener is up). */
+    get redirectUrl(): string | undefined;
+    /** Start the listener once and return the redirect URL. */
+    ensureStarted(): Promise<string>;
+    /** Try listening on one port; resolves the bound port or undefined on failure. */
+    private tryListen;
+    /** The captured callback for one server, without consuming it. */
+    peek(serverId: string): {
+        code?: string;
+        error?: string;
+        ts: number;
+    } | undefined;
+    /**
+     * Wait for the browser callback of one server. Resolves with the code
+     * (or the error the provider sent back); rejects on timeout.
+     */
+    waitForCallback(serverId: string, timeoutMs?: number): Promise<{
+        code: string;
+    } | {
+        error: string;
+    }>;
+    close(): Promise<void>;
+    private handle;
+}
+/** Open a URL in the system default browser (fire and forget). */
+export declare function openBrowser(url: string): void;
+/**
+ * Probe the RFC 9728 protected-resource metadata URL for one server.
+ *
+ * The SDK's own discovery probes the well-known path APPENDED to the server
+ * path, then falls back to the origin root. Some gateways (Supabase Edge
+ * Functions) only serve the well-known doc PREPENDED to the resource path
+ * (`/functions/v1/mcp/.well-known/oauth-protected-resource`), which the SDK
+ * never finds without a 401 challenge. So we probe in order:
+ *  1. a real 401 challenge (initialize without a token) - the authoritative
+ *     WWW-Authenticate resource_metadata the transport would have extracted,
+ *  2. the prepended well-known path,
+ *  3. the origin-root well-known path.
+ */
+export declare function probeResourceMetadataUrl(serverUrl: string, fetchFn?: typeof fetch, timeoutMs?: number): Promise<URL | undefined>;
+/**
+ * OAuthClientProvider implementation backed by OAuthTokenStore. Stateless
+ * across constructions (every access reads/writes the store), so a fresh
+ * provider can be built per connection attempt without losing state.
+ */
+export declare class McpOAuthProvider implements OAuthClientProvider {
+    readonly serverId: string;
+    private readonly store;
+    private readonly callbacks;
+    /** Captures the authorization URL instead of auto-opening a browser. */
+    private readonly onAuthorizationUrl;
+    /** Captures the PKCE verifier for the authorization URL (snapshot for exchange). */
+    private readonly onCodeVerifier;
+    constructor(serverId: string, store: OAuthTokenStore, callbacks: OAuthCallbackServer, onAuthorizationUrl?: (url: string) => void, onCodeVerifier?: (verifier: string) => void);
+    get redirectUrl(): string | URL | undefined;
+    get clientMetadata(): OAuthClientMetadata;
+    /** state = "<serverId>:<uuid>" so the shared callback listener can route. */
+    state(): string;
+    clientInformation(): Promise<OAuthClientInformationMixed | undefined>;
+    saveClientInformation(clientInformation: OAuthClientInformationMixed): Promise<void>;
+    tokens(): Promise<OAuthTokens | undefined>;
+    saveTokens(tokens: OAuthTokens): Promise<void>;
+    redirectToAuthorization(authorizationUrl: URL): void | Promise<void>;
+    saveCodeVerifier(codeVerifier: string): Promise<void>;
+    codeVerifier(): Promise<string>;
+    saveDiscoveryState(state: OAuthDiscoveryState): Promise<void>;
+    discoveryState(): Promise<OAuthDiscoveryState | undefined>;
+    invalidateCredentials(scope: 'all' | 'client' | 'tokens' | 'verifier' | 'discovery'): Promise<void>;
+}
+export interface McpOAuthServiceDeps {
+    store: McpServerStore;
+    tokenStore: OAuthTokenStore;
+    callbacks: OAuthCallbackServer;
+    logger?: OAuthLogger;
+}
+/**
+ * OAuth orchestration for the plugin: starts authorization flows (which
+ * open the browser and exchange the returned code in the background),
+ * reports status, resets sessions, and hands out providers for transports.
+ */
+export declare class McpOAuthService {
+    /**
+     * Invoked after an authorization flow completes (tokens persisted). The
+     * engine uses it to restart the server connection so the fresh token
+     * takes effect immediately.
+     */
+    onAuthorized?: (serverId: string) => void;
+    private readonly store;
+    private readonly tokenStore;
+    private readonly callbacks;
+    private readonly logger;
+    /** serverId -> authorization URL captured from the last flow (for the GUI panel). */
+    private readonly pendingUrls;
+    /** serverId -> in-flight background completion promise. */
+    private readonly flows;
+    constructor(deps: McpOAuthServiceDeps);
+    /** Provider for one entry, or undefined when OAuth is off / not applicable. */
+    providerFor(entry: McpServerEntry): McpOAuthProvider | undefined;
+    /** Whether a server holds a usable access token. */
+    authorized(serverId: string): boolean;
+    /**
+     * Start (or resume) the authorization flow for one server. Opens the
+     * system browser when user interaction is required; the code exchange
+     * continues in the background and status() reports the outcome.
+     */
+    start(serverId: string): Promise<OAuthStartResult>;
+    /** Current authorization status of one server (for the GUI badge). */
+    status(serverId: string): Promise<OAuthStatusResult>;
+    /** Drop one server's OAuth session (client + tokens + pending flow). */
+    reset(serverId: string): Promise<void>;
+    dispose(): Promise<void>;
+    private completeAfterCallback;
+    private mark;
+}

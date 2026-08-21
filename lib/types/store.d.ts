@@ -1,1 +1,64 @@
-LyoqCiAqIE1DUCBzZXJ2ZXIgY29uZmlnIHN0b3JlOiBvbmUgSlNPTiBmaWxlIChgfi8uZHNoL2RzaC1tY3AuanNvbmApIGhvbGRpbmcKICogZXZlcnkgTUNQIHNlcnZlciBlbnRyeSBwbHVzIHRoZSBwZXItc2Vzc2lvbiBjb25uZWN0aW9uIHNlbGVjdGlvbnMsIHdyaXR0ZW4KICogYXRvbWljYWxseSAodG1wICsgcmVuYW1lKS4gVHJhbnNwb3J0IHNlY3JldHMgKHN0ZGlvIGVudiB2YWx1ZXMsIEhUVFAgaGVhZGVyCiAqIHZhbHVlcyBzdWNoIGFzIEF1dGhvcml6YXRpb24pIGxpdmUgaW4gdGhpcyB1c2VyLW93bmVkIGZpbGUgaW4gcGxhaW50ZXh0IOKAlAogKiB0aGUgc2FtZSB0cnVzdCBtb2RlbCBhcyBkc2gtc3NoJ3MgcGFzc3dvcmQgc3RvcmU7IGRvY3VtZW50IGl0LCBuZXZlciBsb2cKICogaXQsIGFuZCBuZXZlciByZXR1cm4gaXQgdG8gdGhlIGJyb3dzZXIgb3IgdGhlIG1vZGVsLgogKi8KaW1wb3J0IHR5cGUgeyBNY3BTZXJ2ZXJFbnRyeSwgTWNwU2VydmVyUGF5bG9hZCB9IGZyb20gJy4vcHJvdG9jb2wudHMnOwovKiogU3RvcmUgZmlsZSBsb2NhdGlvbjogPGhvbWU+Ly5kc2gvZHNoLW1jcC5qc29uLiAqLwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiBzdG9yZVBhdGgoKTogc3RyaW5nOwovKiogVmFsaWRhdGUgYSBzZXJ2ZXIgaWQgZm9yIGNyZWF0aW9uL3JlbmFtaW5nLiAqLwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiB2YWxpZGF0ZVNlcnZlcklkKGlkOiBzdHJpbmcpOiBzdHJpbmcgfCB1bmRlZmluZWQ7Ci8qKiBEZWZhdWx0IHBlci10b29sLWNhbGwgdGltZW91dCAobXMpLiAqLwpleHBvcnQgZGVjbGFyZSBjb25zdCBERUZBVUxUX1RPT0xfQ0FMTF9USU1FT1VUX01TID0gNjAwMDA7Ci8qKiBWYWxpZGF0ZSBhIHRyYW5zcG9ydCBjb25maWc7IHJldHVybnMgYSBtZXNzYWdlIG9yIHVuZGVmaW5lZC4gKi8KZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gdmFsaWRhdGVUcmFuc3BvcnQodHJhbnNwb3J0OiB1bmtub3duKTogc3RyaW5nIHwgdW5kZWZpbmVkOwovKiogVmFsaWRhdGUgYW4gT0F1dGggY29uZmlnOyByZXR1cm5zIGEgbWVzc2FnZSBvciB1bmRlZmluZWQuICovCmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIHZhbGlkYXRlT0F1dGgodmFsdWU6IHVua25vd24pOiBzdHJpbmcgfCB1bmRlZmluZWQ7Ci8qKgogKiBUaGUgTUNQIHNlcnZlciBzdG9yZS4gUHVyZSBmaWxlIEkvTyDigJQgbm8gY29yZGlzIGRlcGVuZGVuY3ksIHVuaXQtdGVzdGFibGUuCiAqLwpleHBvcnQgZGVjbGFyZSBjbGFzcyBNY3BTZXJ2ZXJTdG9yZSB7CiAgICAvKiogVGhlIEpTT04gZmlsZSBwYXRoLiAqLwogICAgcmVhZG9ubHkgcGF0aDogc3RyaW5nOwogICAgLyoqCiAgICAgKiBAcGFyYW0gcGF0aCAtIHN0b3JlIGZpbGUgcGF0aCAoZGVmYXVsdHMgdG8gdGhlIHN0YW5kYXJkIGxvY2F0aW9uKS4KICAgICAqLwogICAgY29uc3RydWN0b3IocGF0aD86IHN0cmluZyk7CiAgICAvKiogTG9hZCBhbGwgZW50cmllcyAoZW1wdHkgc3RvcmUgd2hlbiB0aGUgZmlsZSBpcyBhYnNlbnQpLiAqLwogICAgbGlzdCgpOiBNY3BTZXJ2ZXJFbnRyeVtdOwogICAgLyoqIEZpbmQgb25lIGVudHJ5IGJ5IGlkLiAqLwogICAgZmluZChpZDogc3RyaW5nKTogTWNwU2VydmVyRW50cnkgfCB1bmRlZmluZWQ7CiAgICAvKiogQ3JlYXRlIG9uZSBlbnRyeS4gVGhyb3dzIG9uIGlkIGNvbGxpc2lvbiBvciBpbnZhbGlkIHBheWxvYWQuICovCiAgICBjcmVhdGUocGF5bG9hZDogTWNwU2VydmVyUGF5bG9hZCk6IE1jcFNlcnZlckVudHJ5OwogICAgLyoqCiAgICAgKiBVcGRhdGUgdGhlIGZpZWxkcyBwcmVzZW50IGluIGBwYXRjaGA7IHVua25vd24gaWRzIHRocm93LgogICAgICoKICAgICAqIElNUE9SVEFOVDogYnVpbGRzIGEgRlJFU0ggZW50cnkgb2JqZWN0IGFuZCBSRVBMQUNFUyB0aGUgc3RvcmVkIG9uZS4gVGhlCiAgICAgKiBsaXZlIFNlcnZlckNvbm5lY3Rpb25zIGhvbGQgdGhlIHByZXZpb3VzIGVudHJ5IG9iamVjdCBieSByZWZlcmVuY2Ug4oCUIGFuCiAgICAgKiBpbi1wbGFjZSBtdXRhdGlvbiB3b3VsZCBzaWxlbnRseSB1cGRhdGUgdGhvc2UgcmVmZXJlbmNlcywgbWFraW5nIHRoZQogICAgICogZW5naW5lJ3Mgc2FtZVRyYW5zcG9ydCgpIGNvbXBhcmlzb24gc2VlICJ1bmNoYW5nZWQiIGFuZCBuZXZlciByZWNvbmZpZ3VyZQogICAgICogKHRoZSBvcmlnaW5hbCAiZWRpdCBkb2VzIG5vdCB1cGRhdGUiIGJ1ZykuCiAgICAgKi8KICAgIHVwZGF0ZShpZDogc3RyaW5nLCBwYXRjaDogTWNwU2VydmVyUGF5bG9hZCk6IE1jcFNlcnZlckVudHJ5OwogICAgLyoqIFJlbW92ZSBvbmUgZW50cnkgYW5kIGRyb3AgaXQgZnJvbSBldmVyeSBzZXNzaW9uIHNlbGVjdGlvbi4gKi8KICAgIGRlbGV0ZShpZDogc3RyaW5nKTogdm9pZDsKICAgIC8qKgogICAgICogVGhlIHNlcnZlciBpZHMgc2VsZWN0ZWQgZm9yIG9uZSBzZXNzaW9uLCBvciB1bmRlZmluZWQgd2hlbiB0aGUgc2Vzc2lvbgogICAgICogZm9sbG93cyB0aGUgZGVmYXVsdCAoYWxsIGVuYWJsZWQgc2VydmVycykuIEEgc3RvcmVkIGVtcHR5IGFycmF5IGlzIHRoZQogICAgICogZXhwbGljaXQgImNvbm5lY3Qgbm8gc2VydmVycyIgY2hvaWNlLgogICAgICovCiAgICBnZXRTZWxlY3Rpb24oc2Vzc2lvbklkOiBzdHJpbmcpOiBzdHJpbmdbXSB8IHVuZGVmaW5lZDsKICAgIC8qKgogICAgICogU2V0IHRoZSBzZXJ2ZXIgaWRzIGZvciBvbmUgc2Vzc2lvbi4gVW5rbm93biBpZHMgYXJlIGRyb3BwZWQgKGEgc2VydmVyIG1heQogICAgICogaGF2ZSBiZWVuIGRlbGV0ZWQpOyBhbiBlbXB0eSBhcnJheSBtZWFucyAiY29ubmVjdCBubyBNQ1Agc2VydmVycyIuCiAgICAgKi8KICAgIHNldFNlbGVjdGlvbihzZXNzaW9uSWQ6IHN0cmluZywgc2VydmVySWRzOiBzdHJpbmdbXSk6IHZvaWQ7CiAgICAvKiogQ2xlYXIgYSBzZXNzaW9uJ3Mgc2VsZWN0aW9uOyB0aGUgc2Vzc2lvbiBmYWxscyBiYWNrIHRvIGFsbCBlbmFibGVkIHNlcnZlcnMuICovCiAgICBjbGVhclNlbGVjdGlvbihzZXNzaW9uSWQ6IHN0cmluZyk6IHZvaWQ7CiAgICBwcml2YXRlIGNhY2hlOwogICAgcHJpdmF0ZSBsb2FkOwogICAgcHJpdmF0ZSBzYXZlOwp9Cg==
+/**
+ * MCP server config store: one JSON file (`~/.dsh/dsh-mcp.json`) holding
+ * every MCP server entry plus the per-session connection selections, written
+ * atomically (tmp + rename). Transport secrets (stdio env values, HTTP header
+ * values such as Authorization) live in this user-owned file in plaintext —
+ * the same trust model as dsh-ssh's password store; document it, never log
+ * it, and never return it to the browser or the model.
+ */
+import type { McpServerEntry, McpServerPayload } from './protocol.ts';
+/** Store file location: <home>/.dsh/dsh-mcp.json. */
+export declare function storePath(): string;
+/** Validate a server id for creation/renaming. */
+export declare function validateServerId(id: string): string | undefined;
+/** Default per-tool-call timeout (ms). */
+export declare const DEFAULT_TOOL_CALL_TIMEOUT_MS = 60000;
+/** Validate a transport config; returns a message or undefined. */
+export declare function validateTransport(transport: unknown): string | undefined;
+/** Validate an OAuth config; returns a message or undefined. */
+export declare function validateOAuth(value: unknown): string | undefined;
+/**
+ * The MCP server store. Pure file I/O — no cordis dependency, unit-testable.
+ */
+export declare class McpServerStore {
+    /** The JSON file path. */
+    readonly path: string;
+    /**
+     * @param path - store file path (defaults to the standard location).
+     */
+    constructor(path?: string);
+    /** Load all entries (empty store when the file is absent). */
+    list(): McpServerEntry[];
+    /** Find one entry by id. */
+    find(id: string): McpServerEntry | undefined;
+    /** Create one entry. Throws on id collision or invalid payload. */
+    create(payload: McpServerPayload): McpServerEntry;
+    /**
+     * Update the fields present in `patch`; unknown ids throw.
+     *
+     * IMPORTANT: builds a FRESH entry object and REPLACES the stored one. The
+     * live ServerConnections hold the previous entry object by reference — an
+     * in-place mutation would silently update those references, making the
+     * engine's sameTransport() comparison see "unchanged" and never reconfigure
+     * (the original "edit does not update" bug).
+     */
+    update(id: string, patch: McpServerPayload): McpServerEntry;
+    /** Remove one entry and drop it from every session selection. */
+    delete(id: string): void;
+    /**
+     * The server ids selected for one session, or undefined when the session
+     * follows the default (all enabled servers). A stored empty array is the
+     * explicit "connect no servers" choice.
+     */
+    getSelection(sessionId: string): string[] | undefined;
+    /**
+     * Set the server ids for one session. Unknown ids are dropped (a server may
+     * have been deleted); an empty array means "connect no MCP servers".
+     */
+    setSelection(sessionId: string, serverIds: string[]): void;
+    /** Clear a session's selection; the session falls back to all enabled servers. */
+    clearSelection(sessionId: string): void;
+    private cache;
+    private load;
+    private save;
+}

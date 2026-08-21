@@ -1,1 +1,121 @@
-LyoqCiAqIE9BdXRoIGF1dGhvcml6YXRpb24gcGFuZWwgKHpjb2RlLXN0eWxlKTogYWZ0ZXIgdGhlIGJhY2tlbmQgc3RhcnRzIHRoZQogKiBmbG93LCB0aGlzIGRpYWxvZyBzaG93cyB0aGUgYXV0aG9yaXphdGlvbiBVUkwgYW5kIGxldHMgdGhlIHVzZXIgb3BlbiBpdAogKiBpbiB0aGUgYnJvd3NlciBvZiB0aGVpciBjaG9pY2UgKG9yIGNvcHkgaXQpLiBJdCBwb2xscyB0aGUgYmFja2VuZCB1bnRpbAogKiB0aGUgdG9rZW4gYXJyaXZlcyAob3IgdGhlIGZsb3cgZmFpbHMpLgogKi8KaW1wb3J0IHsgdXNlQ2FsbGJhY2ssIHVzZUVmZmVjdCwgdXNlUmVmLCB1c2VTdGF0ZSB9IGZyb20gJ3JlYWN0JwppbXBvcnQgdHlwZSB7IE1jcEFwaSB9IGZyb20gJy4uL2FwaS50cycKaW1wb3J0IHsgZXJyb3JNZXNzYWdlLCB0dCB9IGZyb20gJy4vaGVscGVycy50cycKaW1wb3J0IGNzcyBmcm9tICcuL3BhbmVsLm1vZHVsZS5jc3MnCgovKiogRGlhbG9nIHN0YXRlLiAqLwpleHBvcnQgaW50ZXJmYWNlIE9BdXRoQXV0aG9yaXplU3RhdGUgewogIHNlcnZlcklkOiBzdHJpbmcKICBuYW1lOiBzdHJpbmcKICB1cmw6IHN0cmluZwp9CgovKiogT0F1dGhBdXRob3JpemVEaWFsb2cgcHJvcHMuICovCmV4cG9ydCBpbnRlcmZhY2UgT0F1dGhBdXRob3JpemVEaWFsb2dQcm9wcyB7CiAgYXBpOiBNY3BBcGkKICBzdGF0ZTogT0F1dGhBdXRob3JpemVTdGF0ZQogIC8qKiBDYWxsZWQgd2hlbiBhdXRob3JpemF0aW9uIGNvbXBsZXRlZCBzdWNjZXNzZnVsbHkuICovCiAgb25Eb25lOiAoKSA9PiB2b2lkCiAgb25DbG9zZTogKCkgPT4gdm9pZAp9CgovKiogVGhlIHpjb2RlLXN0eWxlIGF1dGhvcml6YXRpb24gZGlhbG9nLiAqLwpleHBvcnQgZnVuY3Rpb24gT0F1dGhBdXRob3JpemVEaWFsb2coeyBhcGksIHN0YXRlLCBvbkRvbmUsIG9uQ2xvc2UgfTogT0F1dGhBdXRob3JpemVEaWFsb2dQcm9wcykgewogIGNvbnN0IFtjb3BpZWQsIHNldENvcGllZF0gPSB1c2VTdGF0ZShmYWxzZSkKICBjb25zdCBbc3RhdHVzLCBzZXRTdGF0dXNdID0gdXNlU3RhdGU8J3BlbmRpbmcnIHwgJ2F1dGhvcml6ZWQnIHwgJ2Vycm9yJz4oJ3BlbmRpbmcnKQogIGNvbnN0IFtlcnJvciwgc2V0RXJyb3JdID0gdXNlU3RhdGU8c3RyaW5nIHwgbnVsbD4obnVsbCkKICBjb25zdCBkb25lUmVmID0gdXNlUmVmKGZhbHNlKQoKICBjb25zdCBwb2xsID0gdXNlQ2FsbGJhY2soYXN5bmMgKCk6IFByb21pc2U8dm9pZD4gPT4gewogICAgdHJ5IHsKICAgICAgY29uc3QgcmVzdWx0ID0gYXdhaXQgYXBpLm9hdXRoU3RhdHVzKHN0YXRlLnNlcnZlcklkKQogICAgICBpZiAocmVzdWx0LmF1dGhvcml6ZWQpIHsKICAgICAgICBzZXRTdGF0dXMoJ2F1dGhvcml6ZWQnKQogICAgICAgIGRvbmVSZWYuY3VycmVudCA9IHRydWUKICAgICAgICByZXR1cm4KICAgICAgfQogICAgICBpZiAocmVzdWx0LnN0YXR1cyA9PT0gJ2Vycm9yJykgewogICAgICAgIHNldFN0YXR1cygnZXJyb3InKQogICAgICAgIHNldEVycm9yKHJlc3VsdC5lcnJvciA/PyB0dCgnc2VydmVycy5vYXV0aC5lcnJvcicsIHsgZXJyb3I6ICcnIH0pKQogICAgICAgIGRvbmVSZWYuY3VycmVudCA9IHRydWUKICAgICAgfQogICAgfSBjYXRjaCAoY2F1c2UpIHsKICAgICAgLy8g572R57uc5oqW5Yqo5pe257un57ut6L2u6K+i77yb6L+e57ut5aSx6LSl55Sx5YmN56uv6L2u6K+i5LiK6ZmQ5YWc5bqV44CCCiAgICB9CiAgfSwgW2FwaSwgc3RhdGUuc2VydmVySWRdKQoKICB1c2VFZmZlY3QoKCkgPT4gewogICAgbGV0IGFsaXZlID0gdHJ1ZQogICAgY29uc3QgdGltZXIgPSBzZXRJbnRlcnZhbCgoKSA9PiB7CiAgICAgIGlmIChhbGl2ZSAmJiAhZG9uZVJlZi5jdXJyZW50KSB2b2lkIHBvbGwoKQogICAgfSwgMTUwMCkKICAgIC8vIOeri+WNs+i9ruivouS4gOasoe+8iOaOiOadg+WPr+iDveW3sue7j+WujOaIkO+8ieOAggogICAgdm9pZCBwb2xsKCkKICAgIHJldHVybiAoKSA9PiB7IGFsaXZlID0gZmFsc2U7IGNsZWFySW50ZXJ2YWwodGltZXIpIH0KICB9LCBbcG9sbF0pCgogIGNvbnN0IGNvcHlVcmwgPSBhc3luYyAoKTogUHJvbWlzZTx2b2lkPiA9PiB7CiAgICB0cnkgewogICAgICBhd2FpdCBuYXZpZ2F0b3IuY2xpcGJvYXJkLndyaXRlVGV4dChzdGF0ZS51cmwpCiAgICAgIHNldENvcGllZCh0cnVlKQogICAgICBzZXRUaW1lb3V0KCgpID0+IHsgc2V0Q29waWVkKGZhbHNlKSB9LCAxNTAwKQogICAgfSBjYXRjaCB7CiAgICAgIHNldEVycm9yKHR0KCdmb3JtLmpzb24uY29weUZhaWxlZCcpKQogICAgfQogIH0KCiAgY29uc3Qgb3BlbkV4dGVybmFsID0gKCk6IHZvaWQgPT4gewogICAgd2luZG93Lm9wZW4oc3RhdGUudXJsLCAnX2JsYW5rJywgJ25vb3BlbmVyJykKICB9CgogIHJldHVybiAoCiAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLm92ZXJsYXl9PgogICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLmRpYWxvZ30gcm9sZT0iZGlhbG9nIiBhcmlhLW1vZGFsPSJ0cnVlIj4KICAgICAgICA8aDMgY2xhc3NOYW1lPXtjc3MuZGlhbG9nVGl0bGV9Pnt0dCgnb2F1dGguZGlhbG9nLnRpdGxlJywgeyBuYW1lOiBzdGF0ZS5uYW1lIH0pfTwvaDM+CgogICAgICAgIDxkaXYgY2xhc3NOYW1lPXtjc3MuZmllbGR9PgogICAgICAgICAgPGxhYmVsIGNsYXNzTmFtZT17Y3NzLmZpZWxkTGFiZWx9Pnt0dCgnb2F1dGguZGlhbG9nLnN0ZXAnKX08L2xhYmVsPgogICAgICAgICAgPG9sIGNsYXNzTmFtZT17Y3NzLm9hdXRoU3RlcHN9PgogICAgICAgICAgICA8bGk+e3R0KCdvYXV0aC5kaWFsb2cuc3RlcDEnKX08L2xpPgogICAgICAgICAgICA8bGk+e3R0KCdvYXV0aC5kaWFsb2cuc3RlcDInKX08L2xpPgogICAgICAgICAgPC9vbD4KICAgICAgICA8L2Rpdj4KCiAgICAgICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5maWVsZH0+CiAgICAgICAgICA8bGFiZWwgY2xhc3NOYW1lPXtjc3MuZmllbGRMYWJlbH0+e3R0KCdvYXV0aC5kaWFsb2cudXJsTGFiZWwnKX08L2xhYmVsPgogICAgICAgICAgPHRleHRhcmVhIGNsYXNzTmFtZT17Y3NzLnRleHRhcmVhfSByb3dzPXszfSByZWFkT25seSB2YWx1ZT17c3RhdGUudXJsfSAvPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5maWVsZExhYmVsUm93fT4KICAgICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT17Y3NzLmdob3N0QnV0dG9ufSBvbkNsaWNrPXsoKSA9PiB7IHZvaWQgY29weVVybCgpIH19PgogICAgICAgICAgICAgIHtjb3BpZWQgPyB0dCgnZm9ybS5qc29uLmNvcGllZCcpIDogdHQoJ29hdXRoLmRpYWxvZy5jb3B5Jyl9CiAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPXtjc3MuZ2hvc3RCdXR0b259IG9uQ2xpY2s9e29wZW5FeHRlcm5hbH0+CiAgICAgICAgICAgICAge3R0KCdvYXV0aC5kaWFsb2cub3BlbicpfQogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgoKICAgICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLmZpZWxkfT4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPXtjc3Mub2F1dGhTdGF0dXNSb3d9PgogICAgICAgICAgICB7c3RhdHVzID09PSAncGVuZGluZycgJiYgKDw+PHNwYW4gY2xhc3NOYW1lPXtjc3Muc3Bpbm5lcn0gYXJpYS1oaWRkZW49InRydWUiIC8+IDxzcGFuIGNsYXNzTmFtZT17Y3NzLmNlbGxNdXRlZH0+e3R0KCdvYXV0aC5kaWFsb2cud2FpdGluZycpfTwvc3Bhbj48Lz4pfQogICAgICAgICAgICB7c3RhdHVzID09PSAnYXV0aG9yaXplZCcgJiYgPHNwYW4gY2xhc3NOYW1lPXtjc3MuYmFkZ2V9IGRhdGEtb2F1dGg9Im9rIj57dHQoJ29hdXRoLmRpYWxvZy5kb25lJyl9PC9zcGFuPn0KICAgICAgICAgICAge3N0YXR1cyA9PT0gJ2Vycm9yJyAmJiA8c3BhbiBjbGFzc05hbWU9e2Nzcy5iYWRnZX0gZGF0YS1zdGF0dXM9ImZhaWxlZCI+e3R0KCdvYXV0aC5kaWFsb2cuZmFpbGVkJyl9PC9zcGFuPn0KICAgICAgICAgIDwvZGl2PgogICAgICAgICAge3N0YXR1cyA9PT0gJ2Vycm9yJyAmJiBlcnJvciAhPT0gbnVsbCAmJiA8ZGl2IGNsYXNzTmFtZT17Y3NzLmVycm9yfT57ZXJyb3J9PC9kaXY+fQogICAgICAgIDwvZGl2PgoKICAgICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLmRpYWxvZ0FjdGlvbnN9PgogICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT17Y3NzLmdob3N0QnV0dG9ufSBvbkNsaWNrPXtvbkNsb3NlfT57dHQoJ2Zvcm0uY2FuY2VsJyl9PC9idXR0b24+CiAgICAgICAgICB7c3RhdHVzID09PSAnYXV0aG9yaXplZCcgJiYgKAogICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPXtjc3MuZ2hvc3RCdXR0b259IG9uQ2xpY2s9e29uRG9uZX0+e3R0KCdvYXV0aC5kaWFsb2cuZmluaXNoJyl9PC9idXR0b24+CiAgICAgICAgICApfQogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgopCn0K
+/**
+ * OAuth authorization panel (zcode-style): after the backend starts the
+ * flow, this dialog shows the authorization URL and lets the user open it
+ * in the browser of their choice (or copy it). It polls the backend until
+ * the token arrives (or the flow fails).
+ */
+import { useCallback, useEffect, useRef, useState } from 'react'
+import type { McpApi } from '../api.ts'
+import { errorMessage, tt } from './helpers.ts'
+import css from './panel.module.css'
+
+/** Dialog state. */
+export interface OAuthAuthorizeState {
+  serverId: string
+  name: string
+  url: string
+}
+
+/** OAuthAuthorizeDialog props. */
+export interface OAuthAuthorizeDialogProps {
+  api: McpApi
+  state: OAuthAuthorizeState
+  /** Called when authorization completed successfully. */
+  onDone: () => void
+  onClose: () => void
+}
+
+/** The zcode-style authorization dialog. */
+export function OAuthAuthorizeDialog({ api, state, onDone, onClose }: OAuthAuthorizeDialogProps) {
+  const [copied, setCopied] = useState(false)
+  const [status, setStatus] = useState<'pending' | 'authorized' | 'error'>('pending')
+  const [error, setError] = useState<string | null>(null)
+  const doneRef = useRef(false)
+
+  const poll = useCallback(async (): Promise<void> => {
+    try {
+      const result = await api.oauthStatus(state.serverId)
+      if (result.authorized) {
+        setStatus('authorized')
+        doneRef.current = true
+        return
+      }
+      if (result.status === 'error') {
+        setStatus('error')
+        setError(result.error ?? tt('servers.oauth.error', { error: '' }))
+        doneRef.current = true
+      }
+    } catch (cause) {
+      // 网络抖动时继续轮询；连续失败由前端轮询上限兜底。
+    }
+  }, [api, state.serverId])
+
+  useEffect(() => {
+    let alive = true
+    const timer = setInterval(() => {
+      if (alive && !doneRef.current) void poll()
+    }, 1500)
+    // 立即轮询一次（授权可能已经完成）。
+    void poll()
+    return () => { alive = false; clearInterval(timer) }
+  }, [poll])
+
+  const copyUrl = async (): Promise<void> => {
+    try {
+      await navigator.clipboard.writeText(state.url)
+      setCopied(true)
+      setTimeout(() => { setCopied(false) }, 1500)
+    } catch {
+      setError(tt('form.json.copyFailed'))
+    }
+  }
+
+  const openExternal = (): void => {
+    window.open(state.url, '_blank', 'noopener')
+  }
+
+  return (
+    <div className={css.overlay}>
+      <div className={css.dialog} role="dialog" aria-modal="true">
+        <h3 className={css.dialogTitle}>{tt('oauth.dialog.title', { name: state.name })}</h3>
+
+        <div className={css.field}>
+          <label className={css.fieldLabel}>{tt('oauth.dialog.step')}</label>
+          <ol className={css.oauthSteps}>
+            <li>{tt('oauth.dialog.step1')}</li>
+            <li>{tt('oauth.dialog.step2')}</li>
+          </ol>
+        </div>
+
+        <div className={css.field}>
+          <label className={css.fieldLabel}>{tt('oauth.dialog.urlLabel')}</label>
+          <textarea className={css.textarea} rows={3} readOnly value={state.url} />
+          <div className={css.fieldLabelRow}>
+            <button type="button" className={css.ghostButton} onClick={() => { void copyUrl() }}>
+              {copied ? tt('form.json.copied') : tt('oauth.dialog.copy')}
+            </button>
+            <button type="button" className={css.ghostButton} onClick={openExternal}>
+              {tt('oauth.dialog.open')}
+            </button>
+          </div>
+        </div>
+
+        <div className={css.field}>
+          <div className={css.oauthStatusRow}>
+            {status === 'pending' && (<><span className={css.spinner} aria-hidden="true" /> <span className={css.cellMuted}>{tt('oauth.dialog.waiting')}</span></>)}
+            {status === 'authorized' && <span className={css.badge} data-oauth="ok">{tt('oauth.dialog.done')}</span>}
+            {status === 'error' && <span className={css.badge} data-status="failed">{tt('oauth.dialog.failed')}</span>}
+          </div>
+          {status === 'error' && error !== null && <div className={css.error}>{error}</div>}
+        </div>
+
+        <div className={css.dialogActions}>
+          <button type="button" className={css.ghostButton} onClick={onClose}>{tt('form.cancel')}</button>
+          {status === 'authorized' && (
+            <button type="button" className={css.ghostButton} onClick={onDone}>{tt('oauth.dialog.finish')}</button>
+          )}
+        </div>
+      </div>
+    </div>
+)
+}

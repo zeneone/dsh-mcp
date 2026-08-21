@@ -1,1 +1,231 @@
-LyoqCiAqIE1DUCB0b29sIGJyaWRnZTogZGlzY292ZXJzIGFuIE1DUCBzZXJ2ZXIncyB0b29scyBhbmQgYnVpbGRzIERTSCBUb29sUnVudGltZQogKiBkZWZpbml0aW9ucyB0aGF0IHByb3h5IGVhY2ggY2FsbCB0byB0aGUgc2VydmVyIG92ZXIgYHRvb2xzL2NhbGxgLgogKgogKiBOYW1pbmcgY29udHJhY3QgKHNoYXJlZCB3aXRoIEBkZWVwc2Vlay1haS9kc2gtbWNwLWNsaWVudCk6IGV2ZXJ5IE1DUCB0b29sCiAqIGhhcyB0aGUgc3RhYmxlIGlkZW50aXR5IGAoc2VydmVySWQsIHJhd05hbWUpYDsgdGhlIG1vZGVsLWZhY2luZyBwdWJsaWMKICogbmFtZSBpcyBgbWNwX188c2VydmVySWQ+X188cmF3TmFtZT5gLCBub3JtYWxpemVkIHRvIHRoZSBEZWVwU2VlawogKiBmdW5jdGlvbi1uYW1lIGNvbnN0cmFpbnRzIChhdCBtb3N0IDY0IGNoYXJzIG9mIFtBLVphLXowLTlfLV0sIHdpdGggYQogKiBTSEEtMjU2IGlkZW50aXR5IGhhc2ggYXBwZW5kZWQgd2hlbiBub3JtYWxpemF0aW9uIGlzIGxvc3N5KS4gVGhlIHJhdyBuYW1lCiAqIGlzIG9ubHkgZXZlciBzZW50IG9uIHRoZSB3aXJlOyB0aGUgcHVibGljIG5hbWUgaXMgbmV2ZXIgcGFyc2VkIHRvIHJlY292ZXIKICogaXQuCiAqCiAqIERlZmluaXRpb25zIGFyZSBidWlsdCBhcyBSQVcgcmVnaXN0cnkgZGVmaW5pdGlvbnMgKG5vdCB2aWEgZGVmaW5lVG9vbCk6CiAqIGFuIE1DUCB0b29sJ3MgYGlucHV0U2NoZW1hYCBpcyBhbHJlYWR5IGEgSlNPTiBTY2hlbWEgb2JqZWN0IHJvb3QsIHdoaWxlCiAqIGRlZmluZVRvb2wgY29tcGlsZXMgYSBwZXItcHJvcGVydHkgbWFwIGludG8gb25lLiBUaGUgcmVnaXN0cnkgYWNjZXB0cyByYXcKICogc2NoZW1hcyBpbiBgcGFyYW1ldGVyc2AgZGlyZWN0bHkg4oCUIHNhbWUgYXBwcm9hY2ggYXMgdGhlIG9mZmljaWFsCiAqIG1jcC1jbGllbnQgYnJpZGdlLgogKi8KCmltcG9ydCB7IGNyZWF0ZUhhc2ggfSBmcm9tICdub2RlOmNyeXB0bycKaW1wb3J0IHsgeiB9IGZyb20gJ3pvZCcKaW1wb3J0IHR5cGUgeyBDbGllbnQgfSBmcm9tICdAbW9kZWxjb250ZXh0cHJvdG9jb2wvc2RrL2NsaWVudC9pbmRleC5qcycKaW1wb3J0IHsgTGlzdFRvb2xzUmVzdWx0U2NoZW1hIH0gZnJvbSAnQG1vZGVsY29udGV4dHByb3RvY29sL3Nkay90eXBlcy5qcycKaW1wb3J0IHsgYXNzZXJ0U3VwcG9ydGVkSnNvblNjaGVtYSB9IGZyb20gJ0BkZWVwc2Vlay1haS9kc2gtdG9vbHMnCmltcG9ydCB0eXBlIHsgVG9vbERlZmluaXRpb24sIEpzb25TY2hlbWFOb2RlLCBKc29uVmFsdWUgfSBmcm9tICdAZGVlcHNlZWstYWkvZHNoLXRvb2xzJwppbXBvcnQgdHlwZSB7IENvbnRlbnRCbG9jayB9IGZyb20gJ0BkZWVwc2Vlay1haS9kc2gtbGxtJwoKLyoqIERlZXBTZWVrIGZ1bmN0aW9uLW5hbWUgY29udHJhY3Q6IGF0IG1vc3QgNjQgY2hhcmFjdGVycy4gKi8KY29uc3QgTUFYX1BVQkxJQ19OQU1FX0xFTkdUSCA9IDY0Ci8qKiBEZWVwU2VlayBmdW5jdGlvbi1uYW1lIGNvbnRyYWN0OiBvbmx5IFtBLVphLXowLTlfLV0gaXMgYWxsb3dlZC4gKi8KY29uc3QgSU5WQUxJRF9OQU1FX0NIQVJTID0gL1teQS1aYS16MC05Xy1dL2cKLyoqIEhleCBjaGFycyBvZiB0aGUgU0hBLTI1NiBpZGVudGl0eSBoYXNoIGFwcGVuZGVkIG9uIGxvc3N5IG5vcm1hbGl6YXRpb24uICovCmNvbnN0IEhBU0hfTEVOR1RIID0gMTIKCi8qKiBSYXcgcmVzdWx0IHJlY29yZDogdGhlIGJyaWRnZSBvd25zIEpTT04tdmFsdWUgdmFsaWRhdGlvbiBhZnRlciB0cmFuc3BvcnQuICovCmNvbnN0IFJhd0NhbGxUb29sUmVzdWx0U2NoZW1hID0gei5yZWNvcmQoei5zdHJpbmcoKSwgei51bmtub3duKCkpCgovKiogT25lIHRvb2wgY2F0YWxvZ3VlZCBmcm9tIGFuIE1DUCBzZXJ2ZXIgKHJhdyB3aXJlIGZhY3RzLCBubyBydW50aW1lKS4gKi8KZXhwb3J0IGludGVyZmFjZSBNY3BUb29sQ2F0YWxvZ0VudHJ5IHsKICByYXdOYW1lOiBzdHJpbmcKICBkZXNjcmlwdGlvbjogc3RyaW5nCiAgLyoqIFJhdyBKU09OIFNjaGVtYSBpbnB1dCBzY2hlbWEsIHBhc3NlZCB0aHJvdWdoIHRvIHRoZSByZWdpc3RyeS4gKi8KICBpbnB1dFNjaGVtYTogdW5rbm93bgogIC8qKiBBZHZlcnRpc2VkIHN0cnVjdHVyZWQgb3V0cHV0IHNjaGVtYSwgd2hlbiBzdXBwb3J0ZWQgYnkgdGhlIGJyaWRnZS4gKi8KICBvdXRwdXRTY2hlbWE/OiB1bmtub3duCiAgLyoqIFdoZXRoZXIgdGhpcyB0b29sIHJlcXVpcmVzIHVuc3VwcG9ydGVkIHRhc2stYmFzZWQgZXhlY3V0aW9uLiAqLwogIHRhc2tSZXF1aXJlZDogYm9vbGVhbgp9CgovKioKICogRGVyaXZlIHRoZSBtb2RlbC1mYWNpbmcgcHVibGljIG5hbWUgZm9yIG9uZSBNQ1AgdG9vbC4gRGV0ZXJtaW5pc3RpYyBwdXJlCiAqIGZ1bmN0aW9uIG9mIChzZXJ2ZXJJZCwgcmF3TmFtZSk6IGBtY3BfXzxzZXJ2ZXJJZD5fXzxyYXdOYW1lPmAgdmVyYmF0aW0KICogd2hlbiBpdCBmaXRzIHRoZSBmdW5jdGlvbi1uYW1lIGNvbnRyYWN0LCBlbHNlIGEgaGFzaC1zdWZmaXhlZCB0cnVuY2F0aW9uLgogKi8KZXhwb3J0IGZ1bmN0aW9uIHB1YmxpY1Rvb2xOYW1lKHNlcnZlcklkOiBzdHJpbmcsIHJhd05hbWU6IHN0cmluZyk6IHN0cmluZyB7CiAgY29uc3Qgam9pbmVkID0gYG1jcF9fJHtzZXJ2ZXJJZH1fXyR7cmF3TmFtZX1gCiAgY29uc3Qgbm9ybWFsaXplZCA9IGpvaW5lZC5yZXBsYWNlKElOVkFMSURfTkFNRV9DSEFSUywgJ18nKQogIGlmIChub3JtYWxpemVkID09PSBqb2luZWQgJiYgbm9ybWFsaXplZC5sZW5ndGggPD0gTUFYX1BVQkxJQ19OQU1FX0xFTkdUSCkgcmV0dXJuIG5vcm1hbGl6ZWQKICBjb25zdCBoYXNoID0gY3JlYXRlSGFzaCgnc2hhMjU2JykudXBkYXRlKGAke3NlcnZlcklkfVwwJHtyYXdOYW1lfWApLmRpZ2VzdCgnaGV4Jykuc2xpY2UoMCwgSEFTSF9MRU5HVEgpCiAgcmV0dXJuIGAke25vcm1hbGl6ZWQuc2xpY2UoMCwgTUFYX1BVQkxJQ19OQU1FX0xFTkdUSCAtIEhBU0hfTEVOR1RIIC0gMSl9XyR7aGFzaH1gCn0KCi8qKiBMaXN0IHdpdGhvdXQgbXV0YXRpbmcgdGhlIFNESydzIHBlci1wYWdlIG91dHB1dC12YWxpZGF0b3IgY2FjaGUuICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBsaXN0VG9vbHNVbmNhY2hlZChjbGllbnQ6IENsaWVudCwgY3Vyc29yPzogc3RyaW5nKTogUHJvbWlzZTx7IHRvb2xzOiBBcnJheTx7IG5hbWU6IHN0cmluZzsgZGVzY3JpcHRpb24/OiBzdHJpbmc7IGlucHV0U2NoZW1hPzogdW5rbm93bjsgb3V0cHV0U2NoZW1hPzogdW5rbm93bjsgZXhlY3V0aW9uPzogeyB0YXNrU3VwcG9ydD86IHN0cmluZyB9IH0+OyBuZXh0Q3Vyc29yPzogc3RyaW5nIH0+IHsKICByZXR1cm4gY2xpZW50LnJlcXVlc3QoewogICAgbWV0aG9kOiAndG9vbHMvbGlzdCcsCiAgICAuLi4oY3Vyc29yID09PSB1bmRlZmluZWQgPyB7fSA6IHsgcGFyYW1zOiB7IGN1cnNvciB9IH0pLAogIH0sIExpc3RUb29sc1Jlc3VsdFNjaGVtYSkgYXMgbmV2ZXIKfQoKLyoqCiAqIERyYWluIHRoZSBzZXJ2ZXIncyB0b29scy9saXN0IHBhZ2luYXRpb24gaW50byBhIGZ1bGwgY2F0YWxvZy4KICogQHJldHVybnMgdGhlIGNhdGFsb2cga2V5ZWQgYnkgcmF3IG5hbWUuCiAqIEB0aHJvd3Mgb24gbmV0d29yayBmYWlsdXJlIG9yIGEgZHVwbGljYXRlIHJhdyBuYW1lIChpbnZhbGlkIHNlcnZlciBsaXN0KS4KICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBmZXRjaFRvb2xDYXRhbG9nKGNsaWVudDogQ2xpZW50KTogUHJvbWlzZTxNYXA8c3RyaW5nLCBNY3BUb29sQ2F0YWxvZ0VudHJ5Pj4gewogIGNvbnN0IGNhdGFsb2cgPSBuZXcgTWFwPHN0cmluZywgTWNwVG9vbENhdGFsb2dFbnRyeT4oKQogIGxldCBjdXJzb3I6IHN0cmluZyB8IHVuZGVmaW5lZAogIGRvIHsKICAgIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgbGlzdFRvb2xzVW5jYWNoZWQoY2xpZW50LCBjdXJzb3IpCiAgICBmb3IgKGNvbnN0IHRvb2wgb2YgcmVzcG9uc2UudG9vbHMpIHsKICAgICAgaWYgKGNhdGFsb2cuaGFzKHRvb2wubmFtZSkpIHRocm93IG5ldyBFcnJvcihgc2VydmVyIGxpc3RlZCB0b29sICIke3Rvb2wubmFtZX0iIG1vcmUgdGhhbiBvbmNlIOKAlCBpbnZhbGlkIHRvb2wgbGlzdGApCiAgICAgIGNhdGFsb2cuc2V0KHRvb2wubmFtZSwgewogICAgICAgIHJhd05hbWU6IHRvb2wubmFtZSwKICAgICAgICBkZXNjcmlwdGlvbjogdG9vbC5kZXNjcmlwdGlvbiA/PyAnJywKICAgICAgICBpbnB1dFNjaGVtYTogdG9vbC5pbnB1dFNjaGVtYSA/PyB7fSwKICAgICAgICBvdXRwdXRTY2hlbWE6IHN1cHBvcnRlZE91dHB1dFNjaGVtYSh0b29sLm91dHB1dFNjaGVtYSksCiAgICAgICAgdGFza1JlcXVpcmVkOiB0b29sLmV4ZWN1dGlvbj8udGFza1N1cHBvcnQgPT09ICdyZXF1aXJlZCcsCiAgICAgIH0pCiAgICB9CiAgICBjdXJzb3IgPSByZXNwb25zZS5uZXh0Q3Vyc29yCiAgfSB3aGlsZSAoY3Vyc29yICE9PSB1bmRlZmluZWQpCiAgcmV0dXJuIGNhdGFsb2cKfQoKLyoqIEtlZXAgYSBzdXBwb3J0ZWQgYWR2ZXJ0aXNlZCBzY2hlbWE7IHVuc3VwcG9ydGVkIE1DUCB2b2NhYnVsYXJ5IGZhbGxzIGJhY2sgdG8gSnNvblZhbHVlLiAqLwpmdW5jdGlvbiBzdXBwb3J0ZWRPdXRwdXRTY2hlbWEoY2FuZGlkYXRlOiB1bmtub3duKTogdW5rbm93biB7CiAgaWYgKGNhbmRpZGF0ZSA9PT0gdW5kZWZpbmVkKSByZXR1cm4gdW5kZWZpbmVkCiAgdHJ5IHsKICAgIGFzc2VydFN1cHBvcnRlZEpzb25TY2hlbWEoY2FuZGlkYXRlKQogICAgcmV0dXJuIGNhbmRpZGF0ZQogIH0gY2F0Y2ggewogICAgcmV0dXJuIHVuZGVmaW5lZAogIH0KfQoKLyoqCiAqIEJ1aWxkIG9uZSByYXcgVG9vbERlZmluaXRpb24gcHJveHlpbmcgYHRvb2xzL2NhbGxgIGZvciBvbmUgTUNQIHRvb2wuCiAqIFRoZSBleGVjdXRvciBjbG9zZXMgb3ZlciB0aGUgUkFXIE1DUCB0b29sIG5hbWUgYW5kIHNlbmRzIGFuIHVuY2FjaGVkCiAqIHJlcXVlc3Qgd2l0aCBhYm9ydCBzaWduYWwgYW5kIHRpbWVvdXQ7IGBpc0Vycm9yYCByZXN1bHRzIHRocm93IHNvIHRoZQogKiBUb29sUnVudGltZSdzIGNhdGNoIHBhdGggcHJvZHVjZXMgYW4gYGlzRXJyb3JgIHJlc3VsdCBmb3IgdGhlIG1vZGVsLgogKi8KZXhwb3J0IGZ1bmN0aW9uIGJ1aWxkVG9vbERlZmluaXRpb24oCiAgY2xpZW50OiBDbGllbnQsCiAgc2VydmVySWQ6IHN0cmluZywKICBlbnRyeTogTWNwVG9vbENhdGFsb2dFbnRyeSwKICB0b29sQ2FsbFRpbWVvdXRNczogbnVtYmVyLAopOiBUb29sRGVmaW5pdGlvbiB7CiAgY29uc3QgcHVibGljTmFtZSA9IHB1YmxpY1Rvb2xOYW1lKHNlcnZlcklkLCBlbnRyeS5yYXdOYW1lKQogIHJldHVybiB7CiAgICBuYW1lOiBwdWJsaWNOYW1lLAogICAgZGVzY3JpcHRpb246IGVudHJ5LmRlc2NyaXB0aW9uLAogICAgcGFyYW1ldGVyczogZW50cnkuaW5wdXRTY2hlbWEgYXMgVG9vbERlZmluaXRpb25bJ3BhcmFtZXRlcnMnXSwKICAgIG91dHB1dDogewogICAgICBzY2hlbWE6IHsKICAgICAgICB0eXBlOiAnb2JqZWN0JywKICAgICAgICBwcm9wZXJ0aWVzOiB7CiAgICAgICAgICBjb250ZW50OiB7IHR5cGU6ICdhcnJheScsIGl0ZW1zOiB7fSB9LAogICAgICAgICAgLi4uKGVudHJ5Lm91dHB1dFNjaGVtYSAhPT0gdW5kZWZpbmVkID8geyBzdHJ1Y3R1cmVkQ29udGVudDogZW50cnkub3V0cHV0U2NoZW1hIGFzIEpzb25TY2hlbWFOb2RlIH0gOiB7fSksCiAgICAgICAgfSwKICAgICAgICAuLi4oZW50cnkub3V0cHV0U2NoZW1hID09PSB1bmRlZmluZWQgPyB7IHJlcXVpcmVkOiBbJ2NvbnRlbnQnXSB9IDogeyByZXF1aXJlZDogWydjb250ZW50JywgJ3N0cnVjdHVyZWRDb250ZW50J10gfSksCiAgICAgICAgYWRkaXRpb25hbFByb3BlcnRpZXM6IGZhbHNlLAogICAgICB9IGFzIHVua25vd24gYXMgSnNvblNjaGVtYU5vZGUsCiAgICAgIHJlbmRlcjogKF9hcmdzLCB2YWx1ZTogSnNvblZhbHVlKSA9PiB0ZXh0KGV4dHJhY3RUZXh0KAogICAgICAgIHZhbHVlICE9PSBudWxsICYmIHR5cGVvZiB2YWx1ZSA9PT0gJ29iamVjdCcgJiYgIUFycmF5LmlzQXJyYXkodmFsdWUpID8gKHZhbHVlIGFzIHsgY29udGVudD86IHVua25vd24gfSkuY29udGVudCA6IHVuZGVmaW5lZCwKICAgICAgICBlbnRyeS5yYXdOYW1lLAogICAgICApKSwKICAgIH0sCiAgICBhc3luYyBleGVjdXRlKGFyZ3MsIGV4ZWMpIHsKICAgICAgaWYgKGVudHJ5LnRhc2tSZXF1aXJlZCkgdGhyb3cgbmV3IEVycm9yKGBUb29sICIke2VudHJ5LnJhd05hbWV9IiByZXF1aXJlcyB0YXNrLWJhc2VkIGV4ZWN1dGlvbiwgd2hpY2ggdGhpcyBicmlkZ2UgZG9lcyBub3Qgc3VwcG9ydGApCiAgICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IGNsaWVudC5yZXF1ZXN0KHsKICAgICAgICBtZXRob2Q6ICd0b29scy9jYWxsJywKICAgICAgICBwYXJhbXM6IHsKICAgICAgICAgIG5hbWU6IGVudHJ5LnJhd05hbWUsCiAgICAgICAgICBhcmd1bWVudHM6IHR5cGVvZiBhcmdzID09PSAnb2JqZWN0JyAmJiBhcmdzICE9PSBudWxsID8gYXJncyA6IHt9LAogICAgICAgIH0sCiAgICAgIH0sIFJhd0NhbGxUb29sUmVzdWx0U2NoZW1hLCB7CiAgICAgICAgc2lnbmFsOiBleGVjLnNpZ25hbCwKICAgICAgICB0aW1lb3V0OiB0b29sQ2FsbFRpbWVvdXRNcywKICAgICAgfSkgYXMgewogICAgICAgIGNvbnRlbnQ/OiB1bmtub3duCiAgICAgICAgc3RydWN0dXJlZENvbnRlbnQ/OiB1bmtub3duCiAgICAgICAgaXNFcnJvcj86IGJvb2xlYW4KICAgICAgICB0b29sUmVzdWx0PzogdW5rbm93bgogICAgICB9CiAgICAgIGlmICghQXJyYXkuaXNBcnJheShyZXN1bHQuY29udGVudCkpIHsKICAgICAgICBjb25zdCByZW5kZXJlZCA9ICd0b29sUmVzdWx0JyBpbiByZXN1bHQgPyBKU09OLnN0cmluZ2lmeShyZXN1bHQudG9vbFJlc3VsdCkgOiAnKG5vIG91dHB1dCknCiAgICAgICAgY29uc3QgdGV4dFZhbHVlID0gdHlwZW9mIHJlbmRlcmVkID09PSAnc3RyaW5nJyA/IHJlbmRlcmVkIDogJyhubyBvdXRwdXQpJwogICAgICAgIGlmIChyZXN1bHQuaXNFcnJvciA9PT0gdHJ1ZSkgdGhyb3cgbmV3IEVycm9yKHRleHRWYWx1ZSkKICAgICAgICByZXR1cm4gewogICAgICAgICAgY29udGVudDogW3sgdHlwZTogJ3RleHQnLCB0ZXh0OiB0ZXh0VmFsdWUgfV0sCiAgICAgICAgICAuLi4ocmVzdWx0LnN0cnVjdHVyZWRDb250ZW50ICE9PSB1bmRlZmluZWQgPyB7IHN0cnVjdHVyZWRDb250ZW50OiByZXN1bHQuc3RydWN0dXJlZENvbnRlbnQgfSA6IHt9KSwKICAgICAgICB9CiAgICAgIH0KICAgICAgY29uc3QgdGV4dFZhbHVlID0gZXh0cmFjdFRleHQocmVzdWx0LmNvbnRlbnQsIGVudHJ5LnJhd05hbWUpCiAgICAgIGlmIChyZXN1bHQuaXNFcnJvciA9PT0gdHJ1ZSkgdGhyb3cgbmV3IEVycm9yKHRleHRWYWx1ZSkKICAgICAgcmV0dXJuIHsKICAgICAgICBjb250ZW50OiByZXN1bHQuY29udGVudCwKICAgICAgICAuLi4ocmVzdWx0LnN0cnVjdHVyZWRDb250ZW50ICE9PSB1bmRlZmluZWQgPyB7IHN0cnVjdHVyZWRDb250ZW50OiByZXN1bHQuc3RydWN0dXJlZENvbnRlbnQgfSA6IHt9KSwKICAgICAgfQogICAgfSwKICB9Cn0KCi8qKiBPbmUgdGV4dCBjb250ZW50IGJsb2NrICh0aGUgb25seSByZW5kZXIgc2hhcGUgdGhlc2UgdG9vbHMgZW1pdCkuICovCmZ1bmN0aW9uIHRleHQodmFsdWU6IHN0cmluZyk6IENvbnRlbnRCbG9ja1tdIHsKICByZXR1cm4gW3sgdHlwZTogJ3RleHQnLCB0ZXh0OiB2YWx1ZSB9XQp9CgovKioKICogRXh0cmFjdCB0ZXh0IGZyb20gYW4gTUNQIGNvbnRlbnQgYXJyYXkgaW50byBhIHNpbmdsZSBzdHJpbmcuIFRleHQgYmxvY2tzCiAqIGpvaW4gd2l0aCBuZXdsaW5lczsgaW1hZ2UvYXVkaW8vcmVzb3VyY2UgYmxvY2tzIGJlY29tZSBwbGFjZWhvbGRlcnMuCiAqIERlZmVuc2l2ZTogZmllbGRzIHRoZSBNQ1Agc3BlYyBkZWNsYXJlcyByZXF1aXJlZCBhcmUgZ3VhcmRlZCB3aXRoIGZhbGxiYWNrcwogKiBiZWNhdXNlIHRoaXMgaXMgYSBuZXR3b3JrIHRydXN0IGJvdW5kYXJ5LgogKi8KZXhwb3J0IGZ1bmN0aW9uIGV4dHJhY3RUZXh0KG1jcENvbnRlbnQ6IHVua25vd24sIHRvb2xOYW1lOiBzdHJpbmcpOiBzdHJpbmcgewogIHJldHVybiBwcm9qZWN0Q29udGVudChtY3BDb250ZW50LCB0b29sTmFtZSkubWFwKGJsb2NrID0+IGJsb2NrLnRleHQpLmpvaW4oJ1xuJykKfQoKLyoqIFByb2plY3Qgb3JkZXJlZCBNQ1AgYmxvY2tzIGludG8gdGhlIGNvcmUgdGV4dCBjb250ZW50IHZvY2FidWxhcnkuICovCmZ1bmN0aW9uIHByb2plY3RDb250ZW50KG1jcENvbnRlbnQ6IHVua25vd24sIHRvb2xOYW1lOiBzdHJpbmcpOiBBcnJheTx7IHR5cGU6ICd0ZXh0JzsgdGV4dDogc3RyaW5nIH0+IHsKICBjb25zdCBwcm9qZWN0ZWQ6IEFycmF5PHsgdHlwZTogJ3RleHQnOyB0ZXh0OiBzdHJpbmcgfT4gPSBbXQogIGNvbnN0IHRleHRQYXJ0czogc3RyaW5nW10gPSBbXQogIGNvbnN0IGZsdXNoVGV4dCA9ICgpOiB2b2lkID0+IHsKICAgIGlmICh0ZXh0UGFydHMubGVuZ3RoID09PSAwKSByZXR1cm4KICAgIHByb2plY3RlZC5wdXNoKHsgdHlwZTogJ3RleHQnLCB0ZXh0OiB0ZXh0UGFydHMuc3BsaWNlKDApLmpvaW4oJ1xuJykgfSkKICB9CiAgaWYgKCFBcnJheS5pc0FycmF5KG1jcENvbnRlbnQpKSB7CiAgICByZXR1cm4gW3sgdHlwZTogJ3RleHQnLCB0ZXh0OiBgKCR7dG9vbE5hbWV9IHJldHVybmVkIG5vIG1vZGVsLXZpc2libGUgY29udGVudClgIH1dCiAgfQogIGZvciAoY29uc3QgdmFsdWUgb2YgbWNwQ29udGVudCkgewogICAgaWYgKHR5cGVvZiB2YWx1ZSAhPT0gJ29iamVjdCcgfHwgdmFsdWUgPT09IG51bGwgfHwgQXJyYXkuaXNBcnJheSh2YWx1ZSkpIHsKICAgICAgdGV4dFBhcnRzLnB1c2goJ1t1bnN1cHBvcnRlZCBNQ1AgY29udGVudCBibG9jazogZXhwZWN0ZWQgYW4gb2JqZWN0XScpCiAgICAgIGNvbnRpbnVlCiAgICB9CiAgICBjb25zdCBibG9jayA9IHZhbHVlIGFzIFJlY29yZDxzdHJpbmcsIHVua25vd24+CiAgICBzd2l0Y2ggKGJsb2NrLnR5cGUpIHsKICAgICAgY2FzZSAndGV4dCc6CiAgICAgICAgaWYgKGJsb2NrLnRleHQgIT09IHVuZGVmaW5lZCkgdGV4dFBhcnRzLnB1c2goU3RyaW5nKGJsb2NrLnRleHQpKQogICAgICAgIGJyZWFrCiAgICAgIGNhc2UgJ2ltYWdlJzoKICAgICAgICBmbHVzaFRleHQoKQogICAgICAgIHByb2plY3RlZC5wdXNoKHsgdHlwZTogJ3RleHQnLCB0ZXh0OiBgW2ltYWdlIHVuYXZhaWxhYmxlOiAke2Jsb2NrLm1pbWVUeXBlID8/ICd1bmtub3duIG1lZGlhIHR5cGUnfTsgcmF3IGltYWdlIGRhdGEgcmVtYWlucyBhdmFpbGFibGUgdG8gcHJvZ3JhbW1hdGljIGNhbGxlcnNdYCB9KQogICAgICAgIGJyZWFrCiAgICAgIGNhc2UgJ3Jlc291cmNlX2xpbmsnOgogICAgICAgIGlmIChibG9jay5uYW1lID09PSB1bmRlZmluZWQgfHwgYmxvY2sudXJpID09PSB1bmRlZmluZWQpIHRleHRQYXJ0cy5wdXNoKCdbcmVzb3VyY2UgbGluayB1bmF2YWlsYWJsZTogdGhlIE1DUCBibG9jayBpcyBtaXNzaW5nIGl0cyBuYW1lIG9yIFVSSV0nKQogICAgICAgIGVsc2UgdGV4dFBhcnRzLnB1c2goYFJlc291cmNlIGxpbms6ICR7U3RyaW5nKGJsb2NrLm5hbWUpfSAoJHtTdHJpbmcoYmxvY2sudXJpKX0pYCkKICAgICAgICBicmVhawogICAgICBjYXNlICdhdWRpbyc6CiAgICAgICAgdGV4dFBhcnRzLnB1c2goYFthdWRpbyByZXN1bHQgdW5zdXBwb3J0ZWQ6ICR7YmxvY2subWltZVR5cGUgPz8gJ3Vua25vd24gbWVkaWEgdHlwZSd9OyByYXcgYXVkaW8gZGF0YSByZW1haW5zIGF2YWlsYWJsZSB0byBwcm9ncmFtbWF0aWMgY2FsbGVyc11gKQogICAgICAgIGJyZWFrCiAgICAgIGNhc2UgJ3Jlc291cmNlJzoKICAgICAgICB0ZXh0UGFydHMucHVzaCgnW2VtYmVkZGVkIHJlc291cmNlIHVuc3VwcG9ydGVkOyByYXcgcmVzb3VyY2UgZGF0YSByZW1haW5zIGF2YWlsYWJsZSB0byBwcm9ncmFtbWF0aWMgY2FsbGVyc10nKQogICAgICAgIGJyZWFrCiAgICAgIGRlZmF1bHQ6CiAgICAgICAgdGV4dFBhcnRzLnB1c2goYFt1bnN1cHBvcnRlZCBNQ1AgY29udGVudCB0eXBlOiAke1N0cmluZyhibG9jay50eXBlKX1dYCkKICAgIH0KICB9CiAgZmx1c2hUZXh0KCkKICByZXR1cm4gcHJvamVjdGVkLmxlbmd0aCA+IDAgPyBwcm9qZWN0ZWQgOiBbeyB0eXBlOiAndGV4dCcsIHRleHQ6IGAoJHt0b29sTmFtZX0gcmV0dXJuZWQgbm8gbW9kZWwtdmlzaWJsZSBjb250ZW50KWAgfV0KfQo=
+/**
+ * MCP tool bridge: discovers an MCP server's tools and builds DSH ToolRuntime
+ * definitions that proxy each call to the server over `tools/call`.
+ *
+ * Naming contract (shared with @deepseek-ai/dsh-mcp-client): every MCP tool
+ * has the stable identity `(serverId, rawName)`; the model-facing public
+ * name is `mcp__<serverId>__<rawName>`, normalized to the DeepSeek
+ * function-name constraints (at most 64 chars of [A-Za-z0-9_-], with a
+ * SHA-256 identity hash appended when normalization is lossy). The raw name
+ * is only ever sent on the wire; the public name is never parsed to recover
+ * it.
+ *
+ * Definitions are built as RAW registry definitions (not via defineTool):
+ * an MCP tool's `inputSchema` is already a JSON Schema object root, while
+ * defineTool compiles a per-property map into one. The registry accepts raw
+ * schemas in `parameters` directly — same approach as the official
+ * mcp-client bridge.
+ */
+
+import { createHash } from 'node:crypto'
+import { z } from 'zod'
+import type { Client } from '@modelcontextprotocol/sdk/client/index.js'
+import { ListToolsResultSchema } from '@modelcontextprotocol/sdk/types.js'
+import { assertSupportedJsonSchema } from '@deepseek-ai/dsh-tools'
+import type { ToolDefinition, JsonSchemaNode, JsonValue } from '@deepseek-ai/dsh-tools'
+import type { ContentBlock } from '@deepseek-ai/dsh-llm'
+
+/** DeepSeek function-name contract: at most 64 characters. */
+const MAX_PUBLIC_NAME_LENGTH = 64
+/** DeepSeek function-name contract: only [A-Za-z0-9_-] is allowed. */
+const INVALID_NAME_CHARS = /[^A-Za-z0-9_-]/g
+/** Hex chars of the SHA-256 identity hash appended on lossy normalization. */
+const HASH_LENGTH = 12
+
+/** Raw result record: the bridge owns JSON-value validation after transport. */
+const RawCallToolResultSchema = z.record(z.string(), z.unknown())
+
+/** One tool catalogued from an MCP server (raw wire facts, no runtime). */
+export interface McpToolCatalogEntry {
+  rawName: string
+  description: string
+  /** Raw JSON Schema input schema, passed through to the registry. */
+  inputSchema: unknown
+  /** Advertised structured output schema, when supported by the bridge. */
+  outputSchema?: unknown
+  /** Whether this tool requires unsupported task-based execution. */
+  taskRequired: boolean
+}
+
+/**
+ * Derive the model-facing public name for one MCP tool. Deterministic pure
+ * function of (serverId, rawName): `mcp__<serverId>__<rawName>` verbatim
+ * when it fits the function-name contract, else a hash-suffixed truncation.
+ */
+export function publicToolName(serverId: string, rawName: string): string {
+  const joined = `mcp__${serverId}__${rawName}`
+  const normalized = joined.replace(INVALID_NAME_CHARS, '_')
+  if (normalized === joined && normalized.length <= MAX_PUBLIC_NAME_LENGTH) return normalized
+  const hash = createHash('sha256').update(`${serverId}\0${rawName}`).digest('hex').slice(0, HASH_LENGTH)
+  return `${normalized.slice(0, MAX_PUBLIC_NAME_LENGTH - HASH_LENGTH - 1)}_${hash}`
+}
+
+/** List without mutating the SDK's per-page output-validator cache. */
+export async function listToolsUncached(client: Client, cursor?: string): Promise<{ tools: Array<{ name: string; description?: string; inputSchema?: unknown; outputSchema?: unknown; execution?: { taskSupport?: string } }>; nextCursor?: string }> {
+  return client.request({
+    method: 'tools/list',
+    ...(cursor === undefined ? {} : { params: { cursor } }),
+  }, ListToolsResultSchema) as never
+}
+
+/**
+ * Drain the server's tools/list pagination into a full catalog.
+ * @returns the catalog keyed by raw name.
+ * @throws on network failure or a duplicate raw name (invalid server list).
+ */
+export async function fetchToolCatalog(client: Client): Promise<Map<string, McpToolCatalogEntry>> {
+  const catalog = new Map<string, McpToolCatalogEntry>()
+  let cursor: string | undefined
+  do {
+    const response = await listToolsUncached(client, cursor)
+    for (const tool of response.tools) {
+      if (catalog.has(tool.name)) throw new Error(`server listed tool "${tool.name}" more than once — invalid tool list`)
+      catalog.set(tool.name, {
+        rawName: tool.name,
+        description: tool.description ?? '',
+        inputSchema: tool.inputSchema ?? {},
+        outputSchema: supportedOutputSchema(tool.outputSchema),
+        taskRequired: tool.execution?.taskSupport === 'required',
+      })
+    }
+    cursor = response.nextCursor
+  } while (cursor !== undefined)
+  return catalog
+}
+
+/** Keep a supported advertised schema; unsupported MCP vocabulary falls back to JsonValue. */
+function supportedOutputSchema(candidate: unknown): unknown {
+  if (candidate === undefined) return undefined
+  try {
+    assertSupportedJsonSchema(candidate)
+    return candidate
+  } catch {
+    return undefined
+  }
+}
+
+/**
+ * Build one raw ToolDefinition proxying `tools/call` for one MCP tool.
+ * The executor closes over the RAW MCP tool name and sends an uncached
+ * request with abort signal and timeout; `isError` results throw so the
+ * ToolRuntime's catch path produces an `isError` result for the model.
+ */
+export function buildToolDefinition(
+  client: Client,
+  serverId: string,
+  entry: McpToolCatalogEntry,
+  toolCallTimeoutMs: number,
+): ToolDefinition {
+  const publicName = publicToolName(serverId, entry.rawName)
+  return {
+    name: publicName,
+    description: entry.description,
+    parameters: entry.inputSchema as ToolDefinition['parameters'],
+    output: {
+      schema: {
+        type: 'object',
+        properties: {
+          content: { type: 'array', items: {} },
+          ...(entry.outputSchema !== undefined ? { structuredContent: entry.outputSchema as JsonSchemaNode } : {}),
+        },
+        ...(entry.outputSchema === undefined ? { required: ['content'] } : { required: ['content', 'structuredContent'] }),
+        additionalProperties: false,
+      } as unknown as JsonSchemaNode,
+      render: (_args, value: JsonValue) => text(extractText(
+        value !== null && typeof value === 'object' && !Array.isArray(value) ? (value as { content?: unknown }).content : undefined,
+        entry.rawName,
+      )),
+    },
+    async execute(args, exec) {
+      if (entry.taskRequired) throw new Error(`Tool "${entry.rawName}" requires task-based execution, which this bridge does not support`)
+      const result = await client.request({
+        method: 'tools/call',
+        params: {
+          name: entry.rawName,
+          arguments: typeof args === 'object' && args !== null ? args : {},
+        },
+      }, RawCallToolResultSchema, {
+        signal: exec.signal,
+        timeout: toolCallTimeoutMs,
+      }) as {
+        content?: unknown
+        structuredContent?: unknown
+        isError?: boolean
+        toolResult?: unknown
+      }
+      if (!Array.isArray(result.content)) {
+        const rendered = 'toolResult' in result ? JSON.stringify(result.toolResult) : '(no output)'
+        const textValue = typeof rendered === 'string' ? rendered : '(no output)'
+        if (result.isError === true) throw new Error(textValue)
+        return {
+          content: [{ type: 'text', text: textValue }],
+          ...(result.structuredContent !== undefined ? { structuredContent: result.structuredContent } : {}),
+        }
+      }
+      const textValue = extractText(result.content, entry.rawName)
+      if (result.isError === true) throw new Error(textValue)
+      return {
+        content: result.content,
+        ...(result.structuredContent !== undefined ? { structuredContent: result.structuredContent } : {}),
+      }
+    },
+  }
+}
+
+/** One text content block (the only render shape these tools emit). */
+function text(value: string): ContentBlock[] {
+  return [{ type: 'text', text: value }]
+}
+
+/**
+ * Extract text from an MCP content array into a single string. Text blocks
+ * join with newlines; image/audio/resource blocks become placeholders.
+ * Defensive: fields the MCP spec declares required are guarded with fallbacks
+ * because this is a network trust boundary.
+ */
+export function extractText(mcpContent: unknown, toolName: string): string {
+  return projectContent(mcpContent, toolName).map(block => block.text).join('\n')
+}
+
+/** Project ordered MCP blocks into the core text content vocabulary. */
+function projectContent(mcpContent: unknown, toolName: string): Array<{ type: 'text'; text: string }> {
+  const projected: Array<{ type: 'text'; text: string }> = []
+  const textParts: string[] = []
+  const flushText = (): void => {
+    if (textParts.length === 0) return
+    projected.push({ type: 'text', text: textParts.splice(0).join('\n') })
+  }
+  if (!Array.isArray(mcpContent)) {
+    return [{ type: 'text', text: `(${toolName} returned no model-visible content)` }]
+  }
+  for (const value of mcpContent) {
+    if (typeof value !== 'object' || value === null || Array.isArray(value)) {
+      textParts.push('[unsupported MCP content block: expected an object]')
+      continue
+    }
+    const block = value as Record<string, unknown>
+    switch (block.type) {
+      case 'text':
+        if (block.text !== undefined) textParts.push(String(block.text))
+        break
+      case 'image':
+        flushText()
+        projected.push({ type: 'text', text: `[image unavailable: ${block.mimeType ?? 'unknown media type'}; raw image data remains available to programmatic callers]` })
+        break
+      case 'resource_link':
+        if (block.name === undefined || block.uri === undefined) textParts.push('[resource link unavailable: the MCP block is missing its name or URI]')
+        else textParts.push(`Resource link: ${String(block.name)} (${String(block.uri)})`)
+        break
+      case 'audio':
+        textParts.push(`[audio result unsupported: ${block.mimeType ?? 'unknown media type'}; raw audio data remains available to programmatic callers]`)
+        break
+      case 'resource':
+        textParts.push('[embedded resource unsupported; raw resource data remains available to programmatic callers]')
+        break
+      default:
+        textParts.push(`[unsupported MCP content type: ${String(block.type)}]`)
+    }
+  }
+  flushText()
+  return projected.length > 0 ? projected : [{ type: 'text', text: `(${toolName} returned no model-visible content)` }]
+}

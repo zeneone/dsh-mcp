@@ -1,1 +1,311 @@
-LyoqCiAqIFRoZSAvYXBpL2RzaC1tY3Agcm91dGUgZmFtaWx5OiBzZXJ2ZXIgQ1JVRCwgY29ubmVjdGlvbiB0ZXN0LCBhbmQgcGVyLXNlc3Npb24KICogc2VsZWN0aW9uLiBFdmVyeSByb3V0ZSBjYXJyaWVzIGEgbG9vcGJhY2stb25seSB0cnVzdCBmZW5jZSAocGx1cyBicm93c2VyCiAqIHNhbWUtb3JpZ2luIG1hcmtlcnMpIOKAlCB0aGVzZSBlbmRwb2ludHMgc3Bhd24gY2hpbGQgcHJvY2Vzc2VzIGFuZCBtYWtlCiAqIG5ldHdvcmsgcmVxdWVzdHMsIHNvIExBTi1leHBvc2VkIGRzaCB3ZWIgZGVwbG95bWVudHMgbXVzdCBub3Qgc2VydmUgdGhlbS4KICovCgppbXBvcnQgdHlwZSB7IEluY29taW5nTWVzc2FnZSwgU2VydmVyUmVzcG9uc2UgfSBmcm9tICdub2RlOmh0dHAnCmltcG9ydCB0eXBlIHsgV2ViUm91dGUgfSBmcm9tICdAZGVlcHNlZWstYWkvZHNoLWhvc3Qtd2Vic2VydmVyJwppbXBvcnQgeyBpc0xvb3BiYWNrUmVxdWVzdCB9IGZyb20gJy4vbG9vcGJhY2sudHMnCmltcG9ydCB7IE1DUF9BUEksIHR5cGUgTWNwU2VydmVyUGF5bG9hZCB9IGZyb20gJy4vcHJvdG9jb2wudHMnCmltcG9ydCB0eXBlIHsgTWNwRW5naW5lIH0gZnJvbSAnLi9lbmdpbmUudHMnCmltcG9ydCB0eXBlIHsgTWNwU2VydmVyU3RvcmUgfSBmcm9tICcuL3N0b3JlLnRzJwoKLyoqIENhcCBvbiBKU09OIHJlcXVlc3QgYm9kaWVzIChzZXJ2ZXIgZW50cmllcyBhbmQgc2VsZWN0aW9ucyBhcmUgc21hbGwpLiAqLwpjb25zdCBNQVhfSlNPTl9CT0RZX0JZVEVTID0gNjQgKiAxMDI0CgovKiogT25lIEpTT04gcmVzcG9uc2UuICovCmZ1bmN0aW9uIHdyaXRlSnNvbihyZXM6IFNlcnZlclJlc3BvbnNlLCBzdGF0dXM6IG51bWJlciwgYm9keTogdW5rbm93bik6IHZvaWQgewogIGNvbnN0IHBheWxvYWQgPSBKU09OLnN0cmluZ2lmeShib2R5KQogIHJlcy53cml0ZUhlYWQoc3RhdHVzLCB7ICdjb250ZW50LXR5cGUnOiAnYXBwbGljYXRpb24vanNvbjsgY2hhcnNldD11dGYtOCcsICdyZWZlcnJlci1wb2xpY3knOiAnbm8tcmVmZXJyZXInIH0pCiAgcmVzLmVuZChwYXlsb2FkKQp9CgovKiogUmVhZCBhIEpTT04gcmVxdWVzdCBib2R5ICh1bmRlZmluZWQgd2hlbiB0b28gbGFyZ2Ugb3IgdW5wYXJzZWFibGUpLiAqLwphc3luYyBmdW5jdGlvbiByZWFkSnNvbkJvZHkocmVxOiBJbmNvbWluZ01lc3NhZ2UpOiBQcm9taXNlPFJlY29yZDxzdHJpbmcsIHVua25vd24+IHwgdW5kZWZpbmVkPiB7CiAgY29uc3QgY2h1bmtzOiBCdWZmZXJbXSA9IFtdCiAgbGV0IHNpemUgPSAwCiAgZm9yIGF3YWl0IChjb25zdCBjaHVuayBvZiByZXEpIHsKICAgIGNvbnN0IGJ1ZmZlciA9IGNodW5rIGFzIEJ1ZmZlcgogICAgc2l6ZSArPSBidWZmZXIubGVuZ3RoCiAgICBpZiAoc2l6ZSA+IE1BWF9KU09OX0JPRFlfQllURVMpIHJldHVybiB1bmRlZmluZWQKICAgIGNodW5rcy5wdXNoKGJ1ZmZlcikKICB9CiAgdHJ5IHsKICAgIGNvbnN0IHBhcnNlZDogdW5rbm93biA9IEpTT04ucGFyc2UoQnVmZmVyLmNvbmNhdChjaHVua3MpLnRvU3RyaW5nKCd1dGY4JykpCiAgICByZXR1cm4gdHlwZW9mIHBhcnNlZCA9PT0gJ29iamVjdCcgJiYgcGFyc2VkICE9PSBudWxsID8gcGFyc2VkIGFzIFJlY29yZDxzdHJpbmcsIHVua25vd24+IDogdW5kZWZpbmVkCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gdW5kZWZpbmVkCiAgfQp9CgovKiogVVJMIHF1ZXJ5IGhlbHBlciAoZmlyc3QgdmFsdWUsIGRlY29kZWQpLiAqLwpmdW5jdGlvbiBxdWVyeVBhcmFtKHVybDogVVJMLCBuYW1lOiBzdHJpbmcpOiBzdHJpbmcgfCB1bmRlZmluZWQgewogIGNvbnN0IHZhbHVlID0gdXJsLnNlYXJjaFBhcmFtcy5nZXQobmFtZSkKICByZXR1cm4gdmFsdWUgPT09IG51bGwgPyB1bmRlZmluZWQgOiB2YWx1ZQp9CgovKiogUm91dGUgZmFtaWx5IGRlcGVuZGVuY2llcy4gKi8KZXhwb3J0IGludGVyZmFjZSBNY3BSb3V0ZXNEZXBzIHsKICBzdG9yZTogTWNwU2VydmVyU3RvcmUKICBlbmdpbmU6IE1jcEVuZ2luZQogIG9hdXRoOiBpbXBvcnQoJy4vb2F1dGgudHMnKS5NY3BPQXV0aFNlcnZpY2UKfQoKLyoqCiAqIEJ1aWxkIGV2ZXJ5IC9hcGkvZHNoLW1jcCByb3V0ZSAoZXhhY3QgcGF0aHMpLgogKiBAcGFyYW0gZGVwcyAtIHN0b3JlIGFuZCBlbmdpbmUuCiAqIEByZXR1cm5zIHRoZSByb3V0ZSBsaXN0LgogKi8KZXhwb3J0IGZ1bmN0aW9uIG1ha2VSb3V0ZXMoZGVwczogTWNwUm91dGVzRGVwcyk6IFdlYlJvdXRlW10gewogIGNvbnN0IHsgc3RvcmUsIGVuZ2luZSwgb2F1dGggfSA9IGRlcHMKCiAgY29uc3QgZ3VhcmQgPSAocmVxOiBJbmNvbWluZ01lc3NhZ2UsIHJlczogU2VydmVyUmVzcG9uc2UpOiBib29sZWFuID0+IHsKICAgIGlmICghaXNMb29wYmFja1JlcXVlc3QocmVxKSkgewogICAgICB3cml0ZUpzb24ocmVzLCA0MDMsIHsgZXJyb3I6ICdmb3JiaWRkZW46IGxvb3BiYWNrLW9ubHknIH0pCiAgICAgIHJldHVybiBmYWxzZQogICAgfQogICAgcmV0dXJuIHRydWUKICB9CgogIHJldHVybiBbCiAgICAvLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gc2VydmVycwogICAgewogICAgICBraW5kOiAnZXhhY3QnLAogICAgICBwYXRoOiBNQ1BfQVBJLnNlcnZlcnMsCiAgICAgIGhhbmRsZXI6IGFzeW5jIChyZXEsIHJlcykgPT4gewogICAgICAgIGlmICghZ3VhcmQocmVxLCByZXMpKSByZXR1cm4KICAgICAgICBjb25zdCBtZXRob2QgPSByZXEubWV0aG9kID8/ICdHRVQnCiAgICAgICAgaWYgKG1ldGhvZCA9PT0gJ0dFVCcpIHsKICAgICAgICAgIHdyaXRlSnNvbihyZXMsIDIwMCwgeyBzZXJ2ZXJzOiBlbmdpbmUubGlzdFN1bW1hcmllcygpIH0pCiAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgaWYgKG1ldGhvZCA9PT0gJ1BPU1QnKSB7CiAgICAgICAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb25Cb2R5KHJlcSkKICAgICAgICAgIGlmIChib2R5ID09PSB1bmRlZmluZWQpIHsKICAgICAgICAgICAgd3JpdGVKc29uKHJlcywgNDAwLCB7IGVycm9yOiAnaW52YWxpZCBKU09OIGJvZHknIH0pCiAgICAgICAgICAgIHJldHVybgogICAgICAgICAgfQogICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgY29uc3QgZW50cnkgPSBzdG9yZS5jcmVhdGUoYm9keSBhcyB1bmtub3duIGFzIE1jcFNlcnZlclBheWxvYWQpCiAgICAgICAgICAgIGVuZ2luZS5yZXN5bmMoKQogICAgICAgICAgICB3cml0ZUpzb24ocmVzLCAyMDEsIHsgc2VydmVyOiBlbmdpbmUubGlzdFN1bW1hcmllcygpLmZpbmQoc3VtbWFyeSA9PiBzdW1tYXJ5LmlkID09PSBlbnRyeS5pZCkgPz8geyBpZDogZW50cnkuaWQgfSB9KQogICAgICAgICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICAgICAgd3JpdGVKc29uKHJlcywgNDAwLCB7IGVycm9yOiBlcnJvciBpbnN0YW5jZW9mIEVycm9yID8gZXJyb3IubWVzc2FnZSA6IFN0cmluZyhlcnJvcikgfSkKICAgICAgICAgIH0KICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpZiAobWV0aG9kICE9PSAnUEFUQ0gnICYmIG1ldGhvZCAhPT0gJ0RFTEVURScpIHsKICAgICAgICAgIHdyaXRlSnNvbihyZXMsIDQwNSwgeyBlcnJvcjogYG1ldGhvZCBub3QgYWxsb3dlZDogJHttZXRob2R9YCB9KQogICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGNvbnN0IGlkID0gcXVlcnlQYXJhbShuZXcgVVJMKHJlcS51cmwgPz8gJy8nLCAnaHR0cDovL2xvY2FsaG9zdCcpLCAnaWQnKQogICAgICAgIGlmIChpZCA9PT0gdW5kZWZpbmVkIHx8IGlkID09PSAnJykgewogICAgICAgICAgd3JpdGVKc29uKHJlcywgNDAwLCB7IGVycm9yOiAnaWQgcXVlcnkgcGFyYW1ldGVyIGlzIHJlcXVpcmVkJyB9KQogICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlmIChtZXRob2QgPT09ICdQQVRDSCcpIHsKICAgICAgICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbkJvZHkocmVxKQogICAgICAgICAgaWYgKGJvZHkgPT09IHVuZGVmaW5lZCkgewogICAgICAgICAgICB3cml0ZUpzb24ocmVzLCA0MDAsIHsgZXJyb3I6ICdpbnZhbGlkIEpTT04gYm9keScgfSkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICB9CiAgICAgICAgICB0cnkgewogICAgICAgICAgICBzdG9yZS51cGRhdGUoaWQsIGJvZHkgYXMgdW5rbm93biBhcyBNY3BTZXJ2ZXJQYXlsb2FkKQogICAgICAgICAgICBlbmdpbmUucmVzeW5jKCkKICAgICAgICAgICAgd3JpdGVKc29uKHJlcywgMjAwLCB7IHNlcnZlcjogZW5naW5lLmxpc3RTdW1tYXJpZXMoKS5maW5kKHN1bW1hcnkgPT4gc3VtbWFyeS5pZCA9PT0gaWQpID8/IHsgaWQgfSB9KQogICAgICAgICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICAgICAgd3JpdGVKc29uKHJlcywgNDAwLCB7IGVycm9yOiBlcnJvciBpbnN0YW5jZW9mIEVycm9yID8gZXJyb3IubWVzc2FnZSA6IFN0cmluZyhlcnJvcikgfSkKICAgICAgICAgIH0KICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB0cnkgewogICAgICAgICAgc3RvcmUuZGVsZXRlKGlkKQogICAgICAgICAgZW5naW5lLnJlc3luYygpCiAgICAgICAgICAvLyDliKDpmaTmnI3liqHlmajml7bkuIDlubbmuIXpmaTlhbYgT0F1dGgg5Luk54mM77ya5ZCm5YiZ6YeN5paw5re75Yqg5ZCM5ZCN5pyN5Yqh5Zmo5Lya5q6L55WZCiAgICAgICAgICAvLyDml6fjgIzlt7LmjojmnYPjgI3nirbmgIHvvIh0b2tlbiDmlofku7bov5jlnKjvvInvvIzmjojmnYPmjInpkq7kuI3mmL7npLrkuJTml6cgdG9rZW4g5bey5aSx5pWI44CCCiAgICAgICAgICBhd2FpdCBvYXV0aC5yZXNldChpZCkKICAgICAgICAgIHdyaXRlSnNvbihyZXMsIDIwMCwgeyBvazogdHJ1ZSB9KQogICAgICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgICAgICB3cml0ZUpzb24ocmVzLCA0MDAsIHsgZXJyb3I6IGVycm9yIGluc3RhbmNlb2YgRXJyb3IgPyBlcnJvci5tZXNzYWdlIDogU3RyaW5nKGVycm9yKSB9KQogICAgICAgIH0KICAgICAgfSwKICAgIH0sCiAgICAvLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIGRldGFpbCAoZWRpdCBwcmVmaWxsKQogICAgewogICAgICBraW5kOiAnZXhhY3QnLAogICAgICBwYXRoOiBNQ1BfQVBJLnNlcnZlcnNEZXRhaWwsCiAgICAgIGhhbmRsZXI6IGFzeW5jIChyZXEsIHJlcykgPT4gewogICAgICAgIGlmICghZ3VhcmQocmVxLCByZXMpKSByZXR1cm4KICAgICAgICBpZiAocmVxLm1ldGhvZCAhPT0gJ0dFVCcpIHsKICAgICAgICAgIHdyaXRlSnNvbihyZXMsIDQwNSwgeyBlcnJvcjogYG1ldGhvZCBub3QgYWxsb3dlZDogJHtyZXEubWV0aG9kfWAgfSkKICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBjb25zdCBpZCA9IHF1ZXJ5UGFyYW0obmV3IFVSTChyZXEudXJsID8/ICcvJywgJ2h0dHA6Ly9sb2NhbGhvc3QnKSwgJ2lkJykKICAgICAgICBpZiAoaWQgPT09IHVuZGVmaW5lZCB8fCBpZCA9PT0gJycpIHsKICAgICAgICAgIHdyaXRlSnNvbihyZXMsIDQwMCwgeyBlcnJvcjogJ2lkIHF1ZXJ5IHBhcmFtZXRlciBpcyByZXF1aXJlZCcgfSkKICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBjb25zdCBlbnRyeSA9IHN0b3JlLmZpbmQoaWQpCiAgICAgICAgaWYgKGVudHJ5ID09PSB1bmRlZmluZWQpIHsKICAgICAgICAgIHdyaXRlSnNvbihyZXMsIDQwNCwgeyBlcnJvcjogYHNlcnZlciAnJHtpZH0nIG5vdCBmb3VuZGAgfSkKICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICAvLyBGdWxsIGVudHJ5IElOQ0xVRElORyB0cmFuc3BvcnQgc2VjcmV0cyAoc3RkaW8gZW52IHZhbHVlcywgSFRUUCBoZWFkZXIKICAgICAgICAvLyB2YWx1ZXMpIOKAlCBsb29wYmFjay1vbmx5LCB0aGUgdXNlcidzIG93biBtYWNoaW5lLCBuZWVkZWQgZm9yIHRoZSBlZGl0CiAgICAgICAgLy8gZGlhbG9nIHRvIHByZWZpbGwgKGFuZCB0byBzaG93IHRoZSBzdG9yZWQgSlNPTikuCiAgICAgICAgd3JpdGVKc29uKHJlcywgMjAwLCB7IHNlcnZlcjogZW50cnkgfSkKICAgICAgfSwKICAgIH0sCiAgICAvLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gdGVzdAogICAgewogICAgICBraW5kOiAnZXhhY3QnLAogICAgICBwYXRoOiBNQ1BfQVBJLnRlc3QsCiAgICAgIGhhbmRsZXI6IGFzeW5jIChyZXEsIHJlcykgPT4gewogICAgICAgIGlmICghZ3VhcmQocmVxLCByZXMpKSByZXR1cm4KICAgICAgICBpZiAocmVxLm1ldGhvZCAhPT0gJ1BPU1QnKSB7CiAgICAgICAgICB3cml0ZUpzb24ocmVzLCA0MDUsIHsgZXJyb3I6IGBtZXRob2Qgbm90IGFsbG93ZWQ6ICR7cmVxLm1ldGhvZH1gIH0pCiAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgY29uc3QgYm9keSA9IGF3YWl0IHJlYWRKc29uQm9keShyZXEpCiAgICAgICAgaWYgKGJvZHkgPT09IHVuZGVmaW5lZCB8fCB0eXBlb2YgYm9keS5pZCAhPT0gJ3N0cmluZycgfHwgYm9keS5pZCA9PT0gJycpIHsKICAgICAgICAgIHdyaXRlSnNvbihyZXMsIDQwMCwgeyBlcnJvcjogJ2lkIGlzIHJlcXVpcmVkJyB9KQogICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IGVuZ2luZS50ZXN0KGJvZHkuaWQpCiAgICAgICAgd3JpdGVKc29uKHJlcywgMjAwLCB7IHJlc3VsdCB9KQogICAgICB9LAogICAgfSwKICAgIC8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIHNlc3Npb24gc2VsZWN0aW9uCiAgICB7CiAgICAgIGtpbmQ6ICdleGFjdCcsCiAgICAgIHBhdGg6IE1DUF9BUEkuc2Vzc2lvblNlbGVjdGlvbiwKICAgICAgaGFuZGxlcjogYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICAgICAgaWYgKCFndWFyZChyZXEsIHJlcykpIHJldHVybgogICAgICAgIGNvbnN0IG1ldGhvZCA9IHJlcS5tZXRob2QgPz8gJ0dFVCcKICAgICAgICBjb25zdCB1cmwgPSBuZXcgVVJMKHJlcS51cmwgPz8gJy8nLCAnaHR0cDovL2xvY2FsaG9zdCcpCiAgICAgICAgaWYgKG1ldGhvZCA9PT0gJ0dFVCcpIHsKICAgICAgICAgIGNvbnN0IHNlc3Npb24gPSBxdWVyeVBhcmFtKHVybCwgJ3Nlc3Npb24nKQogICAgICAgICAgaWYgKHNlc3Npb24gPT09IHVuZGVmaW5lZCB8fCBzZXNzaW9uID09PSAnJykgewogICAgICAgICAgICB3cml0ZUpzb24ocmVzLCA0MDAsIHsgZXJyb3I6ICdzZXNzaW9uIHF1ZXJ5IHBhcmFtZXRlciBpcyByZXF1aXJlZCcgfSkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICB9CiAgICAgICAgICBjb25zdCBzZWxlY3RlZCA9IHN0b3JlLmdldFNlbGVjdGlvbihzZXNzaW9uKQogICAgICAgICAgd3JpdGVKc29uKHJlcywgMjAwLCB7CiAgICAgICAgICAgIHNlc3Npb24sCiAgICAgICAgICAgIHNlcnZlcklkczogc2VsZWN0ZWQgPz8gbnVsbCwKICAgICAgICAgICAgZGVmYXVsdFNlcnZlcklkczogZW5naW5lLnNlc3Npb25TZXJ2ZXJJZHMoc2Vzc2lvbiksCiAgICAgICAgICB9KQogICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlmIChtZXRob2QgPT09ICdQVVQnKSB7CiAgICAgICAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb25Cb2R5KHJlcSkKICAgICAgICAgIGlmIChib2R5ID09PSB1bmRlZmluZWQgfHwgdHlwZW9mIGJvZHkuc2Vzc2lvbiAhPT0gJ3N0cmluZycgfHwgYm9keS5zZXNzaW9uID09PSAnJykgewogICAgICAgICAgICB3cml0ZUpzb24ocmVzLCA0MDAsIHsgZXJyb3I6ICdzZXNzaW9uIGlzIHJlcXVpcmVkJyB9KQogICAgICAgICAgICByZXR1cm4KICAgICAgICAgIH0KICAgICAgICAgIGlmICghQXJyYXkuaXNBcnJheShib2R5LnNlcnZlcklkcykgfHwgYm9keS5zZXJ2ZXJJZHMuc29tZSh4ID0+IHR5cGVvZiB4ICE9PSAnc3RyaW5nJykpIHsKICAgICAgICAgICAgd3JpdGVKc29uKHJlcywgNDAwLCB7IGVycm9yOiAnc2VydmVySWRzIG11c3QgYmUgYW4gYXJyYXkgb2Ygc3RyaW5ncycgfSkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICB9CiAgICAgICAgICB0cnkgewogICAgICAgICAgICBlbmdpbmUuc2V0U2Vzc2lvblNlbGVjdGlvbihib2R5LnNlc3Npb24sIGJvZHkuc2VydmVySWRzIGFzIHN0cmluZ1tdKQogICAgICAgICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICAgICAgLy8gUGVyc2lzdCB0aGUgc2VsZWN0aW9uIGV2ZW4gd2hlbiBubyBsaXZlIGFnZW50IGNvdWxkIGJlCiAgICAgICAgICAgIC8vIHJlLXJlZ2lzdGVyZWQg4oCUIHRoZSBuZXh0IGF0dGFjaCBwaWNrcyBpdCB1cC4KICAgICAgICAgICAgd3JpdGVKc29uKHJlcywgMjAwLCB7CiAgICAgICAgICAgICAgc2Vzc2lvbjogYm9keS5zZXNzaW9uLAogICAgICAgICAgICAgIHNlcnZlcklkczogZW5naW5lLnNlc3Npb25TZXJ2ZXJJZHMoYm9keS5zZXNzaW9uKSwKICAgICAgICAgICAgICBzdG9yZWQ6IHN0b3JlLmdldFNlbGVjdGlvbihib2R5LnNlc3Npb24pID8/IG51bGwsCiAgICAgICAgICAgICAgd2FybmluZzogZXJyb3IgaW5zdGFuY2VvZiBFcnJvciA/IGVycm9yLm1lc3NhZ2UgOiBTdHJpbmcoZXJyb3IpLAogICAgICAgICAgICB9KQogICAgICAgICAgICByZXR1cm4KICAgICAgICAgIH0KICAgICAgICAgIHdyaXRlSnNvbihyZXMsIDIwMCwgewogICAgICAgICAgICBzZXNzaW9uOiBib2R5LnNlc3Npb24sCiAgICAgICAgICAgIHNlcnZlcklkczogZW5naW5lLnNlc3Npb25TZXJ2ZXJJZHMoYm9keS5zZXNzaW9uKSwKICAgICAgICAgICAgc3RvcmVkOiBzdG9yZS5nZXRTZWxlY3Rpb24oYm9keS5zZXNzaW9uKSA/PyBudWxsLAogICAgICAgICAgfSkKICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpZiAobWV0aG9kID09PSAnREVMRVRFJykgewogICAgICAgICAgY29uc3Qgc2Vzc2lvbiA9IHF1ZXJ5UGFyYW0odXJsLCAnc2Vzc2lvbicpCiAgICAgICAgICBpZiAoc2Vzc2lvbiA9PT0gdW5kZWZpbmVkIHx8IHNlc3Npb24gPT09ICcnKSB7CiAgICAgICAgICAgIHdyaXRlSnNvbihyZXMsIDQwMCwgeyBlcnJvcjogJ3Nlc3Npb24gcXVlcnkgcGFyYW1ldGVyIGlzIHJlcXVpcmVkJyB9KQogICAgICAgICAgICByZXR1cm4KICAgICAgICAgIH0KICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgIGVuZ2luZS5jbGVhclNlc3Npb25TZWxlY3Rpb24oc2Vzc2lvbikKICAgICAgICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgICAgICAgIHdyaXRlSnNvbihyZXMsIDIwMCwgeyBvazogdHJ1ZSwgc2VydmVySWRzOiBlbmdpbmUuc2Vzc2lvblNlcnZlcklkcyhzZXNzaW9uKSwgd2FybmluZzogZXJyb3IgaW5zdGFuY2VvZiBFcnJvciA/IGVycm9yLm1lc3NhZ2UgOiBTdHJpbmcoZXJyb3IpIH0pCiAgICAgICAgICAgIHJldHVybgogICAgICAgICAgfQogICAgICAgICAgd3JpdGVKc29uKHJlcywgMjAwLCB7IG9rOiB0cnVlLCBzZXJ2ZXJJZHM6IGVuZ2luZS5zZXNzaW9uU2VydmVySWRzKHNlc3Npb24pIH0pCiAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgd3JpdGVKc29uKHJlcywgNDA1LCB7IGVycm9yOiBgbWV0aG9kIG5vdCBhbGxvd2VkOiAke21ldGhvZH1gIH0pCiAgICAgIH0sCiAgICB9LAogICAgLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIG9hdXRoIGZsb3dzCiAgICB7CiAgICAgIGtpbmQ6ICdleGFjdCcsCiAgICAgIHBhdGg6IE1DUF9BUEkub2F1dGhTdGFydCwKICAgICAgaGFuZGxlcjogYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICAgICAgaWYgKCFndWFyZChyZXEsIHJlcykpIHJldHVybgogICAgICAgIGlmIChyZXEubWV0aG9kICE9PSAnUE9TVCcpIHsKICAgICAgICAgIHdyaXRlSnNvbihyZXMsIDQwNSwgeyBlcnJvcjogYG1ldGhvZCBub3QgYWxsb3dlZDogJHtyZXEubWV0aG9kfWAgfSkKICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb25Cb2R5KHJlcSkKICAgICAgICBpZiAoYm9keSA9PT0gdW5kZWZpbmVkIHx8IHR5cGVvZiBib2R5LnNlcnZlcklkICE9PSAnc3RyaW5nJyB8fCBib2R5LnNlcnZlcklkID09PSAnJykgewogICAgICAgICAgd3JpdGVKc29uKHJlcywgNDAwLCB7IGVycm9yOiAnc2VydmVySWQgaXMgcmVxdWlyZWQnIH0pCiAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgY29uc3QgcmVzdWx0ID0gYXdhaXQgb2F1dGguc3RhcnQoYm9keS5zZXJ2ZXJJZCkKICAgICAgICB3cml0ZUpzb24ocmVzLCAyMDAsIHsgcmVzdWx0IH0pCiAgICAgIH0sCiAgICB9LAogICAgewogICAgICBraW5kOiAnZXhhY3QnLAogICAgICBwYXRoOiBNQ1BfQVBJLm9hdXRoU3RhdHVzLAogICAgICBoYW5kbGVyOiBhc3luYyAocmVxLCByZXMpID0+IHsKICAgICAgICBpZiAoIWd1YXJkKHJlcSwgcmVzKSkgcmV0dXJuCiAgICAgICAgaWYgKHJlcS5tZXRob2QgIT09ICdHRVQnKSB7CiAgICAgICAgICB3cml0ZUpzb24ocmVzLCA0MDUsIHsgZXJyb3I6IGBtZXRob2Qgbm90IGFsbG93ZWQ6ICR7cmVxLm1ldGhvZH1gIH0pCiAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgY29uc3Qgc2VydmVySWQgPSBxdWVyeVBhcmFtKG5ldyBVUkwocmVxLnVybCA/PyAnLycsICdodHRwOi8vbG9jYWxob3N0JyksICdzZXJ2ZXJJZCcpCiAgICAgICAgaWYgKHNlcnZlcklkID09PSB1bmRlZmluZWQgfHwgc2VydmVySWQgPT09ICcnKSB7CiAgICAgICAgICB3cml0ZUpzb24ocmVzLCA0MDAsIHsgZXJyb3I6ICdzZXJ2ZXJJZCBxdWVyeSBwYXJhbWV0ZXIgaXMgcmVxdWlyZWQnIH0pCiAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgY29uc3QgcmVzdWx0ID0gYXdhaXQgb2F1dGguc3RhdHVzKHNlcnZlcklkKQogICAgICAgIHdyaXRlSnNvbihyZXMsIDIwMCwgeyByZXN1bHQgfSkKICAgICAgfSwKICAgIH0sCiAgICB7CiAgICAgIGtpbmQ6ICdleGFjdCcsCiAgICAgIHBhdGg6IE1DUF9BUEkub2F1dGhSZXNldCwKICAgICAgaGFuZGxlcjogYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgICAgICAgaWYgKCFndWFyZChyZXEsIHJlcykpIHJldHVybgogICAgICAgIGlmIChyZXEubWV0aG9kICE9PSAnUE9TVCcpIHsKICAgICAgICAgIHdyaXRlSnNvbihyZXMsIDQwNSwgeyBlcnJvcjogYG1ldGhvZCBub3QgYWxsb3dlZDogJHtyZXEubWV0aG9kfWAgfSkKICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb25Cb2R5KHJlcSkKICAgICAgICBpZiAoYm9keSA9PT0gdW5kZWZpbmVkIHx8IHR5cGVvZiBib2R5LnNlcnZlcklkICE9PSAnc3RyaW5nJyB8fCBib2R5LnNlcnZlcklkID09PSAnJykgewogICAgICAgICAgd3JpdGVKc29uKHJlcywgNDAwLCB7IGVycm9yOiAnc2VydmVySWQgaXMgcmVxdWlyZWQnIH0pCiAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdHJ5IHsKICAgICAgICAgIGF3YWl0IG9hdXRoLnJlc2V0KGJvZHkuc2VydmVySWQpCiAgICAgICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICAgIHdyaXRlSnNvbihyZXMsIDIwMCwgeyBvazogdHJ1ZSwgd2FybmluZzogZXJyb3IgaW5zdGFuY2VvZiBFcnJvciA/IGVycm9yLm1lc3NhZ2UgOiBTdHJpbmcoZXJyb3IpIH0pCiAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgd3JpdGVKc29uKHJlcywgMjAwLCB7IG9rOiB0cnVlIH0pCiAgICAgIH0sCiAgICB9LAogIF0KfQ==
+/**
+ * The /api/dsh-mcp route family: server CRUD, connection test, and per-session
+ * selection. Every route carries a loopback-only trust fence (plus browser
+ * same-origin markers) — these endpoints spawn child processes and make
+ * network requests, so LAN-exposed dsh web deployments must not serve them.
+ */
+
+import type { IncomingMessage, ServerResponse } from 'node:http'
+import type { WebRoute } from '@deepseek-ai/dsh-host-webserver'
+import { isLoopbackRequest } from './loopback.ts'
+import { MCP_API, type McpServerPayload } from './protocol.ts'
+import type { McpEngine } from './engine.ts'
+import type { McpServerStore } from './store.ts'
+
+/** Cap on JSON request bodies (server entries and selections are small). */
+const MAX_JSON_BODY_BYTES = 64 * 1024
+
+/** One JSON response. */
+function writeJson(res: ServerResponse, status: number, body: unknown): void {
+  const payload = JSON.stringify(body)
+  res.writeHead(status, { 'content-type': 'application/json; charset=utf-8', 'referrer-policy': 'no-referrer' })
+  res.end(payload)
+}
+
+/** Read a JSON request body (undefined when too large or unparseable). */
+async function readJsonBody(req: IncomingMessage): Promise<Record<string, unknown> | undefined> {
+  const chunks: Buffer[] = []
+  let size = 0
+  for await (const chunk of req) {
+    const buffer = chunk as Buffer
+    size += buffer.length
+    if (size > MAX_JSON_BODY_BYTES) return undefined
+    chunks.push(buffer)
+  }
+  try {
+    const parsed: unknown = JSON.parse(Buffer.concat(chunks).toString('utf8'))
+    return typeof parsed === 'object' && parsed !== null ? parsed as Record<string, unknown> : undefined
+  } catch {
+    return undefined
+  }
+}
+
+/** URL query helper (first value, decoded). */
+function queryParam(url: URL, name: string): string | undefined {
+  const value = url.searchParams.get(name)
+  return value === null ? undefined : value
+}
+
+/** Route family dependencies. */
+export interface McpRoutesDeps {
+  store: McpServerStore
+  engine: McpEngine
+  oauth: import('./oauth.ts').McpOAuthService
+}
+
+/**
+ * Build every /api/dsh-mcp route (exact paths).
+ * @param deps - store and engine.
+ * @returns the route list.
+ */
+export function makeRoutes(deps: McpRoutesDeps): WebRoute[] {
+  const { store, engine, oauth } = deps
+
+  const guard = (req: IncomingMessage, res: ServerResponse): boolean => {
+    if (!isLoopbackRequest(req)) {
+      writeJson(res, 403, { error: 'forbidden: loopback-only' })
+      return false
+    }
+    return true
+  }
+
+  return [
+    // ------------------------------------------------------------ servers
+    {
+      kind: 'exact',
+      path: MCP_API.servers,
+      handler: async (req, res) => {
+        if (!guard(req, res)) return
+        const method = req.method ?? 'GET'
+        if (method === 'GET') {
+          writeJson(res, 200, { servers: engine.listSummaries() })
+          return
+        }
+        if (method === 'POST') {
+          const body = await readJsonBody(req)
+          if (body === undefined) {
+            writeJson(res, 400, { error: 'invalid JSON body' })
+            return
+          }
+          try {
+            const entry = store.create(body as unknown as McpServerPayload)
+            engine.resync()
+            writeJson(res, 201, { server: engine.listSummaries().find(summary => summary.id === entry.id) ?? { id: entry.id } })
+          } catch (error) {
+            writeJson(res, 400, { error: error instanceof Error ? error.message : String(error) })
+          }
+          return
+        }
+        if (method !== 'PATCH' && method !== 'DELETE') {
+          writeJson(res, 405, { error: `method not allowed: ${method}` })
+          return
+        }
+        const id = queryParam(new URL(req.url ?? '/', 'http://localhost'), 'id')
+        if (id === undefined || id === '') {
+          writeJson(res, 400, { error: 'id query parameter is required' })
+          return
+        }
+        if (method === 'PATCH') {
+          const body = await readJsonBody(req)
+          if (body === undefined) {
+            writeJson(res, 400, { error: 'invalid JSON body' })
+            return
+          }
+          try {
+            store.update(id, body as unknown as McpServerPayload)
+            engine.resync()
+            writeJson(res, 200, { server: engine.listSummaries().find(summary => summary.id === id) ?? { id } })
+          } catch (error) {
+            writeJson(res, 400, { error: error instanceof Error ? error.message : String(error) })
+          }
+          return
+        }
+        try {
+          store.delete(id)
+          engine.resync()
+          // 删除服务器时一并清除其 OAuth 令牌：否则重新添加同名服务器会残留
+          // 旧「已授权」状态（token 文件还在），授权按钮不显示且旧 token 已失效。
+          await oauth.reset(id)
+          writeJson(res, 200, { ok: true })
+        } catch (error) {
+          writeJson(res, 400, { error: error instanceof Error ? error.message : String(error) })
+        }
+      },
+    },
+    // ------------------------------------------------- detail (edit prefill)
+    {
+      kind: 'exact',
+      path: MCP_API.serversDetail,
+      handler: async (req, res) => {
+        if (!guard(req, res)) return
+        if (req.method !== 'GET') {
+          writeJson(res, 405, { error: `method not allowed: ${req.method}` })
+          return
+        }
+        const id = queryParam(new URL(req.url ?? '/', 'http://localhost'), 'id')
+        if (id === undefined || id === '') {
+          writeJson(res, 400, { error: 'id query parameter is required' })
+          return
+        }
+        const entry = store.find(id)
+        if (entry === undefined) {
+          writeJson(res, 404, { error: `server '${id}' not found` })
+          return
+        }
+        // Full entry INCLUDING transport secrets (stdio env values, HTTP header
+        // values) — loopback-only, the user's own machine, needed for the edit
+        // dialog to prefill (and to show the stored JSON).
+        writeJson(res, 200, { server: entry })
+      },
+    },
+    // --------------------------------------------------------------- test
+    {
+      kind: 'exact',
+      path: MCP_API.test,
+      handler: async (req, res) => {
+        if (!guard(req, res)) return
+        if (req.method !== 'POST') {
+          writeJson(res, 405, { error: `method not allowed: ${req.method}` })
+          return
+        }
+        const body = await readJsonBody(req)
+        if (body === undefined || typeof body.id !== 'string' || body.id === '') {
+          writeJson(res, 400, { error: 'id is required' })
+          return
+        }
+        const result = await engine.test(body.id)
+        writeJson(res, 200, { result })
+      },
+    },
+    // -------------------------------------------------- session selection
+    {
+      kind: 'exact',
+      path: MCP_API.sessionSelection,
+      handler: async (req, res) => {
+        if (!guard(req, res)) return
+        const method = req.method ?? 'GET'
+        const url = new URL(req.url ?? '/', 'http://localhost')
+        if (method === 'GET') {
+          const session = queryParam(url, 'session')
+          if (session === undefined || session === '') {
+            writeJson(res, 400, { error: 'session query parameter is required' })
+            return
+          }
+          const selected = store.getSelection(session)
+          writeJson(res, 200, {
+            session,
+            serverIds: selected ?? null,
+            defaultServerIds: engine.sessionServerIds(session),
+          })
+          return
+        }
+        if (method === 'PUT') {
+          const body = await readJsonBody(req)
+          if (body === undefined || typeof body.session !== 'string' || body.session === '') {
+            writeJson(res, 400, { error: 'session is required' })
+            return
+          }
+          if (!Array.isArray(body.serverIds) || body.serverIds.some(x => typeof x !== 'string')) {
+            writeJson(res, 400, { error: 'serverIds must be an array of strings' })
+            return
+          }
+          try {
+            engine.setSessionSelection(body.session, body.serverIds as string[])
+          } catch (error) {
+            // Persist the selection even when no live agent could be
+            // re-registered — the next attach picks it up.
+            writeJson(res, 200, {
+              session: body.session,
+              serverIds: engine.sessionServerIds(body.session),
+              stored: store.getSelection(body.session) ?? null,
+              warning: error instanceof Error ? error.message : String(error),
+            })
+            return
+          }
+          writeJson(res, 200, {
+            session: body.session,
+            serverIds: engine.sessionServerIds(body.session),
+            stored: store.getSelection(body.session) ?? null,
+          })
+          return
+        }
+        if (method === 'DELETE') {
+          const session = queryParam(url, 'session')
+          if (session === undefined || session === '') {
+            writeJson(res, 400, { error: 'session query parameter is required' })
+            return
+          }
+          try {
+            engine.clearSessionSelection(session)
+          } catch (error) {
+            writeJson(res, 200, { ok: true, serverIds: engine.sessionServerIds(session), warning: error instanceof Error ? error.message : String(error) })
+            return
+          }
+          writeJson(res, 200, { ok: true, serverIds: engine.sessionServerIds(session) })
+          return
+        }
+        writeJson(res, 405, { error: `method not allowed: ${method}` })
+      },
+    },
+    // ------------------------------------------------------ oauth flows
+    {
+      kind: 'exact',
+      path: MCP_API.oauthStart,
+      handler: async (req, res) => {
+        if (!guard(req, res)) return
+        if (req.method !== 'POST') {
+          writeJson(res, 405, { error: `method not allowed: ${req.method}` })
+          return
+        }
+        const body = await readJsonBody(req)
+        if (body === undefined || typeof body.serverId !== 'string' || body.serverId === '') {
+          writeJson(res, 400, { error: 'serverId is required' })
+          return
+        }
+        const result = await oauth.start(body.serverId)
+        writeJson(res, 200, { result })
+      },
+    },
+    {
+      kind: 'exact',
+      path: MCP_API.oauthStatus,
+      handler: async (req, res) => {
+        if (!guard(req, res)) return
+        if (req.method !== 'GET') {
+          writeJson(res, 405, { error: `method not allowed: ${req.method}` })
+          return
+        }
+        const serverId = queryParam(new URL(req.url ?? '/', 'http://localhost'), 'serverId')
+        if (serverId === undefined || serverId === '') {
+          writeJson(res, 400, { error: 'serverId query parameter is required' })
+          return
+        }
+        const result = await oauth.status(serverId)
+        writeJson(res, 200, { result })
+      },
+    },
+    {
+      kind: 'exact',
+      path: MCP_API.oauthReset,
+      handler: async (req, res) => {
+        if (!guard(req, res)) return
+        if (req.method !== 'POST') {
+          writeJson(res, 405, { error: `method not allowed: ${req.method}` })
+          return
+        }
+        const body = await readJsonBody(req)
+        if (body === undefined || typeof body.serverId !== 'string' || body.serverId === '') {
+          writeJson(res, 400, { error: 'serverId is required' })
+          return
+        }
+        try {
+          await oauth.reset(body.serverId)
+        } catch (error) {
+          writeJson(res, 200, { ok: true, warning: error instanceof Error ? error.message : String(error) })
+          return
+        }
+        writeJson(res, 200, { ok: true })
+      },
+    },
+  ]
+}

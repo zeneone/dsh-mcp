@@ -1,1 +1,288 @@
-LyoqCiAqIFNlcnZlcnMgdGFiOiB0aGUgc2VydmVyIHRhYmxlIHdpdGggZW5hYmxlIHRvZ2dsZXMsIGFkZC9lZGl0L2RlbGV0ZSwgb25lLXNob3QKICogY29ubmVjdGlvbiB0ZXN0LCBhbmQgYSB0b29sLWxpc3QgcG9wdXAgb24gdGhlIHRvb2wgY291bnQuCiAqLwppbXBvcnQgeyB1c2VDYWxsYmFjaywgdXNlRWZmZWN0LCB1c2VSZWYsIHVzZVN0YXRlIH0gZnJvbSAncmVhY3QnCmltcG9ydCB0eXBlIHsgTWNwQXBpIH0gZnJvbSAnLi4vYXBpLnRzJwppbXBvcnQgdHlwZSB7IE1jcFNlcnZlclN1bW1hcnksIFRlc3RSZXN1bHQgfSBmcm9tICcuLi8uLi9wcm90b2NvbC50cycKaW1wb3J0IHsgZXJyb3JNZXNzYWdlLCB0dCB9IGZyb20gJy4vaGVscGVycy50cycKaW1wb3J0IHsgU2VydmVyRm9ybURpYWxvZywgdHlwZSBTZXJ2ZXJEaWFsb2dTdGF0ZSB9IGZyb20gJy4vU2VydmVyRm9ybURpYWxvZy50c3gnCmltcG9ydCB7IE9BdXRoQXV0aG9yaXplRGlhbG9nLCB0eXBlIE9BdXRoQXV0aG9yaXplU3RhdGUgfSBmcm9tICcuL09BdXRoQXV0aG9yaXplRGlhbG9nLnRzeCcKaW1wb3J0IGNzcyBmcm9tICcuL3BhbmVsLm1vZHVsZS5jc3MnCgovKiogU2VydmVycyB0YWIgcHJvcHMuICovCmV4cG9ydCBpbnRlcmZhY2UgU2VydmVyc1RhYlByb3BzIHsKICBhcGk6IE1jcEFwaQp9CgovKiogT25lIHJvdydzIHRlc3QgcmVzdWx0LiAqLwppbnRlcmZhY2UgUm93VGVzdCB7CiAgcnVubmluZzogYm9vbGVhbgogIHJlc3VsdD86IFRlc3RSZXN1bHQKfQoKLyoqIFRoZSBleGVjdXRhYmxlIG9ubHk6IHRoZSBmaXJzdCB3aGl0ZXNwYWNlLWRlbGltaXRlZCB0b2tlbiBvZiBhIHN0ZGlvIGNvbW1hbmQuICovCmZ1bmN0aW9uIGZpcnN0VG9rZW4oY29tbWFuZDogc3RyaW5nIHwgdW5kZWZpbmVkKTogc3RyaW5nIHsKICBpZiAoY29tbWFuZCA9PT0gdW5kZWZpbmVkIHx8IGNvbW1hbmQgPT09ICcnKSByZXR1cm4gJy0nCiAgcmV0dXJuIGNvbW1hbmQudHJpbSgpLnNwbGl0KC9ccysvKVswXSA/PyAnLScKfQoKLyoqIFRoZSBzZXJ2ZXJzIHRhYmxlIHBsdXMgaXRzIHRvb2xiYXIgYW5kIGRpYWxvZ3MuICovCmV4cG9ydCBmdW5jdGlvbiBTZXJ2ZXJzVGFiKHsgYXBpIH06IFNlcnZlcnNUYWJQcm9wcykgewogIGNvbnN0IFtzZXJ2ZXJzLCBzZXRTZXJ2ZXJzXSA9IHVzZVN0YXRlPE1jcFNlcnZlclN1bW1hcnlbXSB8IG51bGw+KG51bGwpCiAgY29uc3QgW2Vycm9yLCBzZXRFcnJvcl0gPSB1c2VTdGF0ZTxzdHJpbmcgfCBudWxsPihudWxsKQogIGNvbnN0IFtkaWFsb2csIHNldERpYWxvZ10gPSB1c2VTdGF0ZTxTZXJ2ZXJEaWFsb2dTdGF0ZSB8IG51bGw+KG51bGwpCiAgY29uc3QgW3Rlc3RzLCBzZXRUZXN0c10gPSB1c2VTdGF0ZTxSZWNvcmQ8c3RyaW5nLCBSb3dUZXN0Pj4oe30pCiAgLyoqIFNlcnZlciBpZCB3aG9zZSB0b29sIGxpc3QgcG9wdXAgaXMgb3Blbi4gKi8KICBjb25zdCBbdG9vbHNPcGVuLCBzZXRUb29sc09wZW5dID0gdXNlU3RhdGU8c3RyaW5nIHwgbnVsbD4obnVsbCkKICAvKiogU2VydmVyIGlkIGN1cnJlbnRseSBydW5uaW5nIGFuIE9BdXRoIGF1dGhvcml6YXRpb24gZmxvdy4gKi8KICBjb25zdCBbYXV0aG9yaXppbmcsIHNldEF1dGhvcml6aW5nXSA9IHVzZVN0YXRlPHN0cmluZyB8IG51bGw+KG51bGwpCiAgLyoqIE9wZW4gT0F1dGggYXV0aG9yaXphdGlvbiBwYW5lbC4gKi8KICBjb25zdCBbb2F1dGhEaWFsb2csIHNldE9hdXRoRGlhbG9nXSA9IHVzZVN0YXRlPE9BdXRoQXV0aG9yaXplU3RhdGUgfCBudWxsPihudWxsKQogIGNvbnN0IHNlcVJlZiA9IHVzZVJlZigwKQoKICBjb25zdCBsb2FkID0gdXNlQ2FsbGJhY2soYXN5bmMgKCk6IFByb21pc2U8dm9pZD4gPT4gewogICAgY29uc3Qgc2VxID0gKytzZXFSZWYuY3VycmVudAogICAgdHJ5IHsKICAgICAgY29uc3QgbGlzdCA9IGF3YWl0IGFwaS5saXN0U2VydmVycygpCiAgICAgIGlmIChzZXEgIT09IHNlcVJlZi5jdXJyZW50KSByZXR1cm4KICAgICAgc2V0U2VydmVycyhsaXN0KQogICAgICBzZXRFcnJvcihudWxsKQogICAgfSBjYXRjaCAoY2F1c2UpIHsKICAgICAgaWYgKHNlcSAhPT0gc2VxUmVmLmN1cnJlbnQpIHJldHVybgogICAgICBzZXRFcnJvcihlcnJvck1lc3NhZ2UoY2F1c2UpKQogICAgfQogIH0sIFthcGldKQoKICB1c2VFZmZlY3QoKCkgPT4geyB2b2lkIGxvYWQoKSB9LCBbbG9hZF0pCgogIC8vIENsb3NlIHRoZSB0b29sIHBvcHVwIG9uIG91dHNpZGUgY2xpY2suCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGlmICh0b29sc09wZW4gPT09IG51bGwpIHJldHVybgogICAgY29uc3Qgb25Eb3duID0gKGV2ZW50OiBNb3VzZUV2ZW50KTogdm9pZCA9PiB7CiAgICAgIGNvbnN0IHRhcmdldCA9IGV2ZW50LnRhcmdldCBhcyBIVE1MRWxlbWVudCB8IG51bGwKICAgICAgaWYgKHRhcmdldCAhPT0gbnVsbCAmJiB0YXJnZXQuY2xvc2VzdCgnW2RhdGEtbWNwLXRvb2xwb3BdJykgPT09IG51bGwpIHNldFRvb2xzT3BlbihudWxsKQogICAgfQogICAgZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcignbW91c2Vkb3duJywgb25Eb3duKQogICAgcmV0dXJuICgpID0+IHsgZG9jdW1lbnQucmVtb3ZlRXZlbnRMaXN0ZW5lcignbW91c2Vkb3duJywgb25Eb3duKSB9CiAgfSwgW3Rvb2xzT3Blbl0pCgogIGNvbnN0IHRvZ2dsZSA9IGFzeW5jIChzZXJ2ZXI6IE1jcFNlcnZlclN1bW1hcnkpOiBQcm9taXNlPHZvaWQ+ID0+IHsKICAgIHRyeSB7CiAgICAgIGF3YWl0IGFwaS51cGRhdGVTZXJ2ZXIoc2VydmVyLmlkLCB7IGVuYWJsZWQ6ICFzZXJ2ZXIuZW5hYmxlZCB9KQogICAgICB2b2lkIGxvYWQoKQogICAgfSBjYXRjaCAoY2F1c2UpIHsKICAgICAgc2V0RXJyb3IodHQoJ3NlcnZlcnMudG9nZ2xlRmFpbGVkJywgeyBlcnJvcjogZXJyb3JNZXNzYWdlKGNhdXNlKSB9KSkKICAgIH0KICB9CgogIGNvbnN0IHJ1blRlc3QgPSBhc3luYyAoaWQ6IHN0cmluZyk6IFByb21pc2U8dm9pZD4gPT4gewogICAgc2V0VGVzdHMocHJldiA9PiAoeyAuLi5wcmV2LCBbaWRdOiB7IHJ1bm5pbmc6IHRydWUgfSB9KSkKICAgIHRyeSB7CiAgICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IGFwaS50ZXN0U2VydmVyKGlkKQogICAgICBzZXRUZXN0cyhwcmV2ID0+ICh7IC4uLnByZXYsIFtpZF06IHsgcnVubmluZzogZmFsc2UsIHJlc3VsdCB9IH0pKQogICAgfSBjYXRjaCAoY2F1c2UpIHsKICAgICAgc2V0VGVzdHMocHJldiA9PiAoeyAuLi5wcmV2LCBbaWRdOiB7IHJ1bm5pbmc6IGZhbHNlLCByZXN1bHQ6IHsgb2s6IGZhbHNlLCBlcnJvcjogZXJyb3JNZXNzYWdlKGNhdXNlKSB9IH0gfSkpCiAgICB9CiAgfQoKICBjb25zdCBhdXRob3JpemUgPSBhc3luYyAoc2VydmVyOiBNY3BTZXJ2ZXJTdW1tYXJ5KTogUHJvbWlzZTx2b2lkPiA9PiB7CiAgICBzZXRBdXRob3JpemluZyhzZXJ2ZXIuaWQpCiAgICB0cnkgewogICAgICAvLyDlt7LmjojmnYPvvIjlj6/og70gdG9rZW4g5bey5aSx5pWI77yJ5pe25YWI5riF6Zmk77yM6YeN5paw6LWw5o6I5p2D5rWB56iL44CCCiAgICAgIGlmIChzZXJ2ZXIub2F1dGg/LmF1dGhvcml6ZWQgPT09IHRydWUpIHsKICAgICAgICBhd2FpdCBhcGkucmVzZXRPQXV0aChzZXJ2ZXIuaWQpCiAgICAgIH0KICAgICAgY29uc3Qgc3RhcnQgPSBhd2FpdCBhcGkuc3RhcnRPQXV0aChzZXJ2ZXIuaWQpCiAgICAgIGlmIChzdGFydC5zdGF0dXMgPT09ICdlcnJvcicpIHsKICAgICAgICBzZXRFcnJvcih0dCgnc2VydmVycy5vYXV0aC5lcnJvcicsIHsgZXJyb3I6IHN0YXJ0LmVycm9yID8/ICcnIH0pKQogICAgICAgIHNldEF1dGhvcml6aW5nKG51bGwpCiAgICAgICAgcmV0dXJuCiAgICAgIH0KICAgICAgaWYgKHN0YXJ0LnN0YXR1cyA9PT0gJ2F1dGhvcml6ZWQnKSB7CiAgICAgICAgdm9pZCBsb2FkKCkKICAgICAgICBzZXRBdXRob3JpemluZyhudWxsKQogICAgICAgIHJldHVybgogICAgICB9CiAgICAgIC8vIOaOiOadgyBVUkwg5Lqk57uZ6Z2i5p2/77ya55So5oi35Zyo5aSW6YOo5rWP6KeI5Zmo5omT5byA77yI5oiW5aSN5Yi277yJ77yM6Z2i5p2/6L2u6K+i5a6M5oiQ44CCCiAgICAgIHNldE9hdXRoRGlhbG9nKHsgc2VydmVySWQ6IHNlcnZlci5pZCwgbmFtZTogc2VydmVyLm5hbWUsIHVybDogc3RhcnQuYXV0aG9yaXphdGlvblVybCA/PyAnJyB9KQogICAgICBzZXRBdXRob3JpemluZyhudWxsKQogICAgfSBjYXRjaCAoY2F1c2UpIHsKICAgICAgc2V0QXV0aG9yaXppbmcobnVsbCkKICAgICAgc2V0RXJyb3IodHQoJ3NlcnZlcnMub2F1dGguZXJyb3InLCB7IGVycm9yOiBlcnJvck1lc3NhZ2UoY2F1c2UpIH0pKQogICAgfQogIH0KCiAgY29uc3QgcmVtb3ZlID0gYXN5bmMgKHNlcnZlcjogTWNwU2VydmVyU3VtbWFyeSk6IFByb21pc2U8dm9pZD4gPT4gewogICAgaWYgKCF3aW5kb3cuY29uZmlybSh0dCgnc2VydmVycy5kZWxldGVDb25maXJtJywgeyBuYW1lOiBzZXJ2ZXIubmFtZSwgaWQ6IHNlcnZlci5pZCB9KSkpIHJldHVybgogICAgdHJ5IHsKICAgICAgYXdhaXQgYXBpLmRlbGV0ZVNlcnZlcihzZXJ2ZXIuaWQpCiAgICAgIHZvaWQgbG9hZCgpCiAgICB9IGNhdGNoIChjYXVzZSkgewogICAgICBzZXRFcnJvcihlcnJvck1lc3NhZ2UoY2F1c2UpKQogICAgfQogIH0KCiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPXtjc3MuZmlsbEJvZHl9PgogICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLnRvb2xiYXJ9PgogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzc05hbWU9e2Nzcy5naG9zdEJ1dHRvbn0gb25DbGljaz17KCkgPT4geyBzZXREaWFsb2coeyBtb2RlOiAnY3JlYXRlJyB9KSB9fT4KICAgICAgICAgICsge3R0KCdzZXJ2ZXJzLmFkZCcpfQogICAgICAgIDwvYnV0dG9uPgogICAgICAgIDxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzc05hbWU9e2Nzcy5naG9zdEJ1dHRvbn0gb25DbGljaz17KCkgPT4geyB2b2lkIGxvYWQoKSB9fT57dHQoJ3NlcnZlcnMucmVmcmVzaCcpfTwvYnV0dG9uPgogICAgICA8L2Rpdj4KCiAgICAgIHtlcnJvciAhPT0gbnVsbCAmJiA8ZGl2IGNsYXNzTmFtZT17Y3NzLmVycm9yfT57ZXJyb3J9PC9kaXY+fQoKICAgICAge3NlcnZlcnMgPT09IG51bGwgPyAoCiAgICAgICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5lbXB0eX0+e3R0KCdjb21tb24ubG9hZGluZycpfTwvZGl2PgogICAgICApIDogc2VydmVycy5sZW5ndGggPT09IDAgPyAoCiAgICAgICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5lbXB0eX0+e3R0KCdzZXJ2ZXJzLmVtcHR5Jyl9PC9kaXY+CiAgICAgICkgOiAoCiAgICAgICAgPHRhYmxlIGNsYXNzTmFtZT17Y3NzLnRhYmxlfT4KICAgICAgICAgIDx0aGVhZD4KICAgICAgICAgICAgPHRyPgogICAgICAgICAgICAgIDx0aD57dHQoJ3NlcnZlcnMuY29sLmlkJyl9PC90aD4KICAgICAgICAgICAgICA8dGg+e3R0KCdzZXJ2ZXJzLmNvbC5uYW1lJyl9PC90aD4KICAgICAgICAgICAgICA8dGg+e3R0KCdzZXJ2ZXJzLmNvbC50cmFuc3BvcnQnKX08L3RoPgogICAgICAgICAgICAgIDx0aD57dHQoJ3NlcnZlcnMuY29sLnN0YXR1cycpfTwvdGg+CiAgICAgICAgICAgICAgPHRoPnt0dCgnc2VydmVycy5jb2wudG9vbHMnKX08L3RoPgogICAgICAgICAgICAgIDx0aD57dHQoJ3NlcnZlcnMuY29sLmVuYWJsZWQnKX08L3RoPgogICAgICAgICAgICAgIDx0aD57dHQoJ3NlcnZlcnMuY29sLmFjdGlvbnMnKX08L3RoPgogICAgICAgICAgICA8L3RyPgogICAgICAgICAgPC90aGVhZD4KICAgICAgICAgIDx0Ym9keT4KICAgICAgICAgICAge3NlcnZlcnMubWFwKHNlcnZlciA9PiB7CiAgICAgICAgICAgICAgY29uc3QgdGVzdCA9IHRlc3RzW3NlcnZlci5pZF0KICAgICAgICAgICAgICByZXR1cm4gKAogICAgICAgICAgICAgICAgPHRyIGtleT17c2VydmVyLmlkfT4KICAgICAgICAgICAgICAgICAgPHRkIGNsYXNzTmFtZT17Y3NzLm1vbm99PntzZXJ2ZXIuaWR9PC90ZD4KICAgICAgICAgICAgICAgICAgPHRkPntzZXJ2ZXIubmFtZX08L3RkPgogICAgICAgICAgICAgICAgICA8dGQ+CiAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPXtjc3MuYmFkZ2V9IGRhdGEta2luZD17c2VydmVyLnRyYW5zcG9ydFR5cGV9PgogICAgICAgICAgICAgICAgICAgICAge3NlcnZlci50cmFuc3BvcnRUeXBlID09PSAnc3RkaW8nCiAgICAgICAgICAgICAgICAgICAgICAgID8gdHQoJ3NlcnZlcnMuc3RkaW8nKQogICAgICAgICAgICAgICAgICAgICAgICA6IHNlcnZlci50cmFuc3BvcnRUeXBlID09PSAnc3NlJwogICAgICAgICAgICAgICAgICAgICAgICAgID8gdHQoJ3NlcnZlcnMuc3NlJykKICAgICAgICAgICAgICAgICAgICAgICAgICA6IHR0KCdzZXJ2ZXJzLmh0dHAnKX0KICAgICAgICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPXtjc3MuY2VsbE11dGVkfSB0aXRsZT17c2VydmVyLnRyYW5zcG9ydFR5cGUgPT09ICdzdGRpbycgPyBzZXJ2ZXIudHJhbnNwb3J0RGV0YWlsLmNvbW1hbmQgOiBzZXJ2ZXIudHJhbnNwb3J0RGV0YWlsLnVybH0+CiAgICAgICAgICAgICAgICAgICAgICB7JyAnfQogICAgICAgICAgICAgICAgICAgICAge3NlcnZlci50cmFuc3BvcnRUeXBlID09PSAnc3RkaW8nCiAgICAgICAgICAgICAgICAgICAgICAgID8gZmlyc3RUb2tlbihzZXJ2ZXIudHJhbnNwb3J0RGV0YWlsLmNvbW1hbmQpCiAgICAgICAgICAgICAgICAgICAgICAgIDogc2VydmVyLnRyYW5zcG9ydERldGFpbC51cmx9CiAgICAgICAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgICAgICA8L3RkPgogICAgICAgICAgICAgICAgICA8dGQ+CiAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPXtjc3MuYmFkZ2V9IGRhdGEtc3RhdHVzPXtzZXJ2ZXIuc3RhdHVzfT4KICAgICAgICAgICAgICAgICAgICAgIHtzZXJ2ZXIuc3RhdHVzID09PSAnJyA/IHR0KCdzZXJ2ZXJzLnN0YXR1cy5kaXNjb25uZWN0ZWQnKSA6IHR0KGBzZXJ2ZXJzLnN0YXR1cy4ke3NlcnZlci5zdGF0dXN9YCBhcyBuZXZlcil9CiAgICAgICAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgICAgICAgIHtzZXJ2ZXIuZXJyb3IgIT09IHVuZGVmaW5lZCAmJiA8ZGl2IGNsYXNzTmFtZT17Y3NzLmNlbGxNdXRlZH0gdGl0bGU9e3NlcnZlci5lcnJvcn0+e3NlcnZlci5lcnJvci5zbGljZSgwLCA2MCl9PC9kaXY+fQogICAgICAgICAgICAgICAgICAgIHtzZXJ2ZXIub2F1dGggIT09IHVuZGVmaW5lZCAmJiBzZXJ2ZXIub2F1dGguZW5hYmxlZCAmJiAoCiAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLm9hdXRoQmFkZ2VSb3d9PgogICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9e2Nzcy5iYWRnZX0gZGF0YS1vYXV0aD17c2VydmVyLm9hdXRoLmF1dGhvcml6ZWQgPyAnb2snIDogJ25lZWQnfT4KICAgICAgICAgICAgICAgICAgICAgICAgICB7c2VydmVyLm9hdXRoLmF1dGhvcml6ZWQgPyB0dCgnc2VydmVycy5vYXV0aC5hdXRob3JpemVkJykgOiB0dCgnc2VydmVycy5vYXV0aC5uZWVkJyl9CiAgICAgICAgICAgICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAgICAgIDwvdGQ+CiAgICAgICAgICAgICAgICAgIDx0ZD4KICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9e2Nzcy50b29sQ2VsbH0gZGF0YS1tY3AtdG9vbHBvcD4KICAgICAgICAgICAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICAgICAgICAgICAgdHlwZT0iYnV0dG9uIgogICAgICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9e2Nzcy50b29sQ291bnRCdXR0b259CiAgICAgICAgICAgICAgICAgICAgICAgIGRpc2FibGVkPXtzZXJ2ZXIudG9vbE5hbWVzLmxlbmd0aCA9PT0gMH0KICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGU9e3NlcnZlci50b29sTmFtZXMubGVuZ3RoID4gMCA/IHR0KCdzZXJ2ZXJzLnRvb2xzLmhpbnQnKSA6IHR0KCdzZXJ2ZXJzLnRvb2xzLmVtcHR5Jyl9CiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHsgc2V0VG9vbHNPcGVuKHByZXYgPT4gKHByZXYgPT09IHNlcnZlci5pZCA/IG51bGwgOiBzZXJ2ZXIuaWQpKSB9fQogICAgICAgICAgICAgICAgICAgICAgPgogICAgICAgICAgICAgICAgICAgICAgICB7c2VydmVyLnRvb2xOYW1lcy5sZW5ndGh9CiAgICAgICAgICAgICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICAgICAgICAgICAgIHt0b29sc09wZW4gPT09IHNlcnZlci5pZCAmJiAoCiAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPXtjc3MudG9vbFBvcG92ZXJ9PgogICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPXtjc3MudG9vbFBvcG92ZXJUaXRsZX0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB7c2VydmVyLmlkfSDCtyB7c2VydmVyLnRvb2xOYW1lcy5sZW5ndGh9IOS4quW3peWFtwogICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICAgICAgICAgIHtzZXJ2ZXIudG9vbE5hbWVzLmxlbmd0aCA9PT0gMCA/ICgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPXtjc3MuZW1wdHl9Pnt0dCgnc2VydmVycy50b29scy5lbXB0eScpfTwvZGl2PgogICAgICAgICAgICAgICAgICAgICAgICAgICkgOiAoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8dWwgY2xhc3NOYW1lPXtjc3MudG9vbExpc3R9PgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICB7c2VydmVyLnRvb2xOYW1lcy5tYXAobmFtZSA9PiAoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGxpIGtleT17bmFtZX0gY2xhc3NOYW1lPXtjc3MubW9ub30gdGl0bGU9e25hbWV9PntuYW1lfTwvbGk+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkpfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgPC91bD4KICAgICAgICAgICAgICAgICAgICAgICAgICApfQogICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgICAgICA8L3RkPgogICAgICAgICAgICAgICAgICA8dGQ+CiAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICAgICAgICAgICAgdHlwZT0iYnV0dG9uIgogICAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtjc3Muc3dpdGNofQogICAgICAgICAgICAgICAgICAgICAgZGF0YS1vbj17c2VydmVyLmVuYWJsZWQgPyAnJyA6IHVuZGVmaW5lZH0KICAgICAgICAgICAgICAgICAgICAgIGFyaWEtbGFiZWw9e3NlcnZlci5lbmFibGVkID8gdHQoJ3NlcnZlcnMuZW5hYmxlZC5vbicpIDogdHQoJ3NlcnZlcnMuZW5hYmxlZC5vZmYnKX0KICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHsgdm9pZCB0b2dnbGUoc2VydmVyKSB9fQogICAgICAgICAgICAgICAgICAgIC8+CiAgICAgICAgICAgICAgICAgIDwvdGQ+CiAgICAgICAgICAgICAgICAgIDx0ZD4KICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLmFjdGlvbnN9PgogICAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT17Y3NzLmxpbmtCdXR0b259IGRpc2FibGVkPXt0ZXN0Py5ydW5uaW5nID09PSB0cnVlfSBvbkNsaWNrPXsoKSA9PiB7IHZvaWQgcnVuVGVzdChzZXJ2ZXIuaWQpIH19PgogICAgICAgICAgICAgICAgICAgICAgICB7dGVzdD8ucnVubmluZyA9PT0gdHJ1ZSA/IHR0KCdzZXJ2ZXJzLnRlc3RpbmcnKSA6IHR0KCdzZXJ2ZXJzLnRlc3QnKX0KICAgICAgICAgICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICAgICAgICAgICAge3Rlc3Q/LnJ1bm5pbmcgPT09IHRydWUgJiYgPHNwYW4gY2xhc3NOYW1lPXtjc3Muc3Bpbm5lcn0gYXJpYS1oaWRkZW49InRydWUiIC8+fQogICAgICAgICAgICAgICAgICAgICAge3Rlc3Q/LnJ1bm5pbmcgPT09IGZhbHNlICYmIHRlc3QucmVzdWx0ICE9PSB1bmRlZmluZWQgJiYgKAogICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9e2Nzcy5pbmxpbmVUZXN0fSBkYXRhLXN0YXR1cz17dGVzdC5yZXN1bHQub2sgPyAnb2snIDogJ2ZhaWwnfT4KICAgICAgICAgICAgICAgICAgICAgICAgICB7dGVzdC5yZXN1bHQub2sKICAgICAgICAgICAgICAgICAgICAgICAgICAgID8gdHQoJ3NlcnZlcnMudGVzdGluZ09rJywgeyBjb3VudDogdGVzdC5yZXN1bHQudG9vbENvdW50ID8/IDAsIGxhdGVuY3k6IHRlc3QucmVzdWx0LmxhdGVuY3lNcyA/PyAwIH0pCiAgICAgICAgICAgICAgICAgICAgICAgICAgICA6IHR0KCdzZXJ2ZXJzLnRlc3RpbmdGYWlsJywgeyBlcnJvcjogdGVzdC5yZXN1bHQuZXJyb3IgPz8gJycgfSl9CiAgICAgICAgICAgICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAgICAgICAgICB7c2VydmVyLnRyYW5zcG9ydFR5cGUgIT09ICdzdGRpbycgJiYgKAogICAgICAgICAgICAgICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAgICAgICAgICAgICAgdHlwZT0iYnV0dG9uIgogICAgICAgICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17Y3NzLmxpbmtCdXR0b259CiAgICAgICAgICAgICAgICAgICAgICAgICAgZGF0YS1vYXV0aAogICAgICAgICAgICAgICAgICAgICAgICAgIGRpc2FibGVkPXthdXRob3JpemluZyA9PT0gc2VydmVyLmlkfQogICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlPXtzZXJ2ZXIub2F1dGg/LmF1dGhvcml6ZWQgPT09IHRydWUgPyB0dCgnc2VydmVycy5vYXV0aC5yZWF1dGhvcml6ZUhpbnQnKSA6IHR0KCdzZXJ2ZXJzLm9hdXRoLnN0YXJ0SGludCcpfQogICAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHsgdm9pZCBhdXRob3JpemUoc2VydmVyKSB9fQogICAgICAgICAgICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICAgICAgICAgICAge2F1dGhvcml6aW5nID09PSBzZXJ2ZXIuaWQgPyB0dCgnc2VydmVycy5vYXV0aC5hdXRob3JpemluZycpIDogc2VydmVyLm9hdXRoPy5hdXRob3JpemVkID09PSB0cnVlID8gdHQoJ3NlcnZlcnMub2F1dGgucmVhdXRob3JpemUnKSA6IHR0KCdzZXJ2ZXJzLm9hdXRoLmF1dGhvcml6ZScpfQogICAgICAgICAgICAgICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPXtjc3MubGlua0J1dHRvbn0gb25DbGljaz17KCkgPT4geyBzZXREaWFsb2coeyBtb2RlOiAnZWRpdCcsIHNlcnZlciB9KSB9fT57dHQoJ3NlcnZlcnMuZWRpdCcpfTwvYnV0dG9uPgogICAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT17Y3NzLmxpbmtCdXR0b259IGRhdGEtZGFuZ2VyIG9uQ2xpY2s9eygpID0+IHsgdm9pZCByZW1vdmUoc2VydmVyKSB9fT57dHQoJ3NlcnZlcnMuZGVsZXRlJyl9PC9idXR0b24+CiAgICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgIDwvdGQ+CiAgICAgICAgICAgICAgICA8L3RyPgogICAgICAgICAgICAgICkKICAgICAgICAgICAgfSl9CiAgICAgICAgICA8L3Rib2R5PgogICAgICAgIDwvdGFibGU+CiAgICAgICl9CgogICAgICB7b2F1dGhEaWFsb2cgIT09IG51bGwgJiYgKAogICAgICAgIDxPQXV0aEF1dGhvcml6ZURpYWxvZwogICAgICAgICAgYXBpPXthcGl9CiAgICAgICAgICBzdGF0ZT17b2F1dGhEaWFsb2d9CiAgICAgICAgICBvbkNsb3NlPXsoKSA9PiB7IHNldE9hdXRoRGlhbG9nKG51bGwpIH19CiAgICAgICAgICBvbkRvbmU9eygpID0+IHsKICAgICAgICAgICAgc2V0T2F1dGhEaWFsb2cobnVsbCkKICAgICAgICAgICAgdm9pZCBsb2FkKCkKICAgICAgICAgIH19CiAgICAgICAgLz4KICAgICAgKX0KICAgICAge2RpYWxvZyAhPT0gbnVsbCAmJiAoCiAgICAgICAgPFNlcnZlckZvcm1EaWFsb2cKICAgICAgICAgIGFwaT17YXBpfQogICAgICAgICAgc3RhdGU9e2RpYWxvZ30KICAgICAgICAgIG9uQ2xvc2U9eygpID0+IHsgc2V0RGlhbG9nKG51bGwpIH19CiAgICAgICAgICBvblNhdmVkPXsoKSA9PiB7CiAgICAgICAgICAgIHNldERpYWxvZyhudWxsKQogICAgICAgICAgICB2b2lkIGxvYWQoKQogICAgICAgICAgfX0KICAgICAgICAgIG9uRXJyb3I9e21lc3NhZ2UgPT4geyBzZXRFcnJvcihtZXNzYWdlKSB9fQogICAgICAgIC8+CiAgICAgICl9CiAgICA8L2Rpdj4KICApCn0=
+/**
+ * Servers tab: the server table with enable toggles, add/edit/delete, one-shot
+ * connection test, and a tool-list popup on the tool count.
+ */
+import { useCallback, useEffect, useRef, useState } from 'react'
+import type { McpApi } from '../api.ts'
+import type { McpServerSummary, TestResult } from '../../protocol.ts'
+import { errorMessage, tt } from './helpers.ts'
+import { ServerFormDialog, type ServerDialogState } from './ServerFormDialog.tsx'
+import { OAuthAuthorizeDialog, type OAuthAuthorizeState } from './OAuthAuthorizeDialog.tsx'
+import css from './panel.module.css'
+
+/** Servers tab props. */
+export interface ServersTabProps {
+  api: McpApi
+}
+
+/** One row's test result. */
+interface RowTest {
+  running: boolean
+  result?: TestResult
+}
+
+/** The executable only: the first whitespace-delimited token of a stdio command. */
+function firstToken(command: string | undefined): string {
+  if (command === undefined || command === '') return '-'
+  return command.trim().split(/\s+/)[0] ?? '-'
+}
+
+/** The servers table plus its toolbar and dialogs. */
+export function ServersTab({ api }: ServersTabProps) {
+  const [servers, setServers] = useState<McpServerSummary[] | null>(null)
+  const [error, setError] = useState<string | null>(null)
+  const [dialog, setDialog] = useState<ServerDialogState | null>(null)
+  const [tests, setTests] = useState<Record<string, RowTest>>({})
+  /** Server id whose tool list popup is open. */
+  const [toolsOpen, setToolsOpen] = useState<string | null>(null)
+  /** Server id currently running an OAuth authorization flow. */
+  const [authorizing, setAuthorizing] = useState<string | null>(null)
+  /** Open OAuth authorization panel. */
+  const [oauthDialog, setOauthDialog] = useState<OAuthAuthorizeState | null>(null)
+  const seqRef = useRef(0)
+
+  const load = useCallback(async (): Promise<void> => {
+    const seq = ++seqRef.current
+    try {
+      const list = await api.listServers()
+      if (seq !== seqRef.current) return
+      setServers(list)
+      setError(null)
+    } catch (cause) {
+      if (seq !== seqRef.current) return
+      setError(errorMessage(cause))
+    }
+  }, [api])
+
+  useEffect(() => { void load() }, [load])
+
+  // Close the tool popup on outside click.
+  useEffect(() => {
+    if (toolsOpen === null) return
+    const onDown = (event: MouseEvent): void => {
+      const target = event.target as HTMLElement | null
+      if (target !== null && target.closest('[data-mcp-toolpop]') === null) setToolsOpen(null)
+    }
+    document.addEventListener('mousedown', onDown)
+    return () => { document.removeEventListener('mousedown', onDown) }
+  }, [toolsOpen])
+
+  const toggle = async (server: McpServerSummary): Promise<void> => {
+    try {
+      await api.updateServer(server.id, { enabled: !server.enabled })
+      void load()
+    } catch (cause) {
+      setError(tt('servers.toggleFailed', { error: errorMessage(cause) }))
+    }
+  }
+
+  const runTest = async (id: string): Promise<void> => {
+    setTests(prev => ({ ...prev, [id]: { running: true } }))
+    try {
+      const result = await api.testServer(id)
+      setTests(prev => ({ ...prev, [id]: { running: false, result } }))
+    } catch (cause) {
+      setTests(prev => ({ ...prev, [id]: { running: false, result: { ok: false, error: errorMessage(cause) } } }))
+    }
+  }
+
+  const authorize = async (server: McpServerSummary): Promise<void> => {
+    setAuthorizing(server.id)
+    try {
+      // 已授权（可能 token 已失效）时先清除，重新走授权流程。
+      if (server.oauth?.authorized === true) {
+        await api.resetOAuth(server.id)
+      }
+      const start = await api.startOAuth(server.id)
+      if (start.status === 'error') {
+        setError(tt('servers.oauth.error', { error: start.error ?? '' }))
+        setAuthorizing(null)
+        return
+      }
+      if (start.status === 'authorized') {
+        void load()
+        setAuthorizing(null)
+        return
+      }
+      // 授权 URL 交给面板：用户在外部浏览器打开（或复制），面板轮询完成。
+      setOauthDialog({ serverId: server.id, name: server.name, url: start.authorizationUrl ?? '' })
+      setAuthorizing(null)
+    } catch (cause) {
+      setAuthorizing(null)
+      setError(tt('servers.oauth.error', { error: errorMessage(cause) }))
+    }
+  }
+
+  const remove = async (server: McpServerSummary): Promise<void> => {
+    if (!window.confirm(tt('servers.deleteConfirm', { name: server.name, id: server.id }))) return
+    try {
+      await api.deleteServer(server.id)
+      void load()
+    } catch (cause) {
+      setError(errorMessage(cause))
+    }
+  }
+
+  return (
+    <div className={css.fillBody}>
+      <div className={css.toolbar}>
+        <button type="button" className={css.ghostButton} onClick={() => { setDialog({ mode: 'create' }) }}>
+          + {tt('servers.add')}
+        </button>
+        <button type="button" className={css.ghostButton} onClick={() => { void load() }}>{tt('servers.refresh')}</button>
+      </div>
+
+      {error !== null && <div className={css.error}>{error}</div>}
+
+      {servers === null ? (
+        <div className={css.empty}>{tt('common.loading')}</div>
+      ) : servers.length === 0 ? (
+        <div className={css.empty}>{tt('servers.empty')}</div>
+      ) : (
+        <table className={css.table}>
+          <thead>
+            <tr>
+              <th>{tt('servers.col.id')}</th>
+              <th>{tt('servers.col.name')}</th>
+              <th>{tt('servers.col.transport')}</th>
+              <th>{tt('servers.col.status')}</th>
+              <th>{tt('servers.col.tools')}</th>
+              <th>{tt('servers.col.enabled')}</th>
+              <th>{tt('servers.col.actions')}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {servers.map(server => {
+              const test = tests[server.id]
+              return (
+                <tr key={server.id}>
+                  <td className={css.mono}>{server.id}</td>
+                  <td>{server.name}</td>
+                  <td>
+                    <span className={css.badge} data-kind={server.transportType}>
+                      {server.transportType === 'stdio'
+                        ? tt('servers.stdio')
+                        : server.transportType === 'sse'
+                          ? tt('servers.sse')
+                          : tt('servers.http')}
+                    </span>
+                    <span className={css.cellMuted} title={server.transportType === 'stdio' ? server.transportDetail.command : server.transportDetail.url}>
+                      {' '}
+                      {server.transportType === 'stdio'
+                        ? firstToken(server.transportDetail.command)
+                        : server.transportDetail.url}
+                    </span>
+                  </td>
+                  <td>
+                    <span className={css.badge} data-status={server.status}>
+                      {server.status === '' ? tt('servers.status.disconnected') : tt(`servers.status.${server.status}` as never)}
+                    </span>
+                    {server.error !== undefined && <div className={css.cellMuted} title={server.error}>{server.error.slice(0, 60)}</div>}
+                    {server.oauth !== undefined && server.oauth.enabled && (
+                      <div className={css.oauthBadgeRow}>
+                        <span className={css.badge} data-oauth={server.oauth.authorized ? 'ok' : 'need'}>
+                          {server.oauth.authorized ? tt('servers.oauth.authorized') : tt('servers.oauth.need')}
+                        </span>
+                      </div>
+                    )}
+                  </td>
+                  <td>
+                    <span className={css.toolCell} data-mcp-toolpop>
+                      <button
+                        type="button"
+                        className={css.toolCountButton}
+                        disabled={server.toolNames.length === 0}
+                        title={server.toolNames.length > 0 ? tt('servers.tools.hint') : tt('servers.tools.empty')}
+                        onClick={() => { setToolsOpen(prev => (prev === server.id ? null : server.id)) }}
+                      >
+                        {server.toolNames.length}
+                      </button>
+                      {toolsOpen === server.id && (
+                        <div className={css.toolPopover}>
+                          <div className={css.toolPopoverTitle}>
+                            {server.id} · {server.toolNames.length} 个工具
+                          </div>
+                          {server.toolNames.length === 0 ? (
+                            <div className={css.empty}>{tt('servers.tools.empty')}</div>
+                          ) : (
+                            <ul className={css.toolList}>
+                              {server.toolNames.map(name => (
+                                <li key={name} className={css.mono} title={name}>{name}</li>
+                              ))}
+                            </ul>
+                          )}
+                        </div>
+                      )}
+                    </span>
+                  </td>
+                  <td>
+                    <button
+                      type="button"
+                      className={css.switch}
+                      data-on={server.enabled ? '' : undefined}
+                      aria-label={server.enabled ? tt('servers.enabled.on') : tt('servers.enabled.off')}
+                      onClick={() => { void toggle(server) }}
+                    />
+                  </td>
+                  <td>
+                    <div className={css.actions}>
+                      <button type="button" className={css.linkButton} disabled={test?.running === true} onClick={() => { void runTest(server.id) }}>
+                        {test?.running === true ? tt('servers.testing') : tt('servers.test')}
+                      </button>
+                      {test?.running === true && <span className={css.spinner} aria-hidden="true" />}
+                      {test?.running === false && test.result !== undefined && (
+                        <span className={css.inlineTest} data-status={test.result.ok ? 'ok' : 'fail'}>
+                          {test.result.ok
+                            ? tt('servers.testingOk', { count: test.result.toolCount ?? 0, latency: test.result.latencyMs ?? 0 })
+                            : tt('servers.testingFail', { error: test.result.error ?? '' })}
+                        </span>
+                      )}
+                      {server.transportType !== 'stdio' && (
+                        <button
+                          type="button"
+                          className={css.linkButton}
+                          data-oauth
+                          disabled={authorizing === server.id}
+                          title={server.oauth?.authorized === true ? tt('servers.oauth.reauthorizeHint') : tt('servers.oauth.startHint')}
+                          onClick={() => { void authorize(server) }}
+                        >
+                          {authorizing === server.id ? tt('servers.oauth.authorizing') : server.oauth?.authorized === true ? tt('servers.oauth.reauthorize') : tt('servers.oauth.authorize')}
+                        </button>
+                      )}
+                      <button type="button" className={css.linkButton} onClick={() => { setDialog({ mode: 'edit', server }) }}>{tt('servers.edit')}</button>
+                      <button type="button" className={css.linkButton} data-danger onClick={() => { void remove(server) }}>{tt('servers.delete')}</button>
+                    </div>
+                  </td>
+                </tr>
+              )
+            })}
+          </tbody>
+        </table>
+      )}
+
+      {oauthDialog !== null && (
+        <OAuthAuthorizeDialog
+          api={api}
+          state={oauthDialog}
+          onClose={() => { setOauthDialog(null) }}
+          onDone={() => {
+            setOauthDialog(null)
+            void load()
+          }}
+        />
+      )}
+      {dialog !== null && (
+        <ServerFormDialog
+          api={api}
+          state={dialog}
+          onClose={() => { setDialog(null) }}
+          onSaved={() => {
+            setDialog(null)
+            void load()
+          }}
+          onError={message => { setError(message) }}
+        />
+      )}
+    </div>
+  )
+}

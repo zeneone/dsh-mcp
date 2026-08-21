@@ -1,1 +1,96 @@
-ewogICJuYW1lIjogImRzaC1tY3AiLAogICJkZXNjcmlwdGlvbiI6ICJNQ1Agc2VydmVyIG1hbmFnZXIgZm9yIHRoZSBkc2ggd2ViIEdVSTogYSBzZXJ2ZXIgbGlzdCBzdG9yZSAofi8uZHNoL2RzaC1tY3AuanNvbikgd2l0aCBhZGQvZWRpdC9kZWxldGUgYW5kIGVuYWJsZSB0b2dnbGVzLCBwZXItc2Vzc2lvbiBjb25uZWN0aW9uIHNlbGVjdGlvbiwgYW5kIHBlci1zZXNzaW9uIHNjb3BlZCB0b29sIHJlZ2lzdHJhdGlvbiAobWNwX188c2VydmVyPl9fPHRvb2w+KSBiYWNrZWQgYnkgdGhlIEBtb2RlbGNvbnRleHRwcm90b2NvbCBTREsuIEhvdC1wbHVnZ2FibGUg4oCUIG1vdW50ZWQgdmlhIHRoZSB3ZWIgcHJvZmlsZSBjb3JkaXMucGF0Y2gueW1sICsgYSBwcm9maWxlIGRlcGVuZGVuY3ksIG5vIGRzaCBzb3VyY2UgY2hhbmdlcy4iLAogICJ2ZXJzaW9uIjogIjAuMi4wIiwKICAidHlwZSI6ICJtb2R1bGUiLAogICJwYWNrYWdlTWFuYWdlciI6ICJwbnBtQDExLjIxLjAiLAogICJlbmdpbmVzIjogewogICAgIm5vZGUiOiAiXjIyLjE5LjAgfHwgPj0yNC4wLjAiCiAgfSwKICAibWFpbiI6ICJsaWIvaW5kZXguanMiLAogICJ0eXBlcyI6ICJsaWIvdHlwZXMvaW5kZXguZC50cyIsCiAgImV4cG9ydHMiOiB7CiAgICAiLiI6IHsKICAgICAgInR5cGVzIjogIi4vbGliL3R5cGVzL2luZGV4LmQudHMiLAogICAgICAiZGVmYXVsdCI6ICIuL2xpYi9pbmRleC5qcyIKICAgIH0sCiAgICAiLi9jbGllbnQiOiB7CiAgICAgICJ0eXBlcyI6ICIuL2xpYi90eXBlcy9jbGllbnQvaW5kZXguZC50cyIsCiAgICAgICJkZWZhdWx0IjogIi4vbGliL2NsaWVudC5qcyIKICAgIH0sCiAgICAiLi9zcmMvKiI6ICIuL3NyYy8qIiwKICAgICIuL3BhY2thZ2UuanNvbiI6ICIuL3BhY2thZ2UuanNvbiIsCiAgICAiLi9zdG9yZSI6IHsKICAgICAgInR5cGVzIjogIi4vbGliL3R5cGVzL3N0b3JlLmQudHMiLAogICAgICAiZGVmYXVsdCI6ICIuL2xpYi9zdG9yZS5qcyIKICAgIH0sCiAgICAiLi9lbmdpbmUvYnJpZGdlIjogewogICAgICAidHlwZXMiOiAiLi9saWIvdHlwZXMvZW5naW5lL2JyaWRnZS5kLnRzIiwKICAgICAgImRlZmF1bHQiOiAiLi9saWIvZW5naW5lL2JyaWRnZS5qcyIKICAgIH0KICB9LAogICJkc2giOiB7CiAgICAiYnVuZGxlIjogewogICAgICAicGF0Y2giOiAiLi9jb3JkaXMucGF0Y2gueW1sIgogICAgfSwKICAgICJjbGllbnQiOiB7CiAgICAgICJpbmplY3QiOiBbCiAgICAgICAgIkBkZWVwc2Vlay1haS9kc2gtY2xpZW50LXJ1bnRpbWUiLAogICAgICAgICJAZGVlcHNlZWstYWkvZHNoLWNsaWVudC1jb25uZWN0aW9uIiwKICAgICAgICAiQGRlZXBzZWVrLWFpL2RzaC1jbGllbnQtdWktc2V0dGluZ3MiCiAgICAgIF0sCiAgICAgICJwbGF0Zm9ybSI6ICJ3ZWIiCiAgICB9CiAgfSwKICAic2NyaXB0cyI6IHsKICAgICJidWlsZCI6ICJ0c2MgLXAgdHNjb25maWcuYnVpbGQuanNvbiAmJiB0c2MgLXAgdHNjb25maWcuYnVpbGQtY2xpZW50Lmpzb24gJiYgdHNkb3duIiwKICAgICJidW5kbGUiOiAidHNkb3duIiwKICAgICJ3YXRjaCI6ICJ0c2Rvd24gLS13YXRjaCIsCiAgICAidHlwZWNoZWNrIjogInRzYyAtLW5vRW1pdCAtcCB0c2NvbmZpZy5qc29uICYmIHRzYyAtLW5vRW1pdCAtcCB0c2NvbmZpZy5jbGllbnQuanNvbiIsCiAgICAidGVzdCI6ICJ2aXRlc3QgcnVuIgogIH0sCiAgImRlcGVuZGVuY2llcyI6IHsKICAgICJAbW9kZWxjb250ZXh0cHJvdG9jb2wvc2RrIjogIl4xLjMwLjAiLAogICAgInpvZCI6ICJeNC40LjMiCiAgfSwKICAicGVlckRlcGVuZGVuY2llcyI6IHsKICAgICJyZWFjdCI6ICJeMTguMi4wIiwKICAgICJyZWFjdC1kb20iOiAiXjE4LjIuMCIKICB9LAogICJkZXZEZXBlbmRlbmNpZXMiOiB7CiAgICAiQGRlZXBzZWVrLWFpL2NvcmRpcyI6ICJeNC4wLjEiLAogICAgIkBkZWVwc2Vlay1haS9kc2gtYWdlbnQiOiAiMC4xLjAtcmMuNyIsCiAgICAiQGRlZXBzZWVrLWFpL2RzaC1jbGllbnQtbG9jYWxlIjogIjAuMS4wLXJjLjciLAogICAgIkBkZWVwc2Vlay1haS9kc2gtY2xpZW50LXJ1bnRpbWUiOiAiMC4xLjAtcmMuNyIsCiAgICAiQGRlZXBzZWVrLWFpL2RzaC1jbGllbnQtdWktc2xvdHMiOiAiMC4xLjAtcmMuNyIsCiAgICAiQGRlZXBzZWVrLWFpL2RzaC1ob3N0LXdlYnNlcnZlciI6ICIwLjEuMC1yYy43IiwKICAgICJAZGVlcHNlZWstYWkvZHNoLWxsbSI6ICIwLjEuMC1yYy43IiwKICAgICJAZGVlcHNlZWstYWkvZHNoLXNlc3Npb24iOiAiMC4xLjAtcmMuNyIsCiAgICAiQGRlZXBzZWVrLWFpL2RzaC1zZXR0aW5ncyI6ICIwLjEuMC1yYy43IiwKICAgICJAZGVlcHNlZWstYWkvZHNoLXN5c3RlbS1wcm9tcHQiOiAiMC4xLjAtcmMuNyIsCiAgICAiQGRlZXBzZWVrLWFpL2RzaC10b29scyI6ICIwLjEuMC1yYy43IiwKICAgICJAdHlwZXMvbm9kZSI6ICJeMjIuMjAuMCIsCiAgICAiQHR5cGVzL3JlYWN0IjogIn4xOC4zLjEiLAogICAgIkB0eXBlcy9yZWFjdC1kb20iOiAiXjE4LjMuNSIsCiAgICAibGlnaHRuaW5nY3NzIjogIjEuMzIuMCIsCiAgICAicmVhY3QiOiAiXjE4LjMuMSIsCiAgICAicmVhY3QtZG9tIjogIl4xOC4zLjEiLAogICAgInRzZG93biI6ICIwLjIyLjIiLAogICAgInR5cGVzY3JpcHQiOiAifjUuNy4yIiwKICAgICJAZGVlcHNlZWstYWkvc2NoZW1hc3RlcnkiOiAiMy4xOC4xIiwKICAgICJ2aXRlc3QiOiAiXjMuMC4wIiwKICAgICJAZGVlcHNlZWstYWkvZHNoLWNsaWVudC11aS1zZXR0aW5ncyI6ICIwLjEuMC1yYy43IiwKICAgICJAZGVlcHNlZWstYWkvZHNoLWNsaWVudC11aS1jb252ZXJzYXRpb24iOiAiMC4xLjAtcmMuNyIsCiAgICAiQGRlZXBzZWVrLWFpL2RzaC1icmFuZCI6ICIwLjEuMC1yYy43IgogIH0sCiAgImZpbGVzIjogWwogICAgImxpYi8qKi8qLmpzIiwKICAgICJsaWIvKiovKi5qcy5tYXAiLAogICAgImxpYi8qKi8qLmQudHMiLAogICAgImxpYi8qKi8qLmQudHMubWFwIiwKICAgICJzcmMiLAogICAgImNvcmRpcy5wYXRjaC55bWwiLAogICAgIlJFQURNRS5tZCIKICBdLAogICJsaWNlbnNlIjogIkFwYWNoZS0yLjAiCn0=
+{
+  "name": "dsh-mcp",
+  "description": "MCP server manager for the dsh web GUI: a server list store (~/.dsh/dsh-mcp.json) with add/edit/delete and enable toggles, per-session connection selection, and per-session scoped tool registration (mcp__<server>__<tool>) backed by the @modelcontextprotocol SDK. Hot-pluggable — mounted via the web profile cordis.patch.yml + a profile dependency, no dsh source changes.",
+  "version": "0.2.0",
+  "type": "module",
+  "packageManager": "pnpm@11.21.0",
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./store": {
+      "types": "./lib/types/store.d.ts",
+      "default": "./lib/store.js"
+    },
+    "./engine/bridge": {
+      "types": "./lib/types/engine/bridge.d.ts",
+      "default": "./lib/engine/bridge.js"
+    }
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && tsc -p tsconfig.build-client.json && tsdown",
+    "bundle": "tsdown",
+    "watch": "tsdown --watch",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.client.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.4.3"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-agent": "0.1.0-rc.7",
+    "@deepseek-ai/dsh-client-locale": "0.1.0-rc.7",
+    "@deepseek-ai/dsh-client-runtime": "0.1.0-rc.7",
+    "@deepseek-ai/dsh-client-ui-slots": "0.1.0-rc.7",
+    "@deepseek-ai/dsh-host-webserver": "0.1.0-rc.7",
+    "@deepseek-ai/dsh-llm": "0.1.0-rc.7",
+    "@deepseek-ai/dsh-session": "0.1.0-rc.7",
+    "@deepseek-ai/dsh-settings": "0.1.0-rc.7",
+    "@deepseek-ai/dsh-system-prompt": "0.1.0-rc.7",
+    "@deepseek-ai/dsh-tools": "0.1.0-rc.7",
+    "@types/node": "^22.20.0",
+    "@types/react": "~18.3.1",
+    "@types/react-dom": "^18.3.5",
+    "lightningcss": "1.32.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tsdown": "0.22.2",
+    "typescript": "~5.7.2",
+    "@deepseek-ai/schemastery": "3.18.1",
+    "vitest": "^3.0.0",
+    "@deepseek-ai/dsh-client-ui-settings": "0.1.0-rc.7",
+    "@deepseek-ai/dsh-client-ui-conversation": "0.1.0-rc.7",
+    "@deepseek-ai/dsh-brand": "0.1.0-rc.7"
+  },
+  "files": [
+    "lib/**/*.js",
+    "lib/**/*.js.map",
+    "lib/**/*.d.ts",
+    "lib/**/*.d.ts.map",
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "license": "Apache-2.0"
+}

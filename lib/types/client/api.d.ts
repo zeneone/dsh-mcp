@@ -1,1 +1,38 @@
-LyoqCiAqIEJyb3dzZXItc2lkZSBBUEkgY2xpZW50IGZvciB0aGUgL2FwaS9kc2gtbWNwIHJvdXRlIGZhbWlseS4gVGhlIG9ubHkgZGF0YQogKiBhY2Nlc3MgcGF0aCB0aGUgcGFuZWwgY29tcG9uZW50cyB1c2Ug4oCUIHBsYWluIGZldGNoLCBzYW1lIG9yaWdpbi4KICovCmltcG9ydCB7IHR5cGUgTWNwU2VydmVyRW50cnksIHR5cGUgTWNwU2VydmVyUGF5bG9hZCwgdHlwZSBNY3BTZXJ2ZXJTdW1tYXJ5LCB0eXBlIE9BdXRoU3RhcnRSZXN1bHQsIHR5cGUgT0F1dGhTdGF0dXNSZXN1bHQsIHR5cGUgVGVzdFJlc3VsdCB9IGZyb20gJy4uL3Byb3RvY29sLnRzJzsKLyoqIEVycm9yIGNhcnJ5aW5nIHRoZSByb3V0ZSdzIEpTT04gZXJyb3IgbWVzc2FnZS4gKi8KZXhwb3J0IGRlY2xhcmUgY2xhc3MgTWNwQXBpRXJyb3IgZXh0ZW5kcyBFcnJvciB7CiAgICBjb25zdHJ1Y3RvcihtZXNzYWdlOiBzdHJpbmcpOwp9Ci8qKiBUaGUgYnJvd3NlciBoYWxmJ3Mgb25seSBkYXRhIGVudHJ5IHBvaW50LiAqLwpleHBvcnQgZGVjbGFyZSBjbGFzcyBNY3BBcGkgewogICAgbGlzdFNlcnZlcnMoKTogUHJvbWlzZTxNY3BTZXJ2ZXJTdW1tYXJ5W10+OwogICAgY3JlYXRlU2VydmVyKHBheWxvYWQ6IE1jcFNlcnZlclBheWxvYWQpOiBQcm9taXNlPE1jcFNlcnZlclN1bW1hcnk+OwogICAgdXBkYXRlU2VydmVyKGlkOiBzdHJpbmcsIHBhdGNoOiBNY3BTZXJ2ZXJQYXlsb2FkKTogUHJvbWlzZTxNY3BTZXJ2ZXJTdW1tYXJ5PjsKICAgIGRlbGV0ZVNlcnZlcihpZDogc3RyaW5nKTogUHJvbWlzZTx2b2lkPjsKICAgIC8qKgogICAgICogRmV0Y2ggb25lIHNlcnZlcidzIEZVTEwgc3RvcmVkIGVudHJ5ICh0cmFuc3BvcnQgc2VjcmV0cyBpbmNsdWRlZCkgZm9yIHRoZQogICAgICogZWRpdCBkaWFsb2cgcHJlZmlsbCBhbmQgdGhlIEpTT04gdmlldy4gTG9vcGJhY2stb25seSByb3V0ZS4KICAgICAqLwogICAgZ2V0U2VydmVyRGV0YWlsKGlkOiBzdHJpbmcpOiBQcm9taXNlPE1jcFNlcnZlckVudHJ5PjsKICAgIHRlc3RTZXJ2ZXIoaWQ6IHN0cmluZyk6IFByb21pc2U8VGVzdFJlc3VsdD47CiAgICAvKiogU3RhcnQgYSBicm93c2VyIE9BdXRoIGF1dGhvcml6YXRpb24gZmxvdyBmb3Igb25lIHNlcnZlci4gKi8KICAgIHN0YXJ0T0F1dGgoc2VydmVySWQ6IHN0cmluZyk6IFByb21pc2U8T0F1dGhTdGFydFJlc3VsdD47CiAgICAvKiogUG9sbCBvbmUgc2VydmVyJ3MgT0F1dGggYXV0aG9yaXphdGlvbiBzdGF0dXMuICovCiAgICBvYXV0aFN0YXR1cyhzZXJ2ZXJJZDogc3RyaW5nKTogUHJvbWlzZTxPQXV0aFN0YXR1c1Jlc3VsdD47CiAgICAvKiogRHJvcCBvbmUgc2VydmVyJ3MgT0F1dGggc2Vzc2lvbiAoY2xpZW50ICsgdG9rZW5zKS4gKi8KICAgIHJlc2V0T0F1dGgoc2VydmVySWQ6IHN0cmluZyk6IFByb21pc2U8dm9pZD47CiAgICBnZXRTZXNzaW9uU2VsZWN0aW9uKHNlc3Npb246IHN0cmluZyk6IFByb21pc2U8ewogICAgICAgIHNlcnZlcklkczogc3RyaW5nW10gfCBudWxsOwogICAgICAgIGRlZmF1bHRTZXJ2ZXJJZHM6IHN0cmluZ1tdOwogICAgfT47CiAgICBzZXRTZXNzaW9uU2VsZWN0aW9uKHNlc3Npb246IHN0cmluZywgc2VydmVySWRzOiBzdHJpbmdbXSk6IFByb21pc2U8ewogICAgICAgIHNlcnZlcklkczogc3RyaW5nW107CiAgICB9PjsKICAgIGNsZWFyU2Vzc2lvblNlbGVjdGlvbihzZXNzaW9uOiBzdHJpbmcpOiBQcm9taXNlPHsKICAgICAgICBzZXJ2ZXJJZHM6IHN0cmluZ1tdOwogICAgfT47Cn0K
+/**
+ * Browser-side API client for the /api/dsh-mcp route family. The only data
+ * access path the panel components use — plain fetch, same origin.
+ */
+import { type McpServerEntry, type McpServerPayload, type McpServerSummary, type OAuthStartResult, type OAuthStatusResult, type TestResult } from '../protocol.ts';
+/** Error carrying the route's JSON error message. */
+export declare class McpApiError extends Error {
+    constructor(message: string);
+}
+/** The browser half's only data entry point. */
+export declare class McpApi {
+    listServers(): Promise<McpServerSummary[]>;
+    createServer(payload: McpServerPayload): Promise<McpServerSummary>;
+    updateServer(id: string, patch: McpServerPayload): Promise<McpServerSummary>;
+    deleteServer(id: string): Promise<void>;
+    /**
+     * Fetch one server's FULL stored entry (transport secrets included) for the
+     * edit dialog prefill and the JSON view. Loopback-only route.
+     */
+    getServerDetail(id: string): Promise<McpServerEntry>;
+    testServer(id: string): Promise<TestResult>;
+    /** Start a browser OAuth authorization flow for one server. */
+    startOAuth(serverId: string): Promise<OAuthStartResult>;
+    /** Poll one server's OAuth authorization status. */
+    oauthStatus(serverId: string): Promise<OAuthStatusResult>;
+    /** Drop one server's OAuth session (client + tokens). */
+    resetOAuth(serverId: string): Promise<void>;
+    getSessionSelection(session: string): Promise<{
+        serverIds: string[] | null;
+        defaultServerIds: string[];
+    }>;
+    setSessionSelection(session: string, serverIds: string[]): Promise<{
+        serverIds: string[];
+    }>;
+    clearSessionSelection(session: string): Promise<{
+        serverIds: string[];
+    }>;
+}

@@ -1,1 +1,171 @@
-LyoqCiAqIFdpcmUgY29udHJhY3QgYmV0d2VlbiB0aGUgaG9zdCBoYWxmIChyb3V0ZXMudHMpIGFuZCB0aGUgYnJvd3NlciBoYWxmCiAqIChjbGllbnQvYXBpLnRzKS4gUHVyZSB0eXBlcyBvbmx5IOKAlCBpbXBvcnRlZCBieSBib3RoIGhhbHZlcywgYnVuZGxlZCBpbnRvCiAqIGVhY2gsIG5vIHJ1bnRpbWUgaWRlbnRpdHkgdG8gc2hhcmUuCiAqLwoKLyoqIFRyYW5zcG9ydCBmbGF2b3IgZm9yIG9uZSBNQ1Agc2VydmVyIGNvbm5lY3Rpb24uICovCmV4cG9ydCB0eXBlIE1jcFRyYW5zcG9ydFR5cGUgPSAnc3RkaW8nIHwgJ3N0cmVhbWFibGUtaHR0cCcgfCAnc3NlJwoKLyoqIENoaWxkLXByb2Nlc3Mgc3RkaW8gdHJhbnNwb3J0IGNvbmZpZ3VyYXRpb24uICovCmV4cG9ydCBpbnRlcmZhY2UgU3RkaW9UcmFuc3BvcnRDb25maWcgewogIHR5cGU6ICdzdGRpbycKICAvKiogRXhlY3V0YWJsZSB1c2VkIHRvIHN0YXJ0IHRoZSBNQ1Agc2VydmVyLiAqLwogIGNvbW1hbmQ6IHN0cmluZwogIC8qKiBBcmd1bWVudHMgcGFzc2VkIGRpcmVjdGx5LCB3aXRob3V0IHNoZWxsIGludGVycG9sYXRpb24uICovCiAgYXJnczogc3RyaW5nW10KICAvKiogRXh0cmEgZW52IHZhcnMgbWVyZ2VkIG9uIHRvcCBvZiB0aGUgc2NydWJiZWQgYW1iaWVudCBlbnYuICovCiAgZW52OiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+CiAgLyoqIFdvcmtpbmcgZGlyZWN0b3J5IGZvciB0aGUgY2hpbGQgcHJvY2Vzcy4gKi8KICBjd2Q6IHN0cmluZwp9CgovKiogU3RyZWFtYWJsZSBIVFRQIChTU0UpIHRyYW5zcG9ydCBjb25maWd1cmF0aW9uLiAqLwpleHBvcnQgaW50ZXJmYWNlIFN0cmVhbWFibGVIdHRwVHJhbnNwb3J0Q29uZmlnIHsKICB0eXBlOiAnc3RyZWFtYWJsZS1odHRwJwogIC8qKiBNQ1AgZW5kcG9pbnQgVVJMLiAqLwogIHVybDogc3RyaW5nCiAgLyoqIEFkZGl0aW9uYWwgaGVhZGVycyBhdHRhY2hlZCB0byBNQ1AgcmVxdWVzdHMgKG1heSBjYXJyeSBBdXRob3JpemF0aW9uKS4gKi8KICBoZWFkZXJzOiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+Cn0KCi8qKiBMZWdhY3kgU2VydmVyLVNlbnQgRXZlbnRzIHRyYW5zcG9ydCAoU0RLIG1hcmtzIGl0IGRlcHJlY2F0ZWQsIGJ1dCBtYW55CiAqIHNlcnZlcnMgc3RpbGwgc3BlYWsgU1NFIG9ubHkg4oCUIHRoZSBicmlkZ2Uga2VlcHMgc3VwcG9ydGluZyBpdCkuICovCmV4cG9ydCBpbnRlcmZhY2UgU3NlVHJhbnNwb3J0Q29uZmlnIHsKICB0eXBlOiAnc3NlJwogIC8qKiBUaGUgU1NFIHN0cmVhbSBlbmRwb2ludCBVUkwgKHRoZSBjbGllbnQgUE9TVHMgbWVzc2FnZXMgdG8gaXRzIGAvbWVzc2FnZXNgKS4gKi8KICB1cmw6IHN0cmluZwogIC8qKiBBZGRpdGlvbmFsIGhlYWRlcnMgYXR0YWNoZWQgdG8gdGhlIFNTRSBHRVQgYW5kIG1lc3NhZ2UgUE9TVHMuICovCiAgaGVhZGVyczogUmVjb3JkPHN0cmluZywgc3RyaW5nPgp9CgovKiogT25lIHNlcnZlcidzIHRyYW5zcG9ydCBjb25maWd1cmF0aW9uLiAqLwpleHBvcnQgdHlwZSBNY3BUcmFuc3BvcnRDb25maWcgPSBTdGRpb1RyYW5zcG9ydENvbmZpZyB8IFN0cmVhbWFibGVIdHRwVHJhbnNwb3J0Q29uZmlnIHwgU3NlVHJhbnNwb3J0Q29uZmlnCgovKiogT0F1dGggYnJvd3NlciBhdXRob3JpemF0aW9uIGNvbmZpZ3VyYXRpb24gZm9yIG9uZSBzZXJ2ZXIuICovCmV4cG9ydCBpbnRlcmZhY2UgTWNwT0F1dGhDb25maWcgewogIC8qKiBXaGVuIHRydWUsIHRoZSBTREsgT0F1dGggZmxvdyBhdXRob3JpemVzIHRoaXMgc2VydmVyIHZpYSB0aGUgYnJvd3Nlci4gKi8KICBlbmFibGVkOiBib29sZWFuCn0KCi8qKiBPbmUgc3RvcmVkIE1DUCBzZXJ2ZXIgZW50cnkgKHRoZSB+Ly5kc2gvZHNoLW1jcC5qc29uIHN0b3JlIHNoYXBlKS4gKi8KZXhwb3J0IGludGVyZmFjZSBNY3BTZXJ2ZXJFbnRyeSB7CiAgLyoqCiAgICogU3RhYmxlLCB1bmlxdWUgbmFtZXNwYWNlIHVzZWQgaW4gbW9kZWwtZmFjaW5nIHRvb2wgbmFtZXMKICAgKiAoYG1jcF9fPGlkPl9fPHRvb2w+YCkuIExldHRlcnMsIGRpZ2l0cywgaHlwaGVucywgdW5kZXJzY29yZXM7IG1heCAzMi4KICAgKi8KICBpZDogc3RyaW5nCiAgLyoqIEh1bWFuLXJlYWRhYmxlIGRpc3BsYXkgbmFtZS4gKi8KICBuYW1lOiBzdHJpbmcKICAvKiogR2xvYmFsIG1hc3RlciBzd2l0Y2g6IGRpc2FibGVkIHNlcnZlcnMgYXJlIG5ldmVyIGNvbm5lY3RlZC4gKi8KICBlbmFibGVkOiBib29sZWFuCiAgdHJhbnNwb3J0OiBNY3BUcmFuc3BvcnRDb25maWcKICAvKioKICAgKiBPQXV0aCBicm93c2VyIGF1dGhvcml6YXRpb24gKEhUVFAvU1NFIHRyYW5zcG9ydHMgb25seSkuIFdoZW4gZW5hYmxlZCwKICAgKiBhIDQwMSBCZWFyZXIgY2hhbGxlbmdlIHRyaWdnZXJzIHRoZSBTREsgT0F1dGggZmxvdyBhbmQgdGhlIHN0b3JlZAogICAqIHRva2VucyBhcmUgYXR0YWNoZWQgYXMgYEF1dGhvcml6YXRpb246IEJlYXJlciA8dG9rZW4+YC4gVG9rZW5zIGxpdmUgaW4KICAgKiB+Ly5kc2gvZHNoLW1jcC1vYXV0aC88c2VydmVySWQ+Lmpzb24gKG5ldmVyIGluIHRoaXMgZmlsZSkuCiAgICovCiAgb2F1dGg/OiBNY3BPQXV0aENvbmZpZwogIC8qKiBQZXItdG9vbC1jYWxsIHRpbWVvdXQgaW4gbWlsbGlzZWNvbmRzIChkZWZhdWx0IDYwMDAwKS4gKi8KICB0b29sQ2FsbFRpbWVvdXRNczogbnVtYmVyCiAgY3JlYXRlZEF0OiBudW1iZXIKICB1cGRhdGVkQXQ6IG51bWJlcgp9CgovKiogU2VydmVyIGNyZWF0ZSBwYXlsb2FkIChjcmVhdGU6IGlkICsgdHJhbnNwb3J0IHJlcXVpcmVkKS4gKi8KZXhwb3J0IGludGVyZmFjZSBNY3BTZXJ2ZXJQYXlsb2FkIHsKICBpZD86IHN0cmluZwogIG5hbWU/OiBzdHJpbmcKICBlbmFibGVkPzogYm9vbGVhbgogIHRyYW5zcG9ydD86IE1jcFRyYW5zcG9ydENvbmZpZwogIHRvb2xDYWxsVGltZW91dE1zPzogbnVtYmVyCiAgLyoqIE9BdXRoIGF1dGhvcml6YXRpb24gY29uZmlndXJhdGlvbiAoSFRUUC9TU0UgdHJhbnNwb3J0cyBvbmx5KS4gKi8KICBvYXV0aD86IE1jcE9BdXRoQ29uZmlnCn0KCi8qKiBSdW50aW1lIGNvbm5lY3Rpb24gc3RhdGUgb2Ygb25lIHNlcnZlciwgdHJhY2tlZCBieSB0aGUgZW5naW5lLiAqLwpleHBvcnQgdHlwZSBNY3BTZXJ2ZXJTdGF0dXMgPSAnY29ubmVjdGluZycgfCAnY29ubmVjdGVkJyB8ICdyZWNvbm5lY3RpbmcnIHwgJ2ZhaWxlZCcgfCAnZGlzY29ubmVjdGVkJwoKLyoqCiAqIFB1YmxpYyAoc2VjcmV0LWZyZWUpIHByb2plY3Rpb24gb2YgYW4gZW50cnkgcGx1cyBsaXZlIHJ1bnRpbWUgc3RhdHVzLCBzYWZlCiAqIGZvciB0aGUgYnJvd3NlciBhbmQgYWdlbnQgc3VyZmFjZXMuIFRyYW5zcG9ydCBzZWNyZXRzIChzdGRpbyBlbnYgdmFsdWVzLAogKiBIVFRQIGhlYWRlciB2YWx1ZXMpIGFyZSBuZXZlciByZXR1cm5lZDsgdGhlIHN1bW1hcnkgbGlzdHMgdGhlaXIga2V5cy4KICovCmV4cG9ydCBpbnRlcmZhY2UgTWNwU2VydmVyU3VtbWFyeSB7CiAgaWQ6IHN0cmluZwogIG5hbWU6IHN0cmluZwogIGVuYWJsZWQ6IGJvb2xlYW4KICB0cmFuc3BvcnRUeXBlOiBNY3BUcmFuc3BvcnRUeXBlCiAgLyoqIHN0ZGlvOiBjb21tYW5kICsgYXJnIGNvdW50OyBodHRwOiB1cmwgKyBoZWFkZXIga2V5cyAobm8gdmFsdWVzKS4gKi8KICB0cmFuc3BvcnREZXRhaWw6IHsKICAgIGNvbW1hbmQ/OiBzdHJpbmcKICAgIGFyZ0NvdW50PzogbnVtYmVyCiAgICB1cmw/OiBzdHJpbmcKICAgIGhlYWRlcktleXM6IHN0cmluZ1tdCiAgfQogIHRvb2xDYWxsVGltZW91dE1zOiBudW1iZXIKICAvKiogUnVudGltZSBzdGF0dXMgZnJvbSB0aGUgZW5naW5lICgnJyB3aGVuIG5vIGxpdmUgZW5naW5lIHN0YXRlKS4gKi8KICBzdGF0dXM6IE1jcFNlcnZlclN0YXR1cyB8ICcnCiAgLyoqIE51bWJlciBvZiB0b29scyB0aGUgc2VydmVyIGN1cnJlbnRseSBleHBvc2VzICgwIHdoaWxlIG5vdCBjb25uZWN0ZWQpLiAqLwogIHRvb2xDb3VudDogbnVtYmVyCiAgLyoqIFJhdyB0b29sIG5hbWVzIHRoZSBzZXJ2ZXIgY3VycmVudGx5IGV4cG9zZXMgKGZvciB0aGUgdG9vbCBsaXN0IHBvcHVwKS4gKi8KICB0b29sTmFtZXM6IHN0cmluZ1tdCiAgLyoqIExhc3QgY29ubmVjdGlvbi9saXN0aW5nIGVycm9yIG1lc3NhZ2UgKHJ1bnRpbWUpLiAqLwogIGVycm9yPzogc3RyaW5nCiAgLyoqIE9BdXRoIGF1dGhvcml6YXRpb24gc3RhdGUgKHByZXNlbnQgb25jZSBjb25maWd1cmVkIG9uIHRoZSBlbnRyeSkuICovCiAgb2F1dGg/OiB7IGVuYWJsZWQ6IGJvb2xlYW47IGF1dGhvcml6ZWQ6IGJvb2xlYW4gfQogIGNyZWF0ZWRBdDogbnVtYmVyCiAgdXBkYXRlZEF0OiBudW1iZXIKfQoKLyoqIE9uZS1zaG90IGNvbm5lY3Rpb24gdGVzdCBvdXRjb21lLiAqLwpleHBvcnQgaW50ZXJmYWNlIFRlc3RSZXN1bHQgewogIG9rOiBib29sZWFuCiAgLyoqIE51bWJlciBvZiB0b29scyBsaXN0ZWQgd2hlbiB0aGUgY29ubmVjdGlvbiBzdWNjZWVkZWQuICovCiAgdG9vbENvdW50PzogbnVtYmVyCiAgbGF0ZW5jeU1zPzogbnVtYmVyCiAgZXJyb3I/OiBzdHJpbmcKfQoKLyoqIEpTT04gZXJyb3IgYm9keSB1c2VkIGJ5IGV2ZXJ5IHJvdXRlLiAqLwpleHBvcnQgaW50ZXJmYWNlIEFwaUVycm9yQm9keSB7CiAgZXJyb3I6IHN0cmluZwp9CgovKiogT0F1dGggZmxvdyBzdGF0ZXMgc3VyZmFjZWQgdG8gdGhlIEdVSS4gKi8KZXhwb3J0IHR5cGUgT0F1dGhGbG93U3RhdHVzID0gJ25vdC1jb25maWd1cmVkJyB8ICd1bmF1dGhvcml6ZWQnIHwgJ2F1dGhvcml6ZWQnIHwgJ3BlbmRpbmcnIHwgJ2NvbXBsZXRlZCcgfCAnZXJyb3InCgovKiogT25lIHNlcnZlcidzIE9BdXRoIGF1dGhvcml6YXRpb24gc3RhdHVzIChyb3V0ZSBwYXlsb2FkKS4gKi8KZXhwb3J0IGludGVyZmFjZSBPQXV0aFN0YXR1c1Jlc3VsdCB7CiAgc2VydmVySWQ6IHN0cmluZwogIGNvbmZpZ3VyZWQ6IGJvb2xlYW4KICBhdXRob3JpemVkOiBib29sZWFuCiAgc3RhdHVzOiBPQXV0aEZsb3dTdGF0dXMKICBlcnJvcj86IHN0cmluZwp9CgovKiogUmVzdWx0IG9mIHN0YXJ0aW5nIGFuIGF1dGhvcml6YXRpb24gZmxvdy4gKi8KZXhwb3J0IGludGVyZmFjZSBPQXV0aFN0YXJ0UmVzdWx0IHsKICBzdGF0dXM6ICdhdXRob3JpemVkJyB8ICdyZWRpcmVjdGVkJyB8ICdlcnJvcicKICAvKiogVGhlIGF1dGhvcml6YXRpb24gVVJMIHRvIG9wZW4gaW4gdGhlIGJyb3dzZXIgKHN0YXR1cyAncmVkaXJlY3RlZCcpLiAqLwogIGF1dGhvcml6YXRpb25Vcmw/OiBzdHJpbmcKICBlcnJvcj86IHN0cmluZwp9CgovKiogUm91dGUgcGF0aHMgdGhlIGNsaWVudCBjYWxscyAoc2hhcmVkIGxpdGVyYWxzKS4gKi8KZXhwb3J0IGNvbnN0IE1DUF9BUElfQkFTRSA9ICcvYXBpL2RzaC1tY3AnIGFzIGNvbnN0CgpleHBvcnQgY29uc3QgTUNQX0FQSSA9IHsKICBzZXJ2ZXJzOiBNQ1BfQVBJX0JBU0UgKyAnL3NlcnZlcnMnLAogIC8qKiBGdWxsIGVudHJ5IChpbmNsdWRpbmcgdHJhbnNwb3J0IHNlY3JldHMpIOKAlCBsb29wYmFjay1vbmx5IGRldGFpbCBmZXRjaCBmb3IgdGhlIGVkaXQgZGlhbG9nLiAqLwogIHNlcnZlcnNEZXRhaWw6IE1DUF9BUElfQkFTRSArICcvc2VydmVycy9kZXRhaWwnLAogIHRlc3Q6IE1DUF9BUElfQkFTRSArICcvc2VydmVycy90ZXN0JywKICBzZXNzaW9uU2VsZWN0aW9uOiBNQ1BfQVBJX0JBU0UgKyAnL3Nlc3Npb24tc2VsZWN0aW9uJywKICAvKiogU3RhcnQgYSBicm93c2VyIE9BdXRoIGF1dGhvcml6YXRpb24gZmxvdyBmb3Igb25lIHNlcnZlci4gKi8KICBvYXV0aFN0YXJ0OiBNQ1BfQVBJX0JBU0UgKyAnL29hdXRoL3N0YXJ0JywKICAvKiogUG9sbCBvbmUgc2VydmVyJ3MgT0F1dGggYXV0aG9yaXphdGlvbiBzdGF0dXMuICovCiAgb2F1dGhTdGF0dXM6IE1DUF9BUElfQkFTRSArICcvb2F1dGgvc3RhdHVzJywKICAvKiogRHJvcCBvbmUgc2VydmVyJ3MgT0F1dGggc2Vzc2lvbiAoY2xpZW50ICsgdG9rZW5zKS4gKi8KICBvYXV0aFJlc2V0OiBNQ1BfQVBJX0JBU0UgKyAnL29hdXRoL3Jlc2V0JywKfSBhcyBjb25zdA==
+/**
+ * Wire contract between the host half (routes.ts) and the browser half
+ * (client/api.ts). Pure types only — imported by both halves, bundled into
+ * each, no runtime identity to share.
+ */
+
+/** Transport flavor for one MCP server connection. */
+export type McpTransportType = 'stdio' | 'streamable-http' | 'sse'
+
+/** Child-process stdio transport configuration. */
+export interface StdioTransportConfig {
+  type: 'stdio'
+  /** Executable used to start the MCP server. */
+  command: string
+  /** Arguments passed directly, without shell interpolation. */
+  args: string[]
+  /** Extra env vars merged on top of the scrubbed ambient env. */
+  env: Record<string, string>
+  /** Working directory for the child process. */
+  cwd: string
+}
+
+/** Streamable HTTP (SSE) transport configuration. */
+export interface StreamableHttpTransportConfig {
+  type: 'streamable-http'
+  /** MCP endpoint URL. */
+  url: string
+  /** Additional headers attached to MCP requests (may carry Authorization). */
+  headers: Record<string, string>
+}
+
+/** Legacy Server-Sent Events transport (SDK marks it deprecated, but many
+ * servers still speak SSE only — the bridge keeps supporting it). */
+export interface SseTransportConfig {
+  type: 'sse'
+  /** The SSE stream endpoint URL (the client POSTs messages to its `/messages`). */
+  url: string
+  /** Additional headers attached to the SSE GET and message POSTs. */
+  headers: Record<string, string>
+}
+
+/** One server's transport configuration. */
+export type McpTransportConfig = StdioTransportConfig | StreamableHttpTransportConfig | SseTransportConfig
+
+/** OAuth browser authorization configuration for one server. */
+export interface McpOAuthConfig {
+  /** When true, the SDK OAuth flow authorizes this server via the browser. */
+  enabled: boolean
+}
+
+/** One stored MCP server entry (the ~/.dsh/dsh-mcp.json store shape). */
+export interface McpServerEntry {
+  /**
+   * Stable, unique namespace used in model-facing tool names
+   * (`mcp__<id>__<tool>`). Letters, digits, hyphens, underscores; max 32.
+   */
+  id: string
+  /** Human-readable display name. */
+  name: string
+  /** Global master switch: disabled servers are never connected. */
+  enabled: boolean
+  transport: McpTransportConfig
+  /**
+   * OAuth browser authorization (HTTP/SSE transports only). When enabled,
+   * a 401 Bearer challenge triggers the SDK OAuth flow and the stored
+   * tokens are attached as `Authorization: Bearer <token>`. Tokens live in
+   * ~/.dsh/dsh-mcp-oauth/<serverId>.json (never in this file).
+   */
+  oauth?: McpOAuthConfig
+  /** Per-tool-call timeout in milliseconds (default 60000). */
+  toolCallTimeoutMs: number
+  createdAt: number
+  updatedAt: number
+}
+
+/** Server create payload (create: id + transport required). */
+export interface McpServerPayload {
+  id?: string
+  name?: string
+  enabled?: boolean
+  transport?: McpTransportConfig
+  toolCallTimeoutMs?: number
+  /** OAuth authorization configuration (HTTP/SSE transports only). */
+  oauth?: McpOAuthConfig
+}
+
+/** Runtime connection state of one server, tracked by the engine. */
+export type McpServerStatus = 'connecting' | 'connected' | 'reconnecting' | 'failed' | 'disconnected'
+
+/**
+ * Public (secret-free) projection of an entry plus live runtime status, safe
+ * for the browser and agent surfaces. Transport secrets (stdio env values,
+ * HTTP header values) are never returned; the summary lists their keys.
+ */
+export interface McpServerSummary {
+  id: string
+  name: string
+  enabled: boolean
+  transportType: McpTransportType
+  /** stdio: command + arg count; http: url + header keys (no values). */
+  transportDetail: {
+    command?: string
+    argCount?: number
+    url?: string
+    headerKeys: string[]
+  }
+  toolCallTimeoutMs: number
+  /** Runtime status from the engine ('' when no live engine state). */
+  status: McpServerStatus | ''
+  /** Number of tools the server currently exposes (0 while not connected). */
+  toolCount: number
+  /** Raw tool names the server currently exposes (for the tool list popup). */
+  toolNames: string[]
+  /** Last connection/listing error message (runtime). */
+  error?: string
+  /** OAuth authorization state (present once configured on the entry). */
+  oauth?: { enabled: boolean; authorized: boolean }
+  createdAt: number
+  updatedAt: number
+}
+
+/** One-shot connection test outcome. */
+export interface TestResult {
+  ok: boolean
+  /** Number of tools listed when the connection succeeded. */
+  toolCount?: number
+  latencyMs?: number
+  error?: string
+}
+
+/** JSON error body used by every route. */
+export interface ApiErrorBody {
+  error: string
+}
+
+/** OAuth flow states surfaced to the GUI. */
+export type OAuthFlowStatus = 'not-configured' | 'unauthorized' | 'authorized' | 'pending' | 'completed' | 'error'
+
+/** One server's OAuth authorization status (route payload). */
+export interface OAuthStatusResult {
+  serverId: string
+  configured: boolean
+  authorized: boolean
+  status: OAuthFlowStatus
+  error?: string
+}
+
+/** Result of starting an authorization flow. */
+export interface OAuthStartResult {
+  status: 'authorized' | 'redirected' | 'error'
+  /** The authorization URL to open in the browser (status 'redirected'). */
+  authorizationUrl?: string
+  error?: string
+}
+
+/** Route paths the client calls (shared literals). */
+export const MCP_API_BASE = '/api/dsh-mcp' as const
+
+export const MCP_API = {
+  servers: MCP_API_BASE + '/servers',
+  /** Full entry (including transport secrets) — loopback-only detail fetch for the edit dialog. */
+  serversDetail: MCP_API_BASE + '/servers/detail',
+  test: MCP_API_BASE + '/servers/test',
+  sessionSelection: MCP_API_BASE + '/session-selection',
+  /** Start a browser OAuth authorization flow for one server. */
+  oauthStart: MCP_API_BASE + '/oauth/start',
+  /** Poll one server's OAuth authorization status. */
+  oauthStatus: MCP_API_BASE + '/oauth/status',
+  /** Drop one server's OAuth session (client + tokens). */
+  oauthReset: MCP_API_BASE + '/oauth/reset',
+} as const

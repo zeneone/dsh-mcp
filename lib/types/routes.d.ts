@@ -1,1 +1,21 @@
-LyoqCiAqIFRoZSAvYXBpL2RzaC1tY3Agcm91dGUgZmFtaWx5OiBzZXJ2ZXIgQ1JVRCwgY29ubmVjdGlvbiB0ZXN0LCBhbmQgcGVyLXNlc3Npb24KICogc2VsZWN0aW9uLiBFdmVyeSByb3V0ZSBjYXJyaWVzIGEgbG9vcGJhY2stb25seSB0cnVzdCBmZW5jZSAocGx1cyBicm93c2VyCiAqIHNhbWUtb3JpZ2luIG1hcmtlcnMpIOKAlCB0aGVzZSBlbmRwb2ludHMgc3Bhd24gY2hpbGQgcHJvY2Vzc2VzIGFuZCBtYWtlCiAqIG5ldHdvcmsgcmVxdWVzdHMsIHNvIExBTi1leHBvc2VkIGRzaCB3ZWIgZGVwbG95bWVudHMgbXVzdCBub3Qgc2VydmUgdGhlbS4KICovCmltcG9ydCB0eXBlIHsgV2ViUm91dGUgfSBmcm9tICdAZGVlcHNlZWstYWkvZHNoLWhvc3Qtd2Vic2VydmVyJzsKaW1wb3J0IHR5cGUgeyBNY3BFbmdpbmUgfSBmcm9tICcuL2VuZ2luZS50cyc7CmltcG9ydCB0eXBlIHsgTWNwU2VydmVyU3RvcmUgfSBmcm9tICcuL3N0b3JlLnRzJzsKLyoqIFJvdXRlIGZhbWlseSBkZXBlbmRlbmNpZXMuICovCmV4cG9ydCBpbnRlcmZhY2UgTWNwUm91dGVzRGVwcyB7CiAgICBzdG9yZTogTWNwU2VydmVyU3RvcmU7CiAgICBlbmdpbmU6IE1jcEVuZ2luZTsKICAgIG9hdXRoOiBpbXBvcnQoJy4vb2F1dGgudHMnKS5NY3BPQXV0aFNlcnZpY2U7Cn0KLyoqCiAqIEJ1aWxkIGV2ZXJ5IC9hcGkvZHNoLW1jcCByb3V0ZSAoZXhhY3QgcGF0aHMpLgogKiBAcGFyYW0gZGVwcyAtIHN0b3JlIGFuZCBlbmdpbmUuCiAqIEByZXR1cm5zIHRoZSByb3V0ZSBsaXN0LgogKi8KZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gbWFrZVJvdXRlcyhkZXBzOiBNY3BSb3V0ZXNEZXBzKTogV2ViUm91dGVbXTsK
+/**
+ * The /api/dsh-mcp route family: server CRUD, connection test, and per-session
+ * selection. Every route carries a loopback-only trust fence (plus browser
+ * same-origin markers) — these endpoints spawn child processes and make
+ * network requests, so LAN-exposed dsh web deployments must not serve them.
+ */
+import type { WebRoute } from '@deepseek-ai/dsh-host-webserver';
+import type { McpEngine } from './engine.ts';
+import type { McpServerStore } from './store.ts';
+/** Route family dependencies. */
+export interface McpRoutesDeps {
+    store: McpServerStore;
+    engine: McpEngine;
+    oauth: import('./oauth.ts').McpOAuthService;
+}
+/**
+ * Build every /api/dsh-mcp route (exact paths).
+ * @param deps - store and engine.
+ * @returns the route list.
+ */
+export declare function makeRoutes(deps: McpRoutesDeps): WebRoute[];

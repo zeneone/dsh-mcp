@@ -1,1 +1,12 @@
-IyBkc2gtbWNwIGJ1bmRsZSBwYXRjaDogaW5zZXJ0cyB0aGUgZHVhbC1mYWNlIHBsdWdpbiByb3cgaW50byB0aGUgd2ViCiMgcHJvZmlsZSByb3N0ZXIuIEFwcGxpZWQgYXMgYSBwcm9maWxlIGJ1bmRsZSBsYXllciAodGhlIGBkc2guYnVuZGxlLnBhdGNoYAojIG1hbmlmZXN0IGZpZWxkKSBvdmVyIGRzaC1iYXNlOyBhY3RpdmF0ZSB3aXRoCiMgICBkc2ggcGx1Z2luIC0tcHJvZmlsZSA8bmFtZT4gYWRkIGxpbms6PHBhdGgtdG8tdGhpcy1wYWNrYWdlPgojCiMgVGhlIHJvdyBpcyBhIGJhcmUgcGx1Z2luIGJ5IHBhY2thZ2UgbmFtZTogdGhlIG5vZGUgaGFsZiAoZXhwb3J0cyAiLiIpIHJ1bnMKIyBpbiB0aGUgaG9zdCBwcm9jZXNzIChNQ1AgZW5naW5lLCAvYXBpL2RzaC1tY3Agcm91dGVzLCBhZ2VudCB0b29scyksIGFuZCB0aGUKIyBgZHNoLmNsaWVudGAgZGVjbGFyYXRpb24gaW4gcGFja2FnZS5qc29uIG1ha2VzIHRoZSBicm93c2VyIGhhbGYKIyAoZXhwb3J0cyAiLi9jbGllbnQiLCBzZXJ2ZWQgYXQgL3BsdWdpbnMvPGlkPi9jbGllbnQuanMpIGxvYWQgaW4gdGhlIHdlYiBHVUkuCi0gaW5zZXJ0OgogICAgLSBpZDogbWNwCiAgICAgIG5hbWU6ICdkc2gtbWNwJwo=
+# dsh-mcp bundle patch: inserts the dual-face plugin row into the web
+# profile roster. Applied as a profile bundle layer (the `dsh.bundle.patch`
+# manifest field) over dsh-base; activate with
+#   dsh plugin --profile <name> add link:<path-to-this-package>
+#
+# The row is a bare plugin by package name: the node half (exports ".") runs
+# in the host process (MCP engine, /api/dsh-mcp routes, agent tools), and the
+# `dsh.client` declaration in package.json makes the browser half
+# (exports "./client", served at /plugins/<id>/client.js) load in the web GUI.
+- insert:
+    - id: mcp
+      name: 'dsh-mcp'

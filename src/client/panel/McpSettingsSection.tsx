@@ -1,1 +1,33 @@
-LyoqCiAqIFRoZSBNQ1Agc2V0dGluZ3MgcGFnZTogcmVuZGVyZWQgaW5zaWRlIHRoZSBzZXR0aW5ncyBzaWRlYmFyIG5hdmlnYXRpb24gYXMKICogdGhlICdtY3AnIHNlY3Rpb24uIEhvc3RzIHRoZSBzYW1lIHNlcnZlci1tYW5hZ2VtZW50ICsgcGVyLXNlc3Npb24gc2VsZWN0aW9uCiAqIHBhbmVsIHRoZSBwbHVnaW4gb3duczsgdGhlIHNldHRpbmdzIHNoZWxsIHByb3ZpZGVzIG5hdmlnYXRpb24sIHZpc2liaWxpdHksCiAqIGFuZCBjbG9zZS4KICovCmltcG9ydCB0eXBlIHsgUmVhY3ROb2RlIH0gZnJvbSAncmVhY3QnCmltcG9ydCB0eXBlIHsgUHJvcHNSdW50aW1lIH0gZnJvbSAnQGRlZXBzZWVrLWFpL2RzaC1jbGllbnQtdWktc2xvdHMnCi8vIE5hbWVkIGltcG9ydHMgbG9hZCB0aGUgR2xvYmFsU3RhbmRhcmRQcm9wcyBtZXJnZSAodXNlU2Vzc2lvbnMpLgppbXBvcnQgdHlwZSB7IFNlc3Npb25MaXN0U3RhdGUgfSBmcm9tICdAZGVlcHNlZWstYWkvZHNoLWNsaWVudC1ydW50aW1lL2NsaWVudCcKaW1wb3J0IHR5cGUgeyBNY3BBcGkgfSBmcm9tICcuLi9hcGkudHMnCmltcG9ydCB7IE1jcFBhbmVsIH0gZnJvbSAnLi9NY3BQYW5lbC50c3gnCmltcG9ydCBjc3MgZnJvbSAnLi9wYW5lbC5tb2R1bGUuY3NzJwoKLyoqIEluamVjdGVkIGJ1c2luZXNzIGZhY2U6IHRoZSBzaGFyZWQgQVBJIGNsaWVudC4gKi8KZXhwb3J0IGludGVyZmFjZSBNY3BTZXR0aW5nc0luamVjdGVkIHsKICBhcGk6IE1jcEFwaQp9CgovKiogUHJvcHMgdGhlIHNldHRpbmdzIHNoZWxsIGJpbmRzLiAqLwpleHBvcnQgdHlwZSBNY3BTZXR0aW5nc1NlY3Rpb25Qcm9wcyA9CiAgUHJvcHNSdW50aW1lPCdzZXR0aW5ncy5zZWN0aW9uJz4KICAmIE1jcFNldHRpbmdzSW5qZWN0ZWQKCi8qKiBUaGUgTUNQIHNldHRpbmdzIHBhZ2UgYm9keS4gKi8KZXhwb3J0IGZ1bmN0aW9uIE1jcFNldHRpbmdzU2VjdGlvbihwcm9wczogTWNwU2V0dGluZ3NTZWN0aW9uUHJvcHMpOiBSZWFjdE5vZGUgewogIGNvbnN0IHsgYXBpLCB1c2VTZXNzaW9ucyB9ID0gcHJvcHMKICByZXR1cm4gKAogICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5zZXR0aW5nc1BhZ2V9PgogICAgICA8TWNwUGFuZWwgYXBpPXthcGl9IHVzZVNlc3Npb25zPXt1c2VTZXNzaW9uc30gLz4KICAgIDwvZGl2PgogICkKfQo=
+/**
+ * The MCP settings page: rendered inside the settings sidebar navigation as
+ * the 'mcp' section. Hosts the same server-management + per-session selection
+ * panel the plugin owns; the settings shell provides navigation, visibility,
+ * and close.
+ */
+import type { ReactNode } from 'react'
+import type { PropsRuntime } from '@deepseek-ai/dsh-client-ui-slots'
+// Named imports load the GlobalStandardProps merge (useSessions).
+import type { SessionListState } from '@deepseek-ai/dsh-client-runtime/client'
+import type { McpApi } from '../api.ts'
+import { McpPanel } from './McpPanel.tsx'
+import css from './panel.module.css'
+
+/** Injected business face: the shared API client. */
+export interface McpSettingsInjected {
+  api: McpApi
+}
+
+/** Props the settings shell binds. */
+export type McpSettingsSectionProps =
+  PropsRuntime<'settings.section'>
+  & McpSettingsInjected
+
+/** The MCP settings page body. */
+export function McpSettingsSection(props: McpSettingsSectionProps): ReactNode {
+  const { api, useSessions } = props
+  return (
+    <div className={css.settingsPage}>
+      <McpPanel api={api} useSessions={useSessions} />
+    </div>
+  )
+}

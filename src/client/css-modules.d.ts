@@ -1,1 +1,5 @@
-LyoqIENTUyBNb2R1bGVzIGFtYmllbnQgZGVjbGFyYXRpb24gZm9yIHRoZSB0c2Rvd24gdmlydHVhbCBsb2FkZXIuICovCmRlY2xhcmUgbW9kdWxlICcqLm1vZHVsZS5jc3MnIHsKICBjb25zdCBjbGFzc2VzOiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+CiAgZXhwb3J0IGRlZmF1bHQgY2xhc3Nlcwp9Cg==
+/** CSS Modules ambient declaration for the tsdown virtual loader. */
+declare module '*.module.css' {
+  const classes: Record<string, string>
+  export default classes
+}

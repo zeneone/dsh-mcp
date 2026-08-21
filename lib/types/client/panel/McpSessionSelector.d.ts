@@ -1,1 +1,18 @@
-LyoqCiAqIFBlci1zZXNzaW9uIE1DUCBzZWxlY3RvciBpbiB0aGUgc2Vzc2lvbiBiYXIgKGNvbnZlcnNhdGlvbiBoZWFkZXIgYWN0aW9ucykuCiAqIFNob3dzIHRoZSBNQ1Agc2VydmVycyBhZGRlZCBpbiB0aGUgcGx1Z2luOyB0aGUgdXNlciBjaGVja3Mgd2hpY2ggb25lcyBUSElTCiAqIHNlc3Npb24gY29ubmVjdHMgdG8uIFVuc2VsZWN0ZWQgc2VydmVycyBhcmUgbm90IHVzZWQgaW4gdGhpcyBzZXNzaW9uICh0aGVpcgogKiB0b29scyBhcmUgbm90IHJlZ2lzdGVyZWQgZm9yIHRoaXMgc2Vzc2lvbidzIGFnZW50KS4gQ2hhbmdlcyBhcHBseQogKiBpbW1lZGlhdGVseSB0aHJvdWdoIHRoZSBob3N0IEFQSS4KICovCmltcG9ydCB7IHR5cGUgUmVhY3ROb2RlIH0gZnJvbSAncmVhY3QnOwppbXBvcnQgdHlwZSB7IFByb3BzUnVudGltZSB9IGZyb20gJ0BkZWVwc2Vlay1haS9kc2gtY2xpZW50LXVpLXNsb3RzJzsKaW1wb3J0IHR5cGUgeyBNY3BBcGkgfSBmcm9tICcuLi9hcGkudHMnOwovKiogSW5qZWN0ZWQgYnVzaW5lc3MgZmFjZTogdGhlIHNoYXJlZCBBUEkgY2xpZW50LiAqLwpleHBvcnQgaW50ZXJmYWNlIE1jcFNlc3Npb25JbmplY3RlZCB7CiAgICBhcGk6IE1jcEFwaTsKfQovKiogUHJvcHMgdGhlIHNlc3Npb24gaGVhZGVyIGJpbmRzLiAqLwpleHBvcnQgdHlwZSBNY3BTZXNzaW9uU2VsZWN0b3JQcm9wcyA9IFByb3BzUnVudGltZTwnY29udmVyc2F0aW9uLnNlc3Npb24uaGVhZGVyLmFjdGlvbnMnPiAmIE1jcFNlc3Npb25JbmplY3RlZDsKLyoqIFRoZSBzZXNzaW9uLWJhciBNQ1Agc2VsZWN0b3IuICovCmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIE1jcFNlc3Npb25TZWxlY3Rvcihwcm9wczogTWNwU2Vzc2lvblNlbGVjdG9yUHJvcHMpOiBSZWFjdE5vZGU7Cg==
+/**
+ * Per-session MCP selector in the session bar (conversation header actions).
+ * Shows the MCP servers added in the plugin; the user checks which ones THIS
+ * session connects to. Unselected servers are not used in this session (their
+ * tools are not registered for this session's agent). Changes apply
+ * immediately through the host API.
+ */
+import { type ReactNode } from 'react';
+import type { PropsRuntime } from '@deepseek-ai/dsh-client-ui-slots';
+import type { McpApi } from '../api.ts';
+/** Injected business face: the shared API client. */
+export interface McpSessionInjected {
+    api: McpApi;
+}
+/** Props the session header binds. */
+export type McpSessionSelectorProps = PropsRuntime<'conversation.session.header.actions'> & McpSessionInjected;
+/** The session-bar MCP selector. */
+export declare function McpSessionSelector(props: McpSessionSelectorProps): ReactNode;

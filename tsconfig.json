@@ -1,1 +1,8 @@
-ewogICJleHRlbmRzIjogIi4vdHNjb25maWcuYmFzZS5qc29uIiwKICAiY29tcGlsZXJPcHRpb25zIjogewogICAgInR5cGVzIjogWyJub2RlIl0KICB9LAogICJpbmNsdWRlIjogWyJzcmMvKiovKi50cyIsICJzcmMvKiovKi50c3giLCAidGVzdHMvKiovKi50cyIsICJ0ZXN0cy8qKi8qLnRzeCJdLAogICJleGNsdWRlIjogWyJzcmMvY2xpZW50Il0KfQo=
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"]
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "tests/**/*.ts", "tests/**/*.tsx"],
+  "exclude": ["src/client"]
+}

@@ -1,1 +1,13 @@
-LyoqCiAqIFNoYXJlZCBwYW5lbCBoZWxwZXJzOiB0aGUgYWN0aXZlLWRpY3Rpb25hcnkgcGljayAoZG9jdW1lbnQtbGFuZ3VhZ2UgYmFzZWQpCiAqIGJvdW5kIHRvIHRoZSBkc2gtbWNwIGludGVycG9sYXRvciwgcGx1cyBhIHNtYWxsIGVycm9yLW1lc3NhZ2UgZXh0cmFjdG9yLgogKi8KaW1wb3J0IHsgdHlwZSBNY3BLZXkgfSBmcm9tICcuLi9sb2NhbGVzLnRzJzsKLyoqIFRlbXBsYXRlIHZhbHVlcyBhY2NlcHRlZCBieSB0aGUgaW50ZXJwb2xhdG9yLiAqLwpleHBvcnQgdHlwZSBUcmFuc2xhdGVWYWx1ZXMgPSBSZWNvcmQ8c3RyaW5nLCBzdHJpbmcgfCBudW1iZXI+OwovKiogQWN0aXZlIGRpY3Rpb25hcnksIHBpY2tlZCBieSB0aGUgZG9jdW1lbnQgbGFuZ3VhZ2UgYXQgY2FsbCB0aW1lLiAqLwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiBkaWN0aW9uYXJ5KCk6IFJlY29yZDxzdHJpbmcsIHN0cmluZz47Ci8qKiBUcmFuc2xhdGUgYSBrZXkgd2l0aCBvcHRpb25hbCB7bmFtZX0gdGVtcGxhdGUgcGFyYW1zIChjdXJyZW50IGxhbmd1YWdlKS4gKi8KZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gdHQoa2V5OiBNY3BLZXksIHZhbHVlcz86IFRyYW5zbGF0ZVZhbHVlcyk6IHN0cmluZzsKLyoqIEh1bWFuLXJlYWRhYmxlIGVycm9yIHRleHQgZnJvbSBhbiB1bmtub3duIHRocm93biB2YWx1ZS4gKi8KZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gZXJyb3JNZXNzYWdlKGVycm9yOiB1bmtub3duKTogc3RyaW5nOwo=
+/**
+ * Shared panel helpers: the active-dictionary pick (document-language based)
+ * bound to the dsh-mcp interpolator, plus a small error-message extractor.
+ */
+import { type McpKey } from '../locales.ts';
+/** Template values accepted by the interpolator. */
+export type TranslateValues = Record<string, string | number>;
+/** Active dictionary, picked by the document language at call time. */
+export declare function dictionary(): Record<string, string>;
+/** Translate a key with optional {name} template params (current language). */
+export declare function tt(key: McpKey, values?: TranslateValues): string;
+/** Human-readable error text from an unknown thrown value. */
+export declare function errorMessage(error: unknown): string;

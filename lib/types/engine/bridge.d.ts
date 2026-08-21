@@ -1,1 +1,70 @@
-LyoqCiAqIE1DUCB0b29sIGJyaWRnZTogZGlzY292ZXJzIGFuIE1DUCBzZXJ2ZXIncyB0b29scyBhbmQgYnVpbGRzIERTSCBUb29sUnVudGltZQogKiBkZWZpbml0aW9ucyB0aGF0IHByb3h5IGVhY2ggY2FsbCB0byB0aGUgc2VydmVyIG92ZXIgYHRvb2xzL2NhbGxgLgogKgogKiBOYW1pbmcgY29udHJhY3QgKHNoYXJlZCB3aXRoIEBkZWVwc2Vlay1haS9kc2gtbWNwLWNsaWVudCk6IGV2ZXJ5IE1DUCB0b29sCiAqIGhhcyB0aGUgc3RhYmxlIGlkZW50aXR5IGAoc2VydmVySWQsIHJhd05hbWUpYDsgdGhlIG1vZGVsLWZhY2luZyBwdWJsaWMKICogbmFtZSBpcyBgbWNwX188c2VydmVySWQ+X188cmF3TmFtZT5gLCBub3JtYWxpemVkIHRvIHRoZSBEZWVwU2VlawogKiBmdW5jdGlvbi1uYW1lIGNvbnN0cmFpbnRzIChhdCBtb3N0IDY0IGNoYXJzIG9mIFtBLVphLXowLTlfLV0sIHdpdGggYQogKiBTSEEtMjU2IGlkZW50aXR5IGhhc2ggYXBwZW5kZWQgd2hlbiBub3JtYWxpemF0aW9uIGlzIGxvc3N5KS4gVGhlIHJhdyBuYW1lCiAqIGlzIG9ubHkgZXZlciBzZW50IG9uIHRoZSB3aXJlOyB0aGUgcHVibGljIG5hbWUgaXMgbmV2ZXIgcGFyc2VkIHRvIHJlY292ZXIKICogaXQuCiAqCiAqIERlZmluaXRpb25zIGFyZSBidWlsdCBhcyBSQVcgcmVnaXN0cnkgZGVmaW5pdGlvbnMgKG5vdCB2aWEgZGVmaW5lVG9vbCk6CiAqIGFuIE1DUCB0b29sJ3MgYGlucHV0U2NoZW1hYCBpcyBhbHJlYWR5IGEgSlNPTiBTY2hlbWEgb2JqZWN0IHJvb3QsIHdoaWxlCiAqIGRlZmluZVRvb2wgY29tcGlsZXMgYSBwZXItcHJvcGVydHkgbWFwIGludG8gb25lLiBUaGUgcmVnaXN0cnkgYWNjZXB0cyByYXcKICogc2NoZW1hcyBpbiBgcGFyYW1ldGVyc2AgZGlyZWN0bHkg4oCUIHNhbWUgYXBwcm9hY2ggYXMgdGhlIG9mZmljaWFsCiAqIG1jcC1jbGllbnQgYnJpZGdlLgogKi8KaW1wb3J0IHR5cGUgeyBDbGllbnQgfSBmcm9tICdAbW9kZWxjb250ZXh0cHJvdG9jb2wvc2RrL2NsaWVudC9pbmRleC5qcyc7CmltcG9ydCB0eXBlIHsgVG9vbERlZmluaXRpb24gfSBmcm9tICdAZGVlcHNlZWstYWkvZHNoLXRvb2xzJzsKLyoqIE9uZSB0b29sIGNhdGFsb2d1ZWQgZnJvbSBhbiBNQ1Agc2VydmVyIChyYXcgd2lyZSBmYWN0cywgbm8gcnVudGltZSkuICovCmV4cG9ydCBpbnRlcmZhY2UgTWNwVG9vbENhdGFsb2dFbnRyeSB7CiAgICByYXdOYW1lOiBzdHJpbmc7CiAgICBkZXNjcmlwdGlvbjogc3RyaW5nOwogICAgLyoqIFJhdyBKU09OIFNjaGVtYSBpbnB1dCBzY2hlbWEsIHBhc3NlZCB0aHJvdWdoIHRvIHRoZSByZWdpc3RyeS4gKi8KICAgIGlucHV0U2NoZW1hOiB1bmtub3duOwogICAgLyoqIEFkdmVydGlzZWQgc3RydWN0dXJlZCBvdXRwdXQgc2NoZW1hLCB3aGVuIHN1cHBvcnRlZCBieSB0aGUgYnJpZGdlLiAqLwogICAgb3V0cHV0U2NoZW1hPzogdW5rbm93bjsKICAgIC8qKiBXaGV0aGVyIHRoaXMgdG9vbCByZXF1aXJlcyB1bnN1cHBvcnRlZCB0YXNrLWJhc2VkIGV4ZWN1dGlvbi4gKi8KICAgIHRhc2tSZXF1aXJlZDogYm9vbGVhbjsKfQovKioKICogRGVyaXZlIHRoZSBtb2RlbC1mYWNpbmcgcHVibGljIG5hbWUgZm9yIG9uZSBNQ1AgdG9vbC4gRGV0ZXJtaW5pc3RpYyBwdXJlCiAqIGZ1bmN0aW9uIG9mIChzZXJ2ZXJJZCwgcmF3TmFtZSk6IGBtY3BfXzxzZXJ2ZXJJZD5fXzxyYXdOYW1lPmAgdmVyYmF0aW0KICogd2hlbiBpdCBmaXRzIHRoZSBmdW5jdGlvbi1uYW1lIGNvbnRyYWN0LCBlbHNlIGEgaGFzaC1zdWZmaXhlZCB0cnVuY2F0aW9uLgogKi8KZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gcHVibGljVG9vbE5hbWUoc2VydmVySWQ6IHN0cmluZywgcmF3TmFtZTogc3RyaW5nKTogc3RyaW5nOwovKiogTGlzdCB3aXRob3V0IG11dGF0aW5nIHRoZSBTREsncyBwZXItcGFnZSBvdXRwdXQtdmFsaWRhdG9yIGNhY2hlLiAqLwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiBsaXN0VG9vbHNVbmNhY2hlZChjbGllbnQ6IENsaWVudCwgY3Vyc29yPzogc3RyaW5nKTogUHJvbWlzZTx7CiAgICB0b29sczogQXJyYXk8ewogICAgICAgIG5hbWU6IHN0cmluZzsKICAgICAgICBkZXNjcmlwdGlvbj86IHN0cmluZzsKICAgICAgICBpbnB1dFNjaGVtYT86IHVua25vd247CiAgICAgICAgb3V0cHV0U2NoZW1hPzogdW5rbm93bjsKICAgICAgICBleGVjdXRpb24/OiB7CiAgICAgICAgICAgIHRhc2tTdXBwb3J0Pzogc3RyaW5nOwogICAgICAgIH07CiAgICB9PjsKICAgIG5leHRDdXJzb3I/OiBzdHJpbmc7Cn0+OwovKioKICogRHJhaW4gdGhlIHNlcnZlcidzIHRvb2xzL2xpc3QgcGFnaW5hdGlvbiBpbnRvIGEgZnVsbCBjYXRhbG9nLgogKiBAcmV0dXJucyB0aGUgY2F0YWxvZyBrZXllZCBieSByYXcgbmFtZS4KICogQHRocm93cyBvbiBuZXR3b3JrIGZhaWx1cmUgb3IgYSBkdXBsaWNhdGUgcmF3IG5hbWUgKGludmFsaWQgc2VydmVyIGxpc3QpLgogKi8KZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gZmV0Y2hUb29sQ2F0YWxvZyhjbGllbnQ6IENsaWVudCk6IFByb21pc2U8TWFwPHN0cmluZywgTWNwVG9vbENhdGFsb2dFbnRyeT4+OwovKioKICogQnVpbGQgb25lIHJhdyBUb29sRGVmaW5pdGlvbiBwcm94eWluZyBgdG9vbHMvY2FsbGAgZm9yIG9uZSBNQ1AgdG9vbC4KICogVGhlIGV4ZWN1dG9yIGNsb3NlcyBvdmVyIHRoZSBSQVcgTUNQIHRvb2wgbmFtZSBhbmQgc2VuZHMgYW4gdW5jYWNoZWQKICogcmVxdWVzdCB3aXRoIGFib3J0IHNpZ25hbCBhbmQgdGltZW91dDsgYGlzRXJyb3JgIHJlc3VsdHMgdGhyb3cgc28gdGhlCiAqIFRvb2xSdW50aW1lJ3MgY2F0Y2ggcGF0aCBwcm9kdWNlcyBhbiBgaXNFcnJvcmAgcmVzdWx0IGZvciB0aGUgbW9kZWwuCiAqLwpleHBvcnQgZGVjbGFyZSBmdW5jdGlvbiBidWlsZFRvb2xEZWZpbml0aW9uKGNsaWVudDogQ2xpZW50LCBzZXJ2ZXJJZDogc3RyaW5nLCBlbnRyeTogTWNwVG9vbENhdGFsb2dFbnRyeSwgdG9vbENhbGxUaW1lb3V0TXM6IG51bWJlcik6IFRvb2xEZWZpbml0aW9uOwovKioKICogRXh0cmFjdCB0ZXh0IGZyb20gYW4gTUNQIGNvbnRlbnQgYXJyYXkgaW50byBhIHNpbmdsZSBzdHJpbmcuIFRleHQgYmxvY2tzCiAqIGpvaW4gd2l0aCBuZXdsaW5lczsgaW1hZ2UvYXVkaW8vcmVzb3VyY2UgYmxvY2tzIGJlY29tZSBwbGFjZWhvbGRlcnMuCiAqIERlZmVuc2l2ZTogZmllbGRzIHRoZSBNQ1Agc3BlYyBkZWNsYXJlcyByZXF1aXJlZCBhcmUgZ3VhcmRlZCB3aXRoIGZhbGxiYWNrcwogKiBiZWNhdXNlIHRoaXMgaXMgYSBuZXR3b3JrIHRydXN0IGJvdW5kYXJ5LgogKi8KZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gZXh0cmFjdFRleHQobWNwQ29udGVudDogdW5rbm93biwgdG9vbE5hbWU6IHN0cmluZyk6IHN0cmluZzsK
+/**
+ * MCP tool bridge: discovers an MCP server's tools and builds DSH ToolRuntime
+ * definitions that proxy each call to the server over `tools/call`.
+ *
+ * Naming contract (shared with @deepseek-ai/dsh-mcp-client): every MCP tool
+ * has the stable identity `(serverId, rawName)`; the model-facing public
+ * name is `mcp__<serverId>__<rawName>`, normalized to the DeepSeek
+ * function-name constraints (at most 64 chars of [A-Za-z0-9_-], with a
+ * SHA-256 identity hash appended when normalization is lossy). The raw name
+ * is only ever sent on the wire; the public name is never parsed to recover
+ * it.
+ *
+ * Definitions are built as RAW registry definitions (not via defineTool):
+ * an MCP tool's `inputSchema` is already a JSON Schema object root, while
+ * defineTool compiles a per-property map into one. The registry accepts raw
+ * schemas in `parameters` directly — same approach as the official
+ * mcp-client bridge.
+ */
+import type { Client } from '@modelcontextprotocol/sdk/client/index.js';
+import type { ToolDefinition } from '@deepseek-ai/dsh-tools';
+/** One tool catalogued from an MCP server (raw wire facts, no runtime). */
+export interface McpToolCatalogEntry {
+    rawName: string;
+    description: string;
+    /** Raw JSON Schema input schema, passed through to the registry. */
+    inputSchema: unknown;
+    /** Advertised structured output schema, when supported by the bridge. */
+    outputSchema?: unknown;
+    /** Whether this tool requires unsupported task-based execution. */
+    taskRequired: boolean;
+}
+/**
+ * Derive the model-facing public name for one MCP tool. Deterministic pure
+ * function of (serverId, rawName): `mcp__<serverId>__<rawName>` verbatim
+ * when it fits the function-name contract, else a hash-suffixed truncation.
+ */
+export declare function publicToolName(serverId: string, rawName: string): string;
+/** List without mutating the SDK's per-page output-validator cache. */
+export declare function listToolsUncached(client: Client, cursor?: string): Promise<{
+    tools: Array<{
+        name: string;
+        description?: string;
+        inputSchema?: unknown;
+        outputSchema?: unknown;
+        execution?: {
+            taskSupport?: string;
+        };
+    }>;
+    nextCursor?: string;
+}>;
+/**
+ * Drain the server's tools/list pagination into a full catalog.
+ * @returns the catalog keyed by raw name.
+ * @throws on network failure or a duplicate raw name (invalid server list).
+ */
+export declare function fetchToolCatalog(client: Client): Promise<Map<string, McpToolCatalogEntry>>;
+/**
+ * Build one raw ToolDefinition proxying `tools/call` for one MCP tool.
+ * The executor closes over the RAW MCP tool name and sends an uncached
+ * request with abort signal and timeout; `isError` results throw so the
+ * ToolRuntime's catch path produces an `isError` result for the model.
+ */
+export declare function buildToolDefinition(client: Client, serverId: string, entry: McpToolCatalogEntry, toolCallTimeoutMs: number): ToolDefinition;
+/**
+ * Extract text from an MCP content array into a single string. Text blocks
+ * join with newlines; image/audio/resource blocks become placeholders.
+ * Defensive: fields the MCP spec declares required are guarded with fallbacks
+ * because this is a network trust boundary.
+ */
+export declare function extractText(mcpContent: unknown, toolName: string): string;

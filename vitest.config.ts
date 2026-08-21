@@ -1,1 +1,16 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZXN0L2NvbmZpZycKaW1wb3J0IHsgcmVzb2x2ZSB9IGZyb20gJ25vZGU6cGF0aCcKCmV4cG9ydCBkZWZhdWx0IGRlZmluZUNvbmZpZyh7CiAgcmVzb2x2ZTogewogICAgLy8gVml0ZXN0IGxvYWRzIFRTIHNvdXJjZXMgZGlyZWN0bHk7IHRoZSAudHMgaW1wb3J0IHNwZWNpZmllcnMgcmVzb2x2ZQogICAgLy8gbmF0dXJhbGx5IHVuZGVyIGJ1bmRsZXItc3R5bGUgcmVzb2x1dGlvbi4KICAgIGNvbmRpdGlvbnM6IFsnaW1wb3J0J10sCiAgfSwKICB0ZXN0OiB7CiAgICBlbnZpcm9ubWVudDogJ25vZGUnLAogICAgaW5jbHVkZTogWyd0ZXN0cy8qKi8qLnRlc3QudHMnXSwKICAgIHRlc3RUaW1lb3V0OiAzMDAwMCwKICAgIGhvb2tUaW1lb3V0OiAzMDAwMCwKICB9LAp9KQo=
+import { defineConfig } from 'vitest/config'
+import { resolve } from 'node:path'
+
+export default defineConfig({
+  resolve: {
+    // Vitest loads TS sources directly; the .ts import specifiers resolve
+    // naturally under bundler-style resolution.
+    conditions: ['import'],
+  },
+  test: {
+    environment: 'node',
+    include: ['tests/**/*.test.ts'],
+    testTimeout: 30000,
+    hookTimeout: 30000,
+  },
+})

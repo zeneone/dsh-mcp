@@ -1,1 +1,147 @@
-LyoqCiAqIFNlc3Npb24gdGFiOiBjaG9vc2Ugd2hpY2ggTUNQIHNlcnZlcnMgdGhlIENVUlJFTlQgc2Vzc2lvbiBjb25uZWN0cyB0by4KICogVGhlIGN1cnJlbnQgc2Vzc2lvbiBpZCByaWRlcyB0aGUgZnJhbWV3b3JrIHVzZVNlc3Npb25zIGhvb2sgKHJlLXJlbmRlcnMgb24KICogc2VsZWN0aW9uIGNoYW5nZSk7IHRoZSBwYW5lbCByZWFkcyB0aGUgaG9zdCdzIHN0b3JlZCBzZWxlY3Rpb24gYW5kIHdyaXRlcwogKiBjaGFuZ2VzIHRocm91Z2ggdGhlIEFQSSBpbW1lZGlhdGVseS4KICovCmltcG9ydCB7IHVzZUNhbGxiYWNrLCB1c2VFZmZlY3QsIHVzZVN0YXRlIH0gZnJvbSAncmVhY3QnCmltcG9ydCB0eXBlIHsgU25hcHNob3RTZWxlY3Rvckhvb2sgfSBmcm9tICdAZGVlcHNlZWstYWkvZHNoLWNsaWVudC11aS1zbG90cycKLy8gUHVsbHMgdGhlIEdsb2JhbFN0YW5kYXJkUHJvcHMgbWVyZ2UgKHVzZVNlc3Npb25zKS4KaW1wb3J0IHR5cGUge30gZnJvbSAnQGRlZXBzZWVrLWFpL2RzaC1jbGllbnQtcnVudGltZS9jbGllbnQnCmltcG9ydCB0eXBlIHsgU2Vzc2lvbkxpc3RTdGF0ZSB9IGZyb20gJ0BkZWVwc2Vlay1haS9kc2gtY2xpZW50LXJ1bnRpbWUvY2xpZW50JwppbXBvcnQgdHlwZSB7IE1jcEFwaSB9IGZyb20gJy4uL2FwaS50cycKaW1wb3J0IHR5cGUgeyBNY3BTZXJ2ZXJTdW1tYXJ5IH0gZnJvbSAnLi4vLi4vcHJvdG9jb2wudHMnCmltcG9ydCB7IGVycm9yTWVzc2FnZSwgdHQgfSBmcm9tICcuL2hlbHBlcnMudHMnCmltcG9ydCBjc3MgZnJvbSAnLi9wYW5lbC5tb2R1bGUuY3NzJwoKLyoqIFNlc3Npb25UYWIgcHJvcHMuICovCmV4cG9ydCBpbnRlcmZhY2UgU2Vzc2lvblRhYlByb3BzIHsKICBhcGk6IE1jcEFwaQogIHVzZVNlc3Npb25zOiBTbmFwc2hvdFNlbGVjdG9ySG9vazxTZXNzaW9uTGlzdFN0YXRlPgp9CgovKiogUGVyLXNlc3Npb24gc2VsZWN0aW9uIHN0YXRlIGxvYWRlZCBmcm9tIHRoZSBob3N0LiAqLwppbnRlcmZhY2UgU2VsZWN0aW9uU3RhdGUgewogIC8qKiBudWxsID0gbm8gc3RvcmVkIHNlbGVjdGlvbiAoZGVmYXVsdDogYWxsIGVuYWJsZWQpLiAqLwogIHN0b3JlZDogc3RyaW5nW10gfCBudWxsCiAgZWZmZWN0aXZlOiBzdHJpbmdbXQp9CgovKiogVGhlIHNlc3Npb24gY29ubmVjdGlvbiB0YWIuICovCmV4cG9ydCBmdW5jdGlvbiBTZXNzaW9uVGFiKHsgYXBpLCB1c2VTZXNzaW9ucyB9OiBTZXNzaW9uVGFiUHJvcHMpIHsKICBjb25zdCBsaXN0ID0gdXNlU2Vzc2lvbnMoc3RhdGUgPT4gc3RhdGUpCiAgY29uc3Qgc2Vzc2lvbklkID0gdXNlU2Vzc2lvbnMoc3RhdGUgPT4gc3RhdGUuY3VycmVudCkKICBjb25zdCBbc2VydmVycywgc2V0U2VydmVyc10gPSB1c2VTdGF0ZTxNY3BTZXJ2ZXJTdW1tYXJ5W10gfCBudWxsPihudWxsKQogIGNvbnN0IFtzZWxlY3Rpb24sIHNldFNlbGVjdGlvbl0gPSB1c2VTdGF0ZTxTZWxlY3Rpb25TdGF0ZSB8IG51bGw+KG51bGwpCiAgY29uc3QgW25vdGljZSwgc2V0Tm90aWNlXSA9IHVzZVN0YXRlPHN0cmluZyB8IG51bGw+KG51bGwpCiAgY29uc3QgW2Vycm9yLCBzZXRFcnJvcl0gPSB1c2VTdGF0ZTxzdHJpbmcgfCBudWxsPihudWxsKQogIGNvbnN0IFtzYXZpbmcsIHNldFNhdmluZ10gPSB1c2VTdGF0ZShmYWxzZSkKCiAgY29uc3QgbG9hZCA9IHVzZUNhbGxiYWNrKGFzeW5jIChzZXNzaW9uOiBzdHJpbmcgfCB1bmRlZmluZWQpOiBQcm9taXNlPHZvaWQ+ID0+IHsKICAgIGlmIChzZXNzaW9uID09PSB1bmRlZmluZWQpIHsKICAgICAgc2V0U2VydmVycyhudWxsKQogICAgICBzZXRTZWxlY3Rpb24obnVsbCkKICAgICAgcmV0dXJuCiAgICB9CiAgICB0cnkgewogICAgICBjb25zdCBbc2VydmVyTGlzdCwgc3RvcmVkXSA9IGF3YWl0IFByb21pc2UuYWxsKFsKICAgICAgICBhcGkubGlzdFNlcnZlcnMoKSwKICAgICAgICBhcGkuZ2V0U2Vzc2lvblNlbGVjdGlvbihzZXNzaW9uKSwKICAgICAgXSkKICAgICAgc2V0U2VydmVycyhzZXJ2ZXJMaXN0KQogICAgICBzZXRTZWxlY3Rpb24oeyBzdG9yZWQ6IHN0b3JlZC5zZXJ2ZXJJZHMsIGVmZmVjdGl2ZTogc3RvcmVkLnNlcnZlcklkcyA/PyBzdG9yZWQuZGVmYXVsdFNlcnZlcklkcyB9KQogICAgICBzZXRFcnJvcihudWxsKQogICAgfSBjYXRjaCAoY2F1c2UpIHsKICAgICAgc2V0RXJyb3IoZXJyb3JNZXNzYWdlKGNhdXNlKSkKICAgIH0KICB9LCBbYXBpXSkKCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIHZvaWQgbG9hZChzZXNzaW9uSWQpCiAgfSwgW3Nlc3Npb25JZCwgbG9hZF0pCgogIGNvbnN0IHNhdmUgPSBhc3luYyAoaWRzOiBzdHJpbmdbXSk6IFByb21pc2U8dm9pZD4gPT4gewogICAgaWYgKHNlc3Npb25JZCA9PT0gdW5kZWZpbmVkKSByZXR1cm4KICAgIHNldFNhdmluZyh0cnVlKQogICAgdHJ5IHsKICAgICAgYXdhaXQgYXBpLnNldFNlc3Npb25TZWxlY3Rpb24oc2Vzc2lvbklkLCBpZHMpCiAgICAgIHNldFNlbGVjdGlvbih7IHN0b3JlZDogaWRzLCBlZmZlY3RpdmU6IGlkcyB9KQogICAgICBzZXROb3RpY2UodHQoJ3Nlc3Npb24uc2F2ZWQnLCB7IGNvdW50OiBpZHMubGVuZ3RoIH0pKQogICAgfSBjYXRjaCAoY2F1c2UpIHsKICAgICAgc2V0RXJyb3IodHQoJ3Nlc3Npb24uc2F2ZUZhaWxlZCcsIHsgZXJyb3I6IGVycm9yTWVzc2FnZShjYXVzZSkgfSkpCiAgICB9IGZpbmFsbHkgewogICAgICBzZXRTYXZpbmcoZmFsc2UpCiAgICB9CiAgfQoKICAvLyBBcHBseSBpbW1lZGlhdGVseSBvbiBldmVyeSB0b2dnbGUgKG5vIHNhdmUgYnV0dG9uKTogdGhlIGhlYWRlciBzZWxlY3RvcgogIC8vIGJlaGF2ZXMgdGhlIHNhbWUgd2F5LCBhbmQgYW4gdW5zZWxlY3RlZCBzZXJ2ZXIgaXMgbm90IHVzZWQgaW4gdGhpcyBzZXNzaW9uLgogIGNvbnN0IHRvZ2dsZVNlcnZlciA9IGFzeW5jIChpZDogc3RyaW5nKTogUHJvbWlzZTx2b2lkPiA9PiB7CiAgICBpZiAoc2Vzc2lvbklkID09PSB1bmRlZmluZWQpIHJldHVybgogICAgY29uc3QgbmV4dCA9IChzZWxlY3Rpb24/LmVmZmVjdGl2ZSA/PyBbXSkuaW5jbHVkZXMoaWQpCiAgICAgID8gKHNlbGVjdGlvbj8uZWZmZWN0aXZlID8/IFtdKS5maWx0ZXIoY2FuZGlkYXRlID0+IGNhbmRpZGF0ZSAhPT0gaWQpCiAgICAgIDogWy4uLihzZWxlY3Rpb24/LmVmZmVjdGl2ZSA/PyBbXSksIGlkXQogICAgc2V0U2VsZWN0aW9uKHByZXYgPT4gKHByZXYgPT09IG51bGwgPyBwcmV2IDogeyBzdG9yZWQ6IHByZXYuc3RvcmVkLCBlZmZlY3RpdmU6IG5leHQgfSkpCiAgICBhd2FpdCBzYXZlKG5leHQpCiAgfQoKICBjb25zdCBlZmZlY3RpdmVJZHMgPSBzZWxlY3Rpb24/LmVmZmVjdGl2ZSA/PyBbXQogIGNvbnN0IGN1c3RvbSA9IHNlbGVjdGlvbiAhPT0gbnVsbCAmJiBzZWxlY3Rpb24uc3RvcmVkICE9PSBudWxsCiAgY29uc3QgZW5hYmxlZFNlcnZlcnMgPSBzZXJ2ZXJzPy5maWx0ZXIoc2VydmVyID0+IHNlcnZlci5lbmFibGVkKSA/PyBbXQogIGNvbnN0IHJvd3MgPSBzZXJ2ZXJzID09PSBudWxsCiAgICA/IFtdCiAgICA6IGVuYWJsZWRTZXJ2ZXJzLmxlbmd0aCA9PT0gc2VydmVycy5sZW5ndGgKICAgICAgPyBzZXJ2ZXJzCiAgICAgIDogWy4uLmVuYWJsZWRTZXJ2ZXJzLCAuLi5zZXJ2ZXJzLmZpbHRlcihzZXJ2ZXIgPT4gIXNlcnZlci5lbmFibGVkICYmIGVmZmVjdGl2ZUlkcy5pbmNsdWRlcyhzZXJ2ZXIuaWQpKV0KCiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPXtjc3MuZmlsbEJvZHl9PgogICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLmNlbGxNdXRlZH0+PHNwYW4gY2xhc3NOYW1lPXtjc3MubW9ub30+e3R0KCdzZXNzaW9uLmN1cnJlbnQnLCB7IGlkOiBzZXNzaW9uSWQgPz8gJyhub25lKScgfSl9PC9zcGFuPjwvZGl2PgogICAgICA8ZGl2IGNsYXNzTmFtZT17Y3NzLnNlc3Npb25IaW50fT57dHQoJ3Nlc3Npb24uaGludCcpfTwvZGl2PgoKICAgICAge2Vycm9yICE9PSBudWxsICYmIDxkaXYgY2xhc3NOYW1lPXtjc3MuZXJyb3J9PntlcnJvcn08L2Rpdj59CiAgICAgIHtub3RpY2UgIT09IG51bGwgJiYgPGRpdiBjbGFzc05hbWU9e2Nzcy5ub3RpY2V9Pntub3RpY2V9PC9kaXY+fQoKICAgICAge3NlcnZlcnMgPT09IG51bGwgPyAoCiAgICAgICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5lbXB0eX0+e3R0KCdjb21tb24ubG9hZGluZycpfTwvZGl2PgogICAgICApIDogcm93cy5sZW5ndGggPT09IDAgPyAoCiAgICAgICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5lbXB0eX0+e3R0KCdzZXNzaW9uLmVtcHR5Jyl9PC9kaXY+CiAgICAgICkgOiAoCiAgICAgICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5zZXNzaW9uTGlzdH0+CiAgICAgICAgICB7cm93cy5tYXAoc2VydmVyID0+IHsKICAgICAgICAgICAgY29uc3QgY2hlY2tlZCA9IGVmZmVjdGl2ZUlkcy5pbmNsdWRlcyhzZXJ2ZXIuaWQpCiAgICAgICAgICAgIGNvbnN0IGRpc2FibGVkID0gIXNlcnZlci5lbmFibGVkCiAgICAgICAgICAgIHJldHVybiAoCiAgICAgICAgICAgICAgPGxhYmVsIGtleT17c2VydmVyLmlkfSBjbGFzc05hbWU9e2Nzcy5zZXNzaW9uUm93fSBzdHlsZT17ZGlzYWJsZWQgPyB7IG9wYWNpdHk6IDAuNTUgfSA6IHVuZGVmaW5lZH0+CiAgICAgICAgICAgICAgICA8aW5wdXQKICAgICAgICAgICAgICAgICAgdHlwZT0iY2hlY2tib3giCiAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17Y3NzLmNoZWNrYm94fQogICAgICAgICAgICAgICAgICBjaGVja2VkPXtjaGVja2VkfQogICAgICAgICAgICAgICAgICBkaXNhYmxlZD17ZGlzYWJsZWQgfHwgc2F2aW5nfQogICAgICAgICAgICAgICAgICBvbkNoYW5nZT17KCkgPT4geyB2b2lkIHRvZ2dsZVNlcnZlcihzZXJ2ZXIuaWQpIH19CiAgICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPXtjc3Muc2Vzc2lvblJvd0luZm99PgogICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9e2Nzcy5zZXNzaW9uUm93TmFtZX0+e3NlcnZlci5uYW1lfTwvc3Bhbj4KICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPXtjc3Muc2Vzc2lvblJvd01ldGF9PntzZXJ2ZXIuaWR9IMK3IHtzZXJ2ZXIudHJhbnNwb3J0VHlwZX0gwrcge3NlcnZlci50b29sQ291bnR9IOS4quW3peWFtzwvc3Bhbj4KICAgICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgICA8L2xhYmVsPgogICAgICAgICAgICApCiAgICAgICAgICB9KX0KICAgICAgICA8L2Rpdj4KICAgICAgKX0KCiAgICAgIDxkaXYgY2xhc3NOYW1lPXtjc3Muc2Vzc2lvbkZvb3Rlcn0+CiAgICAgICAgPHNwYW4gY2xhc3NOYW1lPXtjc3MubW9kZUJhZGdlfSBkYXRhLWN1c3RvbT17Y3VzdG9tID8gJycgOiB1bmRlZmluZWR9PgogICAgICAgICAge2N1c3RvbSA/IHR0KCdzZXNzaW9uLmN1c3RvbScpIDogdHQoJ3Nlc3Npb24uZGVmYXVsdCcpfQogICAgICAgIDwvc3Bhbj4KICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPXtjc3MuZ2hvc3RCdXR0b259IGRpc2FibGVkPXtzYXZpbmcgfHwgc2VydmVycyA9PT0gbnVsbH0gb25DbGljaz17KCkgPT4geyB2b2lkIHNhdmUoZW5hYmxlZFNlcnZlcnMubWFwKHNlcnZlciA9PiBzZXJ2ZXIuaWQpKSB9fT4KICAgICAgICAgIHt0dCgnc2Vzc2lvbi5hbGwnKX0KICAgICAgICA8L2J1dHRvbj4KICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3NOYW1lPXtjc3MuZ2hvc3RCdXR0b259IGRpc2FibGVkPXtzYXZpbmcgfHwgc2VydmVycyA9PT0gbnVsbH0gb25DbGljaz17KCkgPT4geyB2b2lkIHNhdmUoW10pIH19PgogICAgICAgICAge3R0KCdzZXNzaW9uLm5vbmUnKX0KICAgICAgICA8L2J1dHRvbj4KICAgICAgICB7c2F2aW5nICYmIDxzcGFuIGNsYXNzTmFtZT17Y3NzLnNwaW5uZXJ9IGFyaWEtaGlkZGVuPSJ0cnVlIiAvPn0KICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KICApCn0K
+/**
+ * Session tab: choose which MCP servers the CURRENT session connects to.
+ * The current session id rides the framework useSessions hook (re-renders on
+ * selection change); the panel reads the host's stored selection and writes
+ * changes through the API immediately.
+ */
+import { useCallback, useEffect, useState } from 'react'
+import type { SnapshotSelectorHook } from '@deepseek-ai/dsh-client-ui-slots'
+// Pulls the GlobalStandardProps merge (useSessions).
+import type {} from '@deepseek-ai/dsh-client-runtime/client'
+import type { SessionListState } from '@deepseek-ai/dsh-client-runtime/client'
+import type { McpApi } from '../api.ts'
+import type { McpServerSummary } from '../../protocol.ts'
+import { errorMessage, tt } from './helpers.ts'
+import css from './panel.module.css'
+
+/** SessionTab props. */
+export interface SessionTabProps {
+  api: McpApi
+  useSessions: SnapshotSelectorHook<SessionListState>
+}
+
+/** Per-session selection state loaded from the host. */
+interface SelectionState {
+  /** null = no stored selection (default: all enabled). */
+  stored: string[] | null
+  effective: string[]
+}
+
+/** The session connection tab. */
+export function SessionTab({ api, useSessions }: SessionTabProps) {
+  const list = useSessions(state => state)
+  const sessionId = useSessions(state => state.current)
+  const [servers, setServers] = useState<McpServerSummary[] | null>(null)
+  const [selection, setSelection] = useState<SelectionState | null>(null)
+  const [notice, setNotice] = useState<string | null>(null)
+  const [error, setError] = useState<string | null>(null)
+  const [saving, setSaving] = useState(false)
+
+  const load = useCallback(async (session: string | undefined): Promise<void> => {
+    if (session === undefined) {
+      setServers(null)
+      setSelection(null)
+      return
+    }
+    try {
+      const [serverList, stored] = await Promise.all([
+        api.listServers(),
+        api.getSessionSelection(session),
+      ])
+      setServers(serverList)
+      setSelection({ stored: stored.serverIds, effective: stored.serverIds ?? stored.defaultServerIds })
+      setError(null)
+    } catch (cause) {
+      setError(errorMessage(cause))
+    }
+  }, [api])
+
+  useEffect(() => {
+    void load(sessionId)
+  }, [sessionId, load])
+
+  const save = async (ids: string[]): Promise<void> => {
+    if (sessionId === undefined) return
+    setSaving(true)
+    try {
+      await api.setSessionSelection(sessionId, ids)
+      setSelection({ stored: ids, effective: ids })
+      setNotice(tt('session.saved', { count: ids.length }))
+    } catch (cause) {
+      setError(tt('session.saveFailed', { error: errorMessage(cause) }))
+    } finally {
+      setSaving(false)
+    }
+  }
+
+  // Apply immediately on every toggle (no save button): the header selector
+  // behaves the same way, and an unselected server is not used in this session.
+  const toggleServer = async (id: string): Promise<void> => {
+    if (sessionId === undefined) return
+    const next = (selection?.effective ?? []).includes(id)
+      ? (selection?.effective ?? []).filter(candidate => candidate !== id)
+      : [...(selection?.effective ?? []), id]
+    setSelection(prev => (prev === null ? prev : { stored: prev.stored, effective: next }))
+    await save(next)
+  }
+
+  const effectiveIds = selection?.effective ?? []
+  const custom = selection !== null && selection.stored !== null
+  const enabledServers = servers?.filter(server => server.enabled) ?? []
+  const rows = servers === null
+    ? []
+    : enabledServers.length === servers.length
+      ? servers
+      : [...enabledServers, ...servers.filter(server => !server.enabled && effectiveIds.includes(server.id))]
+
+  return (
+    <div className={css.fillBody}>
+      <div className={css.cellMuted}><span className={css.mono}>{tt('session.current', { id: sessionId ?? '(none)' })}</span></div>
+      <div className={css.sessionHint}>{tt('session.hint')}</div>
+
+      {error !== null && <div className={css.error}>{error}</div>}
+      {notice !== null && <div className={css.notice}>{notice}</div>}
+
+      {servers === null ? (
+        <div className={css.empty}>{tt('common.loading')}</div>
+      ) : rows.length === 0 ? (
+        <div className={css.empty}>{tt('session.empty')}</div>
+      ) : (
+        <div className={css.sessionList}>
+          {rows.map(server => {
+            const checked = effectiveIds.includes(server.id)
+            const disabled = !server.enabled
+            return (
+              <label key={server.id} className={css.sessionRow} style={disabled ? { opacity: 0.55 } : undefined}>
+                <input
+                  type="checkbox"
+                  className={css.checkbox}
+                  checked={checked}
+                  disabled={disabled || saving}
+                  onChange={() => { void toggleServer(server.id) }}
+                />
+                <span className={css.sessionRowInfo}>
+                  <span className={css.sessionRowName}>{server.name}</span>
+                  <span className={css.sessionRowMeta}>{server.id} · {server.transportType} · {server.toolCount} 个工具</span>
+                </span>
+              </label>
+            )
+          })}
+        </div>
+      )}
+
+      <div className={css.sessionFooter}>
+        <span className={css.modeBadge} data-custom={custom ? '' : undefined}>
+          {custom ? tt('session.custom') : tt('session.default')}
+        </span>
+        <button type="button" className={css.ghostButton} disabled={saving || servers === null} onClick={() => { void save(enabledServers.map(server => server.id)) }}>
+          {tt('session.all')}
+        </button>
+        <button type="button" className={css.ghostButton} disabled={saving || servers === null} onClick={() => { void save([]) }}>
+          {tt('session.none')}
+        </button>
+        {saving && <span className={css.spinner} aria-hidden="true" />}
+      </div>
+    </div>
+  )
+}

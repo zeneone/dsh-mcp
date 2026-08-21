@@ -1,1 +1,321 @@
-LyoqCiAqIFBlci1zZXJ2ZXIgY29ubmVjdGlvbiBzdXBlcnZpc29yOiBvd25zIHRoZSBNQ1AgY2xpZW50L3RyYW5zcG9ydCBnZW5lcmF0aW9uCiAqIGZvciBvbmUgY29uZmlndXJlZCBzZXJ2ZXIsIGtlZXBzIHRoZSB0b29sIGNhdGFsb2cgaW4gc3luYyAoaW5jbHVkaW5nCiAqIGBub3RpZmljYXRpb25zL3Rvb2xzL2xpc3RfY2hhbmdlZGAgcmUtc3luY3MpLCBhbmQgcmVzdGFydHMgdGhlIHNlcnZlciB3aXRoCiAqIGJvdW5kZWQgZXhwb25lbnRpYWwgYmFja29mZiB3aGVuIHRoZSBjb25uZWN0aW9uIGRyb3BzLgogKgogKiBPbmUgb3V0YWdlIHNoYXJlcyBvbmUgYXR0ZW1wdCBidWRnZXQgKG1heEF0dGVtcHRzIGNvbnNlY3V0aXZlIGZhaWxlZAogKiBhdHRlbXB0cywgZGVsYXlzIGRvdWJsaW5nIGZyb20gaW5pdGlhbERlbGF5TXMgdXAgdG8gbWF4RGVsYXlNcykuIEEKICogY29ubmVjdGlvbiB0aGF0IHN0YXlzIHVwIHBhc3QgdGhlIHN0YWJpbGl0eSB3aW5kb3cgY2xvc2VzIHRoZSBvdXRhZ2UsIHNvIGEKICogY3Jhc2gtbG9vcGluZyBzZXJ2ZXIgc3RpbGwgZXhoYXVzdHMgdGhlIGNhcCBpbnN0ZWFkIG9mIHJlc3RhcnRpbmcgZm9yZXZlci4KICogRXhoYXVzdGlvbiBtYXJrcyB0aGUgc2VydmVyIGBmYWlsZWRgIGFuZCBzdG9wczsgdGhlIG9ubHkgd2F5IGJhY2sgaXMgYW4KICogZXhwbGljaXQgc3RhcnQgKHNlcnZlciB0b2dnbGUgLyBlZGl0IC8gdGVzdCkuCiAqLwoKaW1wb3J0IHsgQ2xpZW50IH0gZnJvbSAnQG1vZGVsY29udGV4dHByb3RvY29sL3Nkay9jbGllbnQvaW5kZXguanMnCmltcG9ydCB7IFRvb2xMaXN0Q2hhbmdlZE5vdGlmaWNhdGlvblNjaGVtYSB9IGZyb20gJ0Btb2RlbGNvbnRleHRwcm90b2NvbC9zZGsvdHlwZXMuanMnCmltcG9ydCB0eXBlIHsgT0F1dGhDbGllbnRQcm92aWRlciB9IGZyb20gJ0Btb2RlbGNvbnRleHRwcm90b2NvbC9zZGsvY2xpZW50L2F1dGguanMnCmltcG9ydCB0eXBlIHsgTWNwU2VydmVyRW50cnksIE1jcFNlcnZlclN0YXR1cyB9IGZyb20gJy4uL3Byb3RvY29sLnRzJwppbXBvcnQgeyBmZXRjaFRvb2xDYXRhbG9nLCB0eXBlIE1jcFRvb2xDYXRhbG9nRW50cnkgfSBmcm9tICcuL2JyaWRnZS50cycKCi8qKiBEZWZhdWx0cyBzaGFyZWQgd2l0aCB0aGUgZW5naW5lLiAqLwpleHBvcnQgY29uc3QgUkVDT05ORUNUX0RFRkFVTFRTID0gT2JqZWN0LmZyZWV6ZSh7CiAgZW5hYmxlZDogdHJ1ZSwKICBpbml0aWFsRGVsYXlNczogNTAwLAogIG1heERlbGF5TXM6IDMwXzAwMCwKICBtYXhBdHRlbXB0czogMTAsCn0pCgpjb25zdCBHRU5FUkFUSU9OX0NMT1NFX1RJTUVPVVRfTVMgPSA1XzAwMAoKLyoqIEhvdyBsb25nIGEgZ2VuZXJhdGlvbiBjbG9zZSBtYXkgdGFrZSBiZWZvcmUgdGVhcmRvd24gcHJvY2VlZHMgYW55d2F5LiAqLwpjb25zdCBDTE9TRV9SQUNFX1RJTUVPVVRfTVMgPSA1XzAwMAoKLyoqIEEgbWluaW1hbCBsb2dnZXIgaW50ZXJmYWNlICh0aGUgcGx1Z2luIHBhc3NlcyBjdHgubG9nZ2VyKS4gKi8KZXhwb3J0IGludGVyZmFjZSBDb25uZWN0aW9uTG9nZ2VyIHsKICB3YXJuKG1lc3NhZ2U6IHN0cmluZyk6IHZvaWQKICBlcnJvcihtZXNzYWdlOiBzdHJpbmcpOiB2b2lkCiAgaW5mbz8obWVzc2FnZTogc3RyaW5nKTogdm9pZAp9CgovKiogT3B0aW9ucyBmb3Igb25lIFNlcnZlckNvbm5lY3Rpb24uICovCmV4cG9ydCBpbnRlcmZhY2UgU2VydmVyQ29ubmVjdGlvbk9wdGlvbnMgewogIHRvb2xDYWxsVGltZW91dE1zOiBudW1iZXIKICAvKiogQ2FsbGVkIHdoZW5ldmVyIHN0YXR1cyBvciBlcnJvciBjaGFuZ2VzLiAqLwogIG9uU3RhdHVzQ2hhbmdlPzogKHN0YXR1czogTWNwU2VydmVyU3RhdHVzLCBlcnJvcj86IHN0cmluZykgPT4gdm9pZAogIC8qKiBDYWxsZWQgYWZ0ZXIgdGhlIHRvb2wgY2F0YWxvZyBpcyAocmUpYnVpbHQg4oCUIHRoZSBlbmdpbmUgcmUtcmVnaXN0ZXJzIHRvb2xzLiAqLwogIG9uQ2F0YWxvZ0NoYW5nZT86IChjYXRhbG9nOiBSZWFkb25seU1hcDxzdHJpbmcsIE1jcFRvb2xDYXRhbG9nRW50cnk+KSA9PiB2b2lkCiAgbG9nZ2VyPzogQ29ubmVjdGlvbkxvZ2dlcgogIC8qKiBSZWNvbm5lY3QgcG9saWN5IG92ZXJyaWRlcyAodGVzdHMpLiAqLwogIHJlY29ubmVjdD86IFBhcnRpYWw8dHlwZW9mIFJFQ09OTkVDVF9ERUZBVUxUUz4KICAvKioKICAgKiBCdWlsZHMgdGhlIE9BdXRoIHByb3ZpZGVyIGZvciB0aGUgQ1VSUkVOVCBlbnRyeSAodW5kZWZpbmVkIHdoZW4gT0F1dGggaXMKICAgKiBub3QgY29uZmlndXJlZCkuIENhbGxlZCBvbiBldmVyeSB0cmFuc3BvcnQgY3JlYXRpb24gc28gYSByZWNvbmZpZ3VyZQogICAqIHBpY2tzIHVwIHRoZSB1cGRhdGVkIGVudHJ5IGltbWVkaWF0ZWx5LgogICAqLwogIGF1dGhQcm92aWRlckZhY3Rvcnk/OiAoKSA9PiBPQXV0aENsaWVudFByb3ZpZGVyIHwgdW5kZWZpbmVkCn0KCi8qKiBTY3J1YiB0aGUgYW1iaWVudCBlbnYgZm9yIGEgc3Bhd25lZCBNQ1Agc2VydmVyIHByb2Nlc3MuICovCmV4cG9ydCBmdW5jdGlvbiBidWlsZENoaWxkRW52KGV4dHJhOiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+KTogUmVjb3JkPHN0cmluZywgc3RyaW5nPiB7CiAgY29uc3QgZW52OiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+ID0ge30KICBmb3IgKGNvbnN0IFtrZXksIHZhbHVlXSBvZiBPYmplY3QuZW50cmllcyhwcm9jZXNzLmVudikpIHsKICAgIGlmICh2YWx1ZSA9PT0gdW5kZWZpbmVkKSBjb250aW51ZQogICAgaWYgKGtleS50b1VwcGVyQ2FzZSgpLnN0YXJ0c1dpdGgoJ0RTSF8nKSkgY29udGludWUKICAgIGlmIChTRU5TSVRJVkVfRU5WX1BBVFRFUk4udGVzdChrZXkpKSBjb250aW51ZQogICAgZW52W2tleV0gPSB2YWx1ZQogIH0KICByZXR1cm4geyAuLi5lbnYsIC4uLmV4dHJhIH0KfQoKLyoqIENyZWRlbnRpYWwtc2hhcGVkIGVudmlyb25tZW50IHZhcmlhYmxlIG5hbWVzIChzYW1lIHNjcnViIGFzIGRzaC1zdWJwcm9jZXNzKS4gKi8KY29uc3QgU0VOU0lUSVZFX0VOVl9QQVRURVJOID0gLyhefF8pKEtFWXxUT0tFTnxTRUNSRVR8UEFTU1dPUkR8UEFTU1dEfENSRURFTlRJQUx8QVBJX0tFWXxBVVRIKShffCQpL2kKCi8qKgogKiBCdWlsZCB0aGUgTUNQIHRyYW5zcG9ydCBmb3Igb25lIHNlcnZlciBlbnRyeS4gV2hlbiBhbiBPQXV0aCBwcm92aWRlciBpcwogKiBzdXBwbGllZCAoYW5kIHRoZSB0cmFuc3BvcnQgc3VwcG9ydHMgaXQpLCBhIDQwMSBCZWFyZXIgY2hhbGxlbmdlIHRyaWdnZXJzCiAqIHRoZSBTREsncyBPQXV0aCBmbG93IGluc3RlYWQgb2YgZmFpbGluZyB0aGUgY29ubmVjdGlvbi4KICovCmV4cG9ydCBmdW5jdGlvbiBjcmVhdGVUcmFuc3BvcnQoZW50cnk6IE1jcFNlcnZlckVudHJ5LCBhdXRoUHJvdmlkZXI/OiBPQXV0aENsaWVudFByb3ZpZGVyKTogaW1wb3J0KCdAbW9kZWxjb250ZXh0cHJvdG9jb2wvc2RrL3NoYXJlZC90cmFuc3BvcnQuanMnKS5UcmFuc3BvcnQgewogIGNvbnN0IHRyYW5zcG9ydCA9IGVudHJ5LnRyYW5zcG9ydAogIGlmICh0cmFuc3BvcnQudHlwZSA9PT0gJ3N0ZGlvJykgewogICAgcmV0dXJuIG5ldyBTdGRpb0NsaWVudFRyYW5zcG9ydCh7CiAgICAgIGNvbW1hbmQ6IHRyYW5zcG9ydC5jb21tYW5kLAogICAgICBhcmdzOiB0cmFuc3BvcnQuYXJncywKICAgICAgZW52OiBidWlsZENoaWxkRW52KHRyYW5zcG9ydC5lbnYpLAogICAgICBjd2Q6IHRyYW5zcG9ydC5jd2QgPT09ICcnID8gdW5kZWZpbmVkIDogdHJhbnNwb3J0LmN3ZCwKICAgIH0pCiAgfQogIGlmICh0cmFuc3BvcnQudHlwZSA9PT0gJ3NzZScpIHsKICAgIC8vIExlZ2FjeSBTU0U6IHRoZSBjbGllbnQgb3BlbnMgdGhlIEdFVCBzdHJlYW0gYW5kIFBPU1RzIG1lc3NhZ2VzIHRvIHRoZQogICAgLy8gZW5kcG9pbnQgdGhlIHNlcnZlciBhbm5vdW5jZXMuIHJlcXVlc3RJbml0IGhlYWRlcnMgYXJlIGF0dGFjaGVkIHRvIEJPVEgKICAgIC8vIHRoZSBTU0UgR0VUIGFuZCB0aGUgUE9TVHMgKHRoZSBTREsncyBjdXN0b20gZmV0Y2ggbWVyZ2VzIF9jb21tb25IZWFkZXJzKS4KICAgIHJldHVybiBuZXcgU1NFQ2xpZW50VHJhbnNwb3J0KG5ldyBVUkwodHJhbnNwb3J0LnVybCksIHsKICAgICAgcmVxdWVzdEluaXQ6IHsgaGVhZGVyczogdHJhbnNwb3J0LmhlYWRlcnMgfSwKICAgICAgLi4uKGF1dGhQcm92aWRlciAhPT0gdW5kZWZpbmVkID8geyBhdXRoUHJvdmlkZXIgfSA6IHt9KSwKICAgIH0pCiAgfQogIHJldHVybiBuZXcgU3RyZWFtYWJsZUhUVFBDbGllbnRUcmFuc3BvcnQobmV3IFVSTCh0cmFuc3BvcnQudXJsKSwgewogICAgcmVxdWVzdEluaXQ6IHsgaGVhZGVyczogdHJhbnNwb3J0LmhlYWRlcnMgfSwKICAgIC4uLihhdXRoUHJvdmlkZXIgIT09IHVuZGVmaW5lZCA/IHsgYXV0aFByb3ZpZGVyIH0gOiB7fSksCiAgfSkKfQoKaW1wb3J0IHsgU3RkaW9DbGllbnRUcmFuc3BvcnQgfSBmcm9tICdAbW9kZWxjb250ZXh0cHJvdG9jb2wvc2RrL2NsaWVudC9zdGRpby5qcycKaW1wb3J0IHsgU3RyZWFtYWJsZUhUVFBDbGllbnRUcmFuc3BvcnQgfSBmcm9tICdAbW9kZWxjb250ZXh0cHJvdG9jb2wvc2RrL2NsaWVudC9zdHJlYW1hYmxlSHR0cC5qcycKaW1wb3J0IHsgU1NFQ2xpZW50VHJhbnNwb3J0IH0gZnJvbSAnQG1vZGVsY29udGV4dHByb3RvY29sL3Nkay9jbGllbnQvc3NlLmpzJwoKLyoqCiAqIFRoZSBjb25uZWN0aW9uIHN1cGVydmlzb3IgZm9yIG9uZSBzZXJ2ZXIuIE5vdCBkaXNwb3NhYmxlIGJ5IGl0c2VsZiDigJQgdGhlCiAqIGVuZ2luZSBvd25zIGxpZmVjeWNsZSAoc3RhcnQvZGlzcG9zZSk7IHRlc3QoKSBydW5zIGl0cyBvd24gb25lLXNob3QKICogZ2VuZXJhdGlvbi4KICovCmV4cG9ydCBjbGFzcyBTZXJ2ZXJDb25uZWN0aW9uIHsKICByZWFkb25seSBzZXJ2ZXJJZDogc3RyaW5nCiAgcHJpdmF0ZSBlbnRyeTogTWNwU2VydmVyRW50cnkKICBwcml2YXRlIHRvb2xDYWxsVGltZW91dE1zOiBudW1iZXIKICBwcml2YXRlIHJlYWRvbmx5IG9uU3RhdHVzQ2hhbmdlOiBTZXJ2ZXJDb25uZWN0aW9uT3B0aW9uc1snb25TdGF0dXNDaGFuZ2UnXQogIHByaXZhdGUgcmVhZG9ubHkgb25DYXRhbG9nQ2hhbmdlOiBTZXJ2ZXJDb25uZWN0aW9uT3B0aW9uc1snb25DYXRhbG9nQ2hhbmdlJ10KICBwcml2YXRlIHJlYWRvbmx5IGxvZ2dlcjogQ29ubmVjdGlvbkxvZ2dlciB8IHVuZGVmaW5lZAogIHByaXZhdGUgcmVhZG9ubHkgcmVjb25uZWN0OiB7IGVuYWJsZWQ6IGJvb2xlYW47IGluaXRpYWxEZWxheU1zOiBudW1iZXI7IG1heERlbGF5TXM6IG51bWJlcjsgbWF4QXR0ZW1wdHM6IG51bWJlciB9CiAgcHJpdmF0ZSByZWFkb25seSBhdXRoUHJvdmlkZXJGYWN0b3J5OiBTZXJ2ZXJDb25uZWN0aW9uT3B0aW9uc1snYXV0aFByb3ZpZGVyRmFjdG9yeSddCiAgcHJpdmF0ZSBhdXRoUHJvdmlkZXI6IE9BdXRoQ2xpZW50UHJvdmlkZXIgfCB1bmRlZmluZWQKICBwcml2YXRlIHN0YXR1czogTWNwU2VydmVyU3RhdHVzID0gJ2Rpc2Nvbm5lY3RlZCcKICBwcml2YXRlIGVycm9yOiBzdHJpbmcgfCB1bmRlZmluZWQKICBwcml2YXRlIGNhdGFsb2cgPSBuZXcgTWFwPHN0cmluZywgTWNwVG9vbENhdGFsb2dFbnRyeT4oKQogIC8qKiBUaGUgY3VycmVudCBnZW5lcmF0aW9uJ3MgY2xpZW50OyB1bmRlZmluZWQgZHVyaW5nIGJhY2tvZmYgYW5kIGFmdGVyIGZpbmFsIGZhaWx1cmUuICovCiAgcHJpdmF0ZSBjbGllbnQ6IENsaWVudCB8IHVuZGVmaW5lZAogIHByaXZhdGUgZGlzcG9zZWQgPSBmYWxzZQogIHByaXZhdGUgcmVjb25uZWN0VGltZXI6IE5vZGVKUy5UaW1lb3V0IHwgdW5kZWZpbmVkCiAgcHJpdmF0ZSBmYWlsZWRBdHRlbXB0cyA9IDAKICBwcml2YXRlIGNvbm5lY3RlZEF0OiBudW1iZXIgfCB1bmRlZmluZWQKICBwcml2YXRlIGdlbmVyYXRpb25JZCA9IDAKICAvKiogU2VyaWFsaXplcyBjYXRhbG9nIGJ1aWxkcyBzbyB0d28gcmUtc3luY3MgbmV2ZXIgaW50ZXJsZWF2ZS4gKi8KICBwcml2YXRlIHN5bmNDaGFpbjogUHJvbWlzZTx2b2lkPiA9IFByb21pc2UucmVzb2x2ZSgpCgogIGNvbnN0cnVjdG9yKGVudHJ5OiBNY3BTZXJ2ZXJFbnRyeSwgb3B0czogU2VydmVyQ29ubmVjdGlvbk9wdGlvbnMpIHsKICAgIHRoaXMuc2VydmVySWQgPSBlbnRyeS5pZAogICAgdGhpcy5lbnRyeSA9IGVudHJ5CiAgICB0aGlzLnRvb2xDYWxsVGltZW91dE1zID0gb3B0cy50b29sQ2FsbFRpbWVvdXRNcwogICAgdGhpcy5vblN0YXR1c0NoYW5nZSA9IG9wdHMub25TdGF0dXNDaGFuZ2UKICAgIHRoaXMub25DYXRhbG9nQ2hhbmdlID0gb3B0cy5vbkNhdGFsb2dDaGFuZ2UKICAgIHRoaXMubG9nZ2VyID0gb3B0cy5sb2dnZXIKICAgIHRoaXMucmVjb25uZWN0ID0geyAuLi5SRUNPTk5FQ1RfREVGQVVMVFMsIC4uLm9wdHMucmVjb25uZWN0IH0KICAgIHRoaXMuYXV0aFByb3ZpZGVyRmFjdG9yeSA9IG9wdHMuYXV0aFByb3ZpZGVyRmFjdG9yeQogICAgdGhpcy5hdXRoUHJvdmlkZXIgPSBvcHRzLmF1dGhQcm92aWRlckZhY3Rvcnk/LigpCiAgfQoKICBnZXRTdGF0dXMoKTogTWNwU2VydmVyU3RhdHVzIHsgcmV0dXJuIHRoaXMuc3RhdHVzIH0KICBnZXRFcnJvcigpOiBzdHJpbmcgfCB1bmRlZmluZWQgeyByZXR1cm4gdGhpcy5lcnJvciB9CiAgZ2V0Q2F0YWxvZygpOiBSZWFkb25seU1hcDxzdHJpbmcsIE1jcFRvb2xDYXRhbG9nRW50cnk+IHsgcmV0dXJuIHRoaXMuY2F0YWxvZyB9CiAgZ2V0VG9vbENvdW50KCk6IG51bWJlciB7IHJldHVybiB0aGlzLmNhdGFsb2cuc2l6ZSB9CiAgLyoqIFRoZSBsaXZlIGNsaWVudCwgb3IgdW5kZWZpbmVkIHdoaWxlIG5vdCBjb25uZWN0ZWQuICovCiAgZ2V0Q2xpZW50KCk6IENsaWVudCB8IHVuZGVmaW5lZCB7IHJldHVybiB0aGlzLmNsaWVudCB9CiAgLyoqIFRoZSBlbnRyeSBzbmFwc2hvdCB0aGlzIGNvbm5lY3Rpb24gd2FzIHN0YXJ0ZWQgZnJvbS4gKi8KICBnZXRFbnRyeSgpOiBNY3BTZXJ2ZXJFbnRyeSB7IHJldHVybiB0aGlzLmVudHJ5IH0KCiAgLyoqIFJlcGxhY2UgdGhlIHVuZGVybHlpbmcgZW50cnkgKGVkaXQpIGFuZCByZXN0YXJ0IGZyb20gdGhlIG5ldyBjb25maWcuICovCiAgYXN5bmMgcmVjb25maWd1cmUoZW50cnk6IE1jcFNlcnZlckVudHJ5KTogUHJvbWlzZTx2b2lkPiB7CiAgICB0aGlzLmVudHJ5ID0gZW50cnkKICAgIHRoaXMudG9vbENhbGxUaW1lb3V0TXMgPSBlbnRyeS50b29sQ2FsbFRpbWVvdXRNcwogICAgLy8gQSBwZW5kaW5nIGJhY2tvZmYgdGltZXIgZnJvbSBhbiBlYXJsaWVyIG91dGFnZSBtdXN0IG5vdCBmaXJlIGFmdGVyIHRoZQogICAgLy8gcmVjb25maWc6IGl0IHdvdWxkIHN0YXJ0IGEgc3RhbGUtZ2VuZXJhdGlvbiBhdHRlbXB0IGFnYWluc3QgdGhlIG5ldwogICAgLy8gZW50cnkgYW5kIGNvbmZ1c2UgdGhlIHN0YXR1cyB0cmFuc2l0aW9ucy4KICAgIGlmICh0aGlzLnJlY29ubmVjdFRpbWVyICE9PSB1bmRlZmluZWQpIHsKICAgICAgY2xlYXJUaW1lb3V0KHRoaXMucmVjb25uZWN0VGltZXIpCiAgICAgIHRoaXMucmVjb25uZWN0VGltZXIgPSB1bmRlZmluZWQKICAgIH0KICAgIGF3YWl0IHRoaXMuZGlzcG9zZUdlbmVyYXRpb24oKQogICAgdGhpcy5mYWlsZWRBdHRlbXB0cyA9IDAKICAgIHRoaXMuY29ubmVjdGVkQXQgPSB1bmRlZmluZWQKICAgIC8vIOmHjeaWsOaMieaWsCBlbnRyeSDmnoTlu7ogT0F1dGggcHJvdmlkZXLvvIhvYXV0aCDlvIDlhbMvdXJsIOWPr+iDveW3suWPmO+8ieOAggogICAgdGhpcy5hdXRoUHJvdmlkZXIgPSB0aGlzLmF1dGhQcm92aWRlckZhY3Rvcnk/LigpCiAgICB2b2lkIHRoaXMuY29ubmVjdEdlbmVyYXRpb24oKQogIH0KCiAgLyoqIFN0YXJ0IGNvbm5lY3RpbmcgKGlkZW1wb3RlbnQ7IGFuIGFjdGl2ZS9yZWNvbm5lY3RpbmcgY29ubmVjdGlvbiBpcyBsZWZ0IGFsb25lKS4gKi8KICBzdGFydCgpOiB2b2lkIHsKICAgIGlmICh0aGlzLmRpc3Bvc2VkKSByZXR1cm4KICAgIGlmICh0aGlzLnN0YXR1cyA9PT0gJ2Nvbm5lY3RpbmcnIHx8IHRoaXMuc3RhdHVzID09PSAnY29ubmVjdGVkJyB8fCB0aGlzLnN0YXR1cyA9PT0gJ3JlY29ubmVjdGluZycpIHJldHVybgogICAgdGhpcy5mYWlsZWRBdHRlbXB0cyA9IDAKICAgIHRoaXMuY29ubmVjdGVkQXQgPSB1bmRlZmluZWQKICAgIHZvaWQgdGhpcy5jb25uZWN0R2VuZXJhdGlvbigpCiAgfQoKICAvKiogT25lLXNob3QgcHJvYmU6IGNvbm5lY3QsIGxpc3QgdG9vbHMsIGNsb3NlLiBOZXZlciBsZWF2ZXMgYSBsaXZlIGNvbm5lY3Rpb24uICovCiAgYXN5bmMgdGVzdCgpOiBQcm9taXNlPHsgb2s6IGJvb2xlYW47IHRvb2xDb3VudD86IG51bWJlcjsgbGF0ZW5jeU1zPzogbnVtYmVyOyBlcnJvcj86IHN0cmluZyB9PiB7CiAgICBjb25zdCBzdGFydGVkID0gRGF0ZS5ub3coKQogICAgY29uc3QgZ2VuZXJhdGlvbiA9IG5ldyBDbGllbnQoeyBuYW1lOiAnZHNoLW1jcCcsIHZlcnNpb246ICcwLjIuMCcgfSwgeyBjYXBhYmlsaXRpZXM6IHt9IH0pCiAgICB0cnkgewogICAgICBhd2FpdCBnZW5lcmF0aW9uLmNvbm5lY3QoY3JlYXRlVHJhbnNwb3J0KHRoaXMuZW50cnksIHRoaXMuYXV0aFByb3ZpZGVyKSkKICAgICAgY29uc3QgY2F0YWxvZyA9IGF3YWl0IGZldGNoVG9vbENhdGFsb2coZ2VuZXJhdGlvbikKICAgICAgYXdhaXQgZ2VuZXJhdGlvbi5jbG9zZSgpCiAgICAgIHJldHVybiB7IG9rOiB0cnVlLCB0b29sQ291bnQ6IGNhdGFsb2cuc2l6ZSwgbGF0ZW5jeU1zOiBEYXRlLm5vdygpIC0gc3RhcnRlZCB9CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICB0cnkgeyBhd2FpdCBnZW5lcmF0aW9uLmNsb3NlKCkgfSBjYXRjaCB7IC8qIGFscmVhZHkgY2xvc2VkICovIH0KICAgICAgcmV0dXJuIHsgb2s6IGZhbHNlLCBsYXRlbmN5TXM6IERhdGUubm93KCkgLSBzdGFydGVkLCBlcnJvcjogZXJyb3IgaW5zdGFuY2VvZiBFcnJvciA/IGVycm9yLm1lc3NhZ2UgOiBTdHJpbmcoZXJyb3IpIH0KICAgIH0KICB9CgogIC8qKiBDbG9zZSB0aGUgY29ubmVjdGlvbiBhbmQgY2FuY2VsIGFueSBwZW5kaW5nIHJlY29ubmVjdC4gKi8KICBhc3luYyBkaXNwb3NlKCk6IFByb21pc2U8dm9pZD4gewogICAgdGhpcy5kaXNwb3NlZCA9IHRydWUKICAgIGlmICh0aGlzLnJlY29ubmVjdFRpbWVyICE9PSB1bmRlZmluZWQpIHsKICAgICAgY2xlYXJUaW1lb3V0KHRoaXMucmVjb25uZWN0VGltZXIpCiAgICAgIHRoaXMucmVjb25uZWN0VGltZXIgPSB1bmRlZmluZWQKICAgIH0KICAgIGF3YWl0IHRoaXMuZGlzcG9zZUdlbmVyYXRpb24oKQogICAgdGhpcy5zZXRTdGF0dXMoJ2Rpc2Nvbm5lY3RlZCcpCiAgfQoKICAvLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIGludGVybmFsCgogIHByaXZhdGUgbGFiZWwoKTogc3RyaW5nIHsKICAgIHJldHVybiBgZHNoLW1jcCgke3RoaXMuc2VydmVySWR9KWAKICB9CgogIHByaXZhdGUgc2V0U3RhdHVzKHN0YXR1czogTWNwU2VydmVyU3RhdHVzLCBlcnJvcj86IHN0cmluZyk6IHZvaWQgewogICAgaWYgKHRoaXMuc3RhdHVzID09PSBzdGF0dXMgJiYgdGhpcy5lcnJvciA9PT0gZXJyb3IpIHJldHVybgogICAgdGhpcy5zdGF0dXMgPSBzdGF0dXMKICAgIHRoaXMuZXJyb3IgPSBlcnJvcgogICAgdGhpcy5vblN0YXR1c0NoYW5nZT8uKHN0YXR1cywgZXJyb3IpCiAgfQoKICBwcml2YXRlIGFzeW5jIGNvbm5lY3RHZW5lcmF0aW9uKCk6IFByb21pc2U8dm9pZD4gewogICAgY29uc3QgZ2VuZXJhdGlvbklkID0gKyt0aGlzLmdlbmVyYXRpb25JZAogICAgY29uc3QgZ2VuZXJhdGlvbiA9IG5ldyBDbGllbnQoeyBuYW1lOiAnZHNoLW1jcCcsIHZlcnNpb246ICcwLjIuMCcgfSwgeyBjYXBhYmlsaXRpZXM6IHt9IH0pCiAgICB0aGlzLmNsaWVudCA9IGdlbmVyYXRpb24KICAgIHRoaXMuc2V0U3RhdHVzKHRoaXMuY29ubmVjdGVkQXQgPT09IHVuZGVmaW5lZCA/ICdjb25uZWN0aW5nJyA6ICdyZWNvbm5lY3RpbmcnKQoKICAgIC8vIEdlbmVyYXRpb24gbGl2ZW5lc3M6IG9ubHkgdGhlIG5ld2VzdCBnZW5lcmF0aW9uIG1heSBwdWJsaXNoIHN0YXRlLgogICAgY29uc3QgaXNDdXJyZW50ID0gKCk6IGJvb2xlYW4gPT4gIXRoaXMuZGlzcG9zZWQgJiYgdGhpcy5jbGllbnQgPT09IGdlbmVyYXRpb24gJiYgZ2VuZXJhdGlvbklkID09PSB0aGlzLmdlbmVyYXRpb25JZAoKICAgIGdlbmVyYXRpb24ub25jbG9zZSA9ICgpID0+IHsKICAgICAgaWYgKCFpc0N1cnJlbnQoKSkgcmV0dXJuCiAgICAgIHRoaXMuY2xpZW50ID0gdW5kZWZpbmVkCiAgICAgIHRoaXMuc2NoZWR1bGVSZWNvbm5lY3QoKQogICAgfQogICAgZ2VuZXJhdGlvbi5zZXROb3RpZmljYXRpb25IYW5kbGVyKFRvb2xMaXN0Q2hhbmdlZE5vdGlmaWNhdGlvblNjaGVtYSwgKCkgPT4gewogICAgICBpZiAoIWlzQ3VycmVudCgpKSByZXR1cm4KICAgICAgdGhpcy5sb2dnZXI/LmluZm8/Lih0aGlzLmxhYmVsKCkgKyAnOiB0b29sIGxpc3QgY2hhbmdlZCwgcmUtc3luY2luZycpCiAgICAgIHRoaXMuZW5xdWV1ZUNhdGFsb2dTeW5jKGdlbmVyYXRpb24pCiAgICB9KQoKICAgIHRyeSB7CiAgICAgIGF3YWl0IGdlbmVyYXRpb24uY29ubmVjdChjcmVhdGVUcmFuc3BvcnQodGhpcy5lbnRyeSwgdGhpcy5hdXRoUHJvdmlkZXIpKQogICAgICBpZiAoIWlzQ3VycmVudCgpKSB7CiAgICAgICAgdHJ5IHsgYXdhaXQgZ2VuZXJhdGlvbi5jbG9zZSgpIH0gY2F0Y2ggeyAvKiBzdGFsZSAqLyB9CiAgICAgICAgcmV0dXJuCiAgICAgIH0KICAgICAgYXdhaXQgdGhpcy5lbnF1ZXVlQ2F0YWxvZ1N5bmMoZ2VuZXJhdGlvbikKICAgICAgaWYgKCFpc0N1cnJlbnQoKSkgewogICAgICAgIHRyeSB7IGF3YWl0IGdlbmVyYXRpb24uY2xvc2UoKSB9IGNhdGNoIHsgLyogc3RhbGUgKi8gfQogICAgICAgIHJldHVybgogICAgICB9CiAgICAgIHRoaXMuY29ubmVjdGVkQXQgPSBEYXRlLm5vdygpCiAgICAgIHRoaXMuZmFpbGVkQXR0ZW1wdHMgPSAwCiAgICAgIHRoaXMuc2V0U3RhdHVzKCdjb25uZWN0ZWQnKQogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgaWYgKCFpc0N1cnJlbnQoKSkgcmV0dXJuCiAgICAgIHRoaXMuY2xpZW50ID0gdW5kZWZpbmVkCiAgICAgIHRoaXMubG9nZ2VyPy53YXJuKGAke3RoaXMubGFiZWwoKX06IGNvbm5lY3Rpb24gYXR0ZW1wdCBmYWlsZWQ6ICR7ZXJyb3IgaW5zdGFuY2VvZiBFcnJvciA/IGVycm9yLm1lc3NhZ2UgOiBTdHJpbmcoZXJyb3IpfWApCiAgICAgIHRyeSB7IGF3YWl0IGdlbmVyYXRpb24uY2xvc2UoKSB9IGNhdGNoIHsgLyogY2xvc2VkIGFscmVhZHkgKi8gfQogICAgICB0aGlzLnNjaGVkdWxlUmVjb25uZWN0KGVycm9yIGluc3RhbmNlb2YgRXJyb3IgPyBlcnJvci5tZXNzYWdlIDogU3RyaW5nKGVycm9yKSkKICAgIH0KICB9CgogIHByaXZhdGUgc2NoZWR1bGVSZWNvbm5lY3QoZXJyb3I/OiBzdHJpbmcpOiB2b2lkIHsKICAgIGlmICh0aGlzLmRpc3Bvc2VkKSByZXR1cm4KICAgIGNvbnN0IHBvbGljeSA9IHRoaXMucmVjb25uZWN0CiAgICBpZiAodGhpcy5jb25uZWN0ZWRBdCAhPT0gdW5kZWZpbmVkICYmIERhdGUubm93KCkgLSB0aGlzLmNvbm5lY3RlZEF0ID49IHBvbGljeS5tYXhEZWxheU1zKSB0aGlzLmZhaWxlZEF0dGVtcHRzID0gMAogICAgdGhpcy5jb25uZWN0ZWRBdCA9IHVuZGVmaW5lZAogICAgdGhpcy5mYWlsZWRBdHRlbXB0cyArPSAxCiAgICBpZiAodGhpcy5mYWlsZWRBdHRlbXB0cyA+IHBvbGljeS5tYXhBdHRlbXB0cykgewogICAgICB0aGlzLnNldFN0YXR1cygnZmFpbGVkJywgZXJyb3IgPz8gJ2Nvbm5lY3Rpb24gZmFpbGVkIGFuZCByZWNvbm5lY3QgZ2F2ZSB1cCcpCiAgICAgIHRoaXMubG9nZ2VyPy5lcnJvcihgJHt0aGlzLmxhYmVsKCl9OiBnaXZpbmcgdXAgYWZ0ZXIgJHtwb2xpY3kubWF4QXR0ZW1wdHN9IGNvbnNlY3V0aXZlIGZhaWxlZCByZWNvbm5lY3QgYXR0ZW1wdHMg4oCUIHRvb2xzIHN0YXkgcmVnaXN0ZXJlZCBidXQgY2FsbHMgZmFpbCB1bnRpbCB0aGUgc2VydmVyIGlzIHJlc3RhcnRlZGApCiAgICAgIHJldHVybgogICAgfQogICAgY29uc3QgZGVsYXlNcyA9IE1hdGgubWluKHBvbGljeS5tYXhEZWxheU1zLCBwb2xpY3kuaW5pdGlhbERlbGF5TXMgKiAyICoqICh0aGlzLmZhaWxlZEF0dGVtcHRzIC0gMSkpCiAgICB0aGlzLnNldFN0YXR1cygncmVjb25uZWN0aW5nJywgZXJyb3IpCiAgICB0aGlzLmxvZ2dlcj8ud2FybihgJHt0aGlzLmxhYmVsKCl9OiByZWNvbm5lY3RpbmcgaW4gJHtkZWxheU1zfW1zIChhdHRlbXB0ICR7dGhpcy5mYWlsZWRBdHRlbXB0c30vJHtwb2xpY3kubWF4QXR0ZW1wdHN9KWApCiAgICB0aGlzLnJlY29ubmVjdFRpbWVyID0gc2V0VGltZW91dCgoKSA9PiB7CiAgICAgIHRoaXMucmVjb25uZWN0VGltZXIgPSB1bmRlZmluZWQKICAgICAgdm9pZCB0aGlzLmNvbm5lY3RHZW5lcmF0aW9uKCkKICAgIH0sIGRlbGF5TXMpCiAgICB0aGlzLnJlY29ubmVjdFRpbWVyLnVucmVmPy4oKQogIH0KCiAgLyoqIFNlcmlhbGl6ZSBjYXRhbG9nIGZldGNoZXMgYW5kIGZpcmUgb25DYXRhbG9nQ2hhbmdlIGFmdGVyIGVhY2ggc3VjY2Vzcy4gKi8KICBwcml2YXRlIGVucXVldWVDYXRhbG9nU3luYyhnZW5lcmF0aW9uOiBDbGllbnQpOiBQcm9taXNlPHZvaWQ+IHsKICAgIGNvbnN0IHJ1biA9IHRoaXMuc3luY0NoYWluLnRoZW4oYXN5bmMgKCkgPT4gewogICAgICBpZiAodGhpcy5kaXNwb3NlZCB8fCB0aGlzLmNsaWVudCAhPT0gZ2VuZXJhdGlvbikgcmV0dXJuCiAgICAgIGNvbnN0IG5leHQgPSBhd2FpdCBmZXRjaFRvb2xDYXRhbG9nKGdlbmVyYXRpb24pCiAgICAgIGlmICh0aGlzLmRpc3Bvc2VkIHx8IHRoaXMuY2xpZW50ICE9PSBnZW5lcmF0aW9uKSByZXR1cm4KICAgICAgdGhpcy5jYXRhbG9nID0gbmV4dAogICAgICB0aGlzLm9uQ2F0YWxvZ0NoYW5nZT8uKHRoaXMuY2F0YWxvZykKICAgIH0pCiAgICB0aGlzLnN5bmNDaGFpbiA9IHJ1bi5jYXRjaCgoKSA9PiB7fSkKICAgIHJldHVybiBydW4KICB9CgogIHByaXZhdGUgYXN5bmMgZGlzcG9zZUdlbmVyYXRpb24oKTogUHJvbWlzZTx2b2lkPiB7CiAgICBjb25zdCBnZW5lcmF0aW9uID0gdGhpcy5jbGllbnQKICAgIHRoaXMuY2xpZW50ID0gdW5kZWZpbmVkCiAgICB0aGlzLmdlbmVyYXRpb25JZCArPSAxCiAgICBpZiAoZ2VuZXJhdGlvbiA9PT0gdW5kZWZpbmVkKSByZXR1cm4KICAgIHRyeSB7CiAgICAgIC8vIGNsb3NlKCkgY2FuIHdlZGdlIChlLmcuIGEgc3RkaW8gY2hpbGQgdGhhdCBpZ25vcmVzIHN0ZGluIEVPRiksIHdoaWNoCiAgICAgIC8vIHdvdWxkIGhhbmcgcmVjb25maWd1cmUoKSBiZWZvcmUgaXQgZXZlciBzdGFydHMgdGhlIG5ldyBnZW5lcmF0aW9uLgogICAgICAvLyBSYWNlIGl0IGFnYWluc3QgYSBoYXJkIHRpbWVvdXQgc28gYW4gZWRpdCBhbHdheXMgcmVjb25uZWN0cyBwcm9tcHRseS4KICAgICAgYXdhaXQgUHJvbWlzZS5yYWNlKFsKICAgICAgICBnZW5lcmF0aW9uLmNsb3NlKCksCiAgICAgICAgbmV3IFByb21pc2UocmVzb2x2ZSA9PiB7CiAgICAgICAgICBjb25zdCB0aW1lciA9IHNldFRpbWVvdXQoKCkgPT4gcmVzb2x2ZSh1bmRlZmluZWQpLCBDTE9TRV9SQUNFX1RJTUVPVVRfTVMpCiAgICAgICAgICB0aW1lci51bnJlZj8uKCkKICAgICAgICB9KSwKICAgICAgXSkKICAgIH0gY2F0Y2ggewogICAgICAvLyBUaGUgZ2VuZXJhdGlvbiBtYXkgYWxyZWFkeSBiZSBjbG9zZWQ7IGlnbm9yZS4KICAgIH0KICB9Cn0=
+/**
+ * Per-server connection supervisor: owns the MCP client/transport generation
+ * for one configured server, keeps the tool catalog in sync (including
+ * `notifications/tools/list_changed` re-syncs), and restarts the server with
+ * bounded exponential backoff when the connection drops.
+ *
+ * One outage shares one attempt budget (maxAttempts consecutive failed
+ * attempts, delays doubling from initialDelayMs up to maxDelayMs). A
+ * connection that stays up past the stability window closes the outage, so a
+ * crash-looping server still exhausts the cap instead of restarting forever.
+ * Exhaustion marks the server `failed` and stops; the only way back is an
+ * explicit start (server toggle / edit / test).
+ */
+
+import { Client } from '@modelcontextprotocol/sdk/client/index.js'
+import { ToolListChangedNotificationSchema } from '@modelcontextprotocol/sdk/types.js'
+import type { OAuthClientProvider } from '@modelcontextprotocol/sdk/client/auth.js'
+import type { McpServerEntry, McpServerStatus } from '../protocol.ts'
+import { fetchToolCatalog, type McpToolCatalogEntry } from './bridge.ts'
+
+/** Defaults shared with the engine. */
+export const RECONNECT_DEFAULTS = Object.freeze({
+  enabled: true,
+  initialDelayMs: 500,
+  maxDelayMs: 30_000,
+  maxAttempts: 10,
+})
+
+const GENERATION_CLOSE_TIMEOUT_MS = 5_000
+
+/** How long a generation close may take before teardown proceeds anyway. */
+const CLOSE_RACE_TIMEOUT_MS = 5_000
+
+/** A minimal logger interface (the plugin passes ctx.logger). */
+export interface ConnectionLogger {
+  warn(message: string): void
+  error(message: string): void
+  info?(message: string): void
+}
+
+/** Options for one ServerConnection. */
+export interface ServerConnectionOptions {
+  toolCallTimeoutMs: number
+  /** Called whenever status or error changes. */
+  onStatusChange?: (status: McpServerStatus, error?: string) => void
+  /** Called after the tool catalog is (re)built — the engine re-registers tools. */
+  onCatalogChange?: (catalog: ReadonlyMap<string, McpToolCatalogEntry>) => void
+  logger?: ConnectionLogger
+  /** Reconnect policy overrides (tests). */
+  reconnect?: Partial<typeof RECONNECT_DEFAULTS>
+  /**
+   * Builds the OAuth provider for the CURRENT entry (undefined when OAuth is
+   * not configured). Called on every transport creation so a reconfigure
+   * picks up the updated entry immediately.
+   */
+  authProviderFactory?: () => OAuthClientProvider | undefined
+}
+
+/** Scrub the ambient env for a spawned MCP server process. */
+export function buildChildEnv(extra: Record<string, string>): Record<string, string> {
+  const env: Record<string, string> = {}
+  for (const [key, value] of Object.entries(process.env)) {
+    if (value === undefined) continue
+    if (key.toUpperCase().startsWith('DSH_')) continue
+    if (SENSITIVE_ENV_PATTERN.test(key)) continue
+    env[key] = value
+  }
+  return { ...env, ...extra }
+}
+
+/** Credential-shaped environment variable names (same scrub as dsh-subprocess). */
+const SENSITIVE_ENV_PATTERN = /(^|_)(KEY|TOKEN|SECRET|PASSWORD|PASSWD|CREDENTIAL|API_KEY|AUTH)(_|$)/i
+
+/**
+ * Build the MCP transport for one server entry. When an OAuth provider is
+ * supplied (and the transport supports it), a 401 Bearer challenge triggers
+ * the SDK's OAuth flow instead of failing the connection.
+ */
+export function createTransport(entry: McpServerEntry, authProvider?: OAuthClientProvider): import('@modelcontextprotocol/sdk/shared/transport.js').Transport {
+  const transport = entry.transport
+  if (transport.type === 'stdio') {
+    return new StdioClientTransport({
+      command: transport.command,
+      args: transport.args,
+      env: buildChildEnv(transport.env),
+      cwd: transport.cwd === '' ? undefined : transport.cwd,
+    })
+  }
+  if (transport.type === 'sse') {
+    // Legacy SSE: the client opens the GET stream and POSTs messages to the
+    // endpoint the server announces. requestInit headers are attached to BOTH
+    // the SSE GET and the POSTs (the SDK's custom fetch merges _commonHeaders).
+    return new SSEClientTransport(new URL(transport.url), {
+      requestInit: { headers: transport.headers },
+      ...(authProvider !== undefined ? { authProvider } : {}),
+    })
+  }
+  return new StreamableHTTPClientTransport(new URL(transport.url), {
+    requestInit: { headers: transport.headers },
+    ...(authProvider !== undefined ? { authProvider } : {}),
+  })
+}
+
+import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
+import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js'
+import { SSEClientTransport } from '@modelcontextprotocol/sdk/client/sse.js'
+
+/**
+ * The connection supervisor for one server. Not disposable by itself — the
+ * engine owns lifecycle (start/dispose); test() runs its own one-shot
+ * generation.
+ */
+export class ServerConnection {
+  readonly serverId: string
+  private entry: McpServerEntry
+  private toolCallTimeoutMs: number
+  private readonly onStatusChange: ServerConnectionOptions['onStatusChange']
+  private readonly onCatalogChange: ServerConnectionOptions['onCatalogChange']
+  private readonly logger: ConnectionLogger | undefined
+  private readonly reconnect: { enabled: boolean; initialDelayMs: number; maxDelayMs: number; maxAttempts: number }
+  private readonly authProviderFactory: ServerConnectionOptions['authProviderFactory']
+  private authProvider: OAuthClientProvider | undefined
+  private status: McpServerStatus = 'disconnected'
+  private error: string | undefined
+  private catalog = new Map<string, McpToolCatalogEntry>()
+  /** The current generation's client; undefined during backoff and after final failure. */
+  private client: Client | undefined
+  private disposed = false
+  private reconnectTimer: NodeJS.Timeout | undefined
+  private failedAttempts = 0
+  private connectedAt: number | undefined
+  private generationId = 0
+  /** Serializes catalog builds so two re-syncs never interleave. */
+  private syncChain: Promise<void> = Promise.resolve()
+
+  constructor(entry: McpServerEntry, opts: ServerConnectionOptions) {
+    this.serverId = entry.id
+    this.entry = entry
+    this.toolCallTimeoutMs = opts.toolCallTimeoutMs
+    this.onStatusChange = opts.onStatusChange
+    this.onCatalogChange = opts.onCatalogChange
+    this.logger = opts.logger
+    this.reconnect = { ...RECONNECT_DEFAULTS, ...opts.reconnect }
+    this.authProviderFactory = opts.authProviderFactory
+    this.authProvider = opts.authProviderFactory?.()
+  }
+
+  getStatus(): McpServerStatus { return this.status }
+  getError(): string | undefined { return this.error }
+  getCatalog(): ReadonlyMap<string, McpToolCatalogEntry> { return this.catalog }
+  getToolCount(): number { return this.catalog.size }
+  /** The live client, or undefined while not connected. */
+  getClient(): Client | undefined { return this.client }
+  /** The entry snapshot this connection was started from. */
+  getEntry(): McpServerEntry { return this.entry }
+
+  /** Replace the underlying entry (edit) and restart from the new config. */
+  async reconfigure(entry: McpServerEntry): Promise<void> {
+    this.entry = entry
+    this.toolCallTimeoutMs = entry.toolCallTimeoutMs
+    // A pending backoff timer from an earlier outage must not fire after the
+    // reconfig: it would start a stale-generation attempt against the new
+    // entry and confuse the status transitions.
+    if (this.reconnectTimer !== undefined) {
+      clearTimeout(this.reconnectTimer)
+      this.reconnectTimer = undefined
+    }
+    await this.disposeGeneration()
+    this.failedAttempts = 0
+    this.connectedAt = undefined
+    // 重新按新 entry 构建 OAuth provider（oauth 开关/url 可能已变）。
+    this.authProvider = this.authProviderFactory?.()
+    void this.connectGeneration()
+  }
+
+  /** Start connecting (idempotent; an active/reconnecting connection is left alone). */
+  start(): void {
+    if (this.disposed) return
+    if (this.status === 'connecting' || this.status === 'connected' || this.status === 'reconnecting') return
+    this.failedAttempts = 0
+    this.connectedAt = undefined
+    void this.connectGeneration()
+  }
+
+  /** One-shot probe: connect, list tools, close. Never leaves a live connection. */
+  async test(): Promise<{ ok: boolean; toolCount?: number; latencyMs?: number; error?: string }> {
+    const started = Date.now()
+    const generation = new Client({ name: 'dsh-mcp', version: '0.2.0' }, { capabilities: {} })
+    try {
+      await generation.connect(createTransport(this.entry, this.authProvider))
+      const catalog = await fetchToolCatalog(generation)
+      await generation.close()
+      return { ok: true, toolCount: catalog.size, latencyMs: Date.now() - started }
+    } catch (error) {
+      try { await generation.close() } catch { /* already closed */ }
+      return { ok: false, latencyMs: Date.now() - started, error: error instanceof Error ? error.message : String(error) }
+    }
+  }
+
+  /** Close the connection and cancel any pending reconnect. */
+  async dispose(): Promise<void> {
+    this.disposed = true
+    if (this.reconnectTimer !== undefined) {
+      clearTimeout(this.reconnectTimer)
+      this.reconnectTimer = undefined
+    }
+    await this.disposeGeneration()
+    this.setStatus('disconnected')
+  }
+
+  // ------------------------------------------------------------- internal
+
+  private label(): string {
+    return `dsh-mcp(${this.serverId})`
+  }
+
+  private setStatus(status: McpServerStatus, error?: string): void {
+    if (this.status === status && this.error === error) return
+    this.status = status
+    this.error = error
+    this.onStatusChange?.(status, error)
+  }
+
+  private async connectGeneration(): Promise<void> {
+    const generationId = ++this.generationId
+    const generation = new Client({ name: 'dsh-mcp', version: '0.2.0' }, { capabilities: {} })
+    this.client = generation
+    this.setStatus(this.connectedAt === undefined ? 'connecting' : 'reconnecting')
+
+    // Generation liveness: only the newest generation may publish state.
+    const isCurrent = (): boolean => !this.disposed && this.client === generation && generationId === this.generationId
+
+    generation.onclose = () => {
+      if (!isCurrent()) return
+      this.client = undefined
+      this.scheduleReconnect()
+    }
+    generation.setNotificationHandler(ToolListChangedNotificationSchema, () => {
+      if (!isCurrent()) return
+      this.logger?.info?.(this.label() + ': tool list changed, re-syncing')
+      this.enqueueCatalogSync(generation)
+    })
+
+    try {
+      await generation.connect(createTransport(this.entry, this.authProvider))
+      if (!isCurrent()) {
+        try { await generation.close() } catch { /* stale */ }
+        return
+      }
+      await this.enqueueCatalogSync(generation)
+      if (!isCurrent()) {
+        try { await generation.close() } catch { /* stale */ }
+        return
+      }
+      this.connectedAt = Date.now()
+      this.failedAttempts = 0
+      this.setStatus('connected')
+    } catch (error) {
+      if (!isCurrent()) return
+      this.client = undefined
+      this.logger?.warn(`${this.label()}: connection attempt failed: ${error instanceof Error ? error.message : String(error)}`)
+      try { await generation.close() } catch { /* closed already */ }
+      this.scheduleReconnect(error instanceof Error ? error.message : String(error))
+    }
+  }
+
+  private scheduleReconnect(error?: string): void {
+    if (this.disposed) return
+    const policy = this.reconnect
+    if (this.connectedAt !== undefined && Date.now() - this.connectedAt >= policy.maxDelayMs) this.failedAttempts = 0
+    this.connectedAt = undefined
+    this.failedAttempts += 1
+    if (this.failedAttempts > policy.maxAttempts) {
+      this.setStatus('failed', error ?? 'connection failed and reconnect gave up')
+      this.logger?.error(`${this.label()}: giving up after ${policy.maxAttempts} consecutive failed reconnect attempts — tools stay registered but calls fail until the server is restarted`)
+      return
+    }
+    const delayMs = Math.min(policy.maxDelayMs, policy.initialDelayMs * 2 ** (this.failedAttempts - 1))
+    this.setStatus('reconnecting', error)
+    this.logger?.warn(`${this.label()}: reconnecting in ${delayMs}ms (attempt ${this.failedAttempts}/${policy.maxAttempts})`)
+    this.reconnectTimer = setTimeout(() => {
+      this.reconnectTimer = undefined
+      void this.connectGeneration()
+    }, delayMs)
+    this.reconnectTimer.unref?.()
+  }
+
+  /** Serialize catalog fetches and fire onCatalogChange after each success. */
+  private enqueueCatalogSync(generation: Client): Promise<void> {
+    const run = this.syncChain.then(async () => {
+      if (this.disposed || this.client !== generation) return
+      const next = await fetchToolCatalog(generation)
+      if (this.disposed || this.client !== generation) return
+      this.catalog = next
+      this.onCatalogChange?.(this.catalog)
+    })
+    this.syncChain = run.catch(() => {})
+    return run
+  }
+
+  private async disposeGeneration(): Promise<void> {
+    const generation = this.client
+    this.client = undefined
+    this.generationId += 1
+    if (generation === undefined) return
+    try {
+      // close() can wedge (e.g. a stdio child that ignores stdin EOF), which
+      // would hang reconfigure() before it ever starts the new generation.
+      // Race it against a hard timeout so an edit always reconnects promptly.
+      await Promise.race([
+        generation.close(),
+        new Promise(resolve => {
+          const timer = setTimeout(() => resolve(undefined), CLOSE_RACE_TIMEOUT_MS)
+          timer.unref?.()
+        }),
+      ])
+    } catch {
+      // The generation may already be closed; ignore.
+    }
+  }
+}

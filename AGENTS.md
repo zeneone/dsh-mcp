@@ -1,1 +1,38 @@
-IyBBR0VOVFMubWQg4oCUIGRzaC1tY3AKCkRTSCBXZWIgR1VJIOeahCBNQ1Ag5pyN5Yqh5Zmo566h55CG5o+S5Lu277ya5pyN5Yqh5Zmo5YiX6KGo566h55CG77yI5aKe5Yig5pS5L+WQr+eUqOemgeeUqC/mtYvor5XvvIkrIOS8muivnee6pwrov57mjqXpgInmi6kgKyDmr4/kvJror53kvZznlKjln5/lt6Xlhbfms6jlhozvvIhgbWNwX188aWQ+X188dG9vbD5g77yJ77yM5Z+65LqOIEBtb2RlbGNvbnRleHRwcm90b2NvbC9zZGvjgIIKCiMjIOWuieWFqOaooeWei++8iOacrOWMheacgOmHjeeahOe6quW+i++8iQoKLSDmnI3liqHlmajphY3nva7lrZggYH4vLmRzaC9kc2gtbWNwLmpzb25g77yI5Y6f5a2Q5YaZ5YWl44CBMDYwMO+8ie+8m3N0ZGlvIOeOr+Wig+WPmOmHj+S4jiBIVFRQIOWktAogIO+8iOWmgiBBdXRob3JpemF0aW9u77yJ5LulKirmmI7mlocqKuWtmOWcqOivpeaWh+S7tuKAlOKAlOS4jiBkc2gtc3NoIOWQjOS4gOS/oeS7u+aooeWei++8jOWIq+S4uiLohLHmlY8i5Yqg5a+G77yMCiAg5Lmf5Yir5oqK6K+l6Lev5b6E5pq06Zyy57uZ5qih5Z6L5oiW5pel5b+X77ybQVBJIOawuOS4jei/lOWbnuWvhumSpeWAvO+8iOaRmOimgeWPque7mSBoZWFkZXIg6ZSu5ZCN77yJ44CCCi0gc3RkaW8g5Lyg6L6T5Lul5a6/5Li76L+b56iL5p2D6ZmQ5ZCv5YqoKirnlKjmiLfphY3nva7nmoTlkb3ku6QqKu+8m01DUCDlt6XlhbfovpPlh7oqKuWOn+agt+i/lOWbnioq77yI5LiN6ISx5pWP77yJ77yMCiAg5Y+v6IO95oqK6L+c56uv5pWw5o2u5bim5Zue5a+56K+d6K6w5b2V77yb6LCD55So5raI6ICX55yf5a6e55qE5aSW6YOo6L+b56iLL+e9kee7nOi1hOa6kOOAggotIOaJgOaciSBgL2FwaS9kc2gtbWNwLypgIOi3r+eUseS7hemZkCBsb29wYmFja++8m+W3peWFt+WQjeWRveWQjeepuumXtOS4uuacjeWKoeWZqCBgaWRg77yIMS0zMiDkvY0KICBgW0EtWmEtejAtOV8tXWDvvInvvIzmlLnlkI3kuI3mlLnlt6XlhbflkI3jgIIKLSBPQXV0aO+8iHNyYy9vYXV0aC50c++8ie+8muS7pOeJjOWtmCBgfi8uZHNoL2RzaC1tY3Atb2F1dGgvPHNlcnZlcklkPi5qc29uYO+8iDA2MDAg5piO5paH77yM5LiOCiAg6YWN572u5paH5Lu25ZCM5L+h5Lu75qih5Z6L77yJ77ybcHJvdmlkZXIg5peg54q25oCB77yI5q+P5qyh5LuOIHN0b3JlIOivu++8ie+8jOWbnuiwg+acjeWKoeWZqOS4uuWFqOWxgOWNleS+i+WbnueOr+ebkeWQrOOAggoKIyMg5rOo5YaM6K+t5LmJ77yI5a655piT6Lip5Z2R77yJCgotIOWFqOWxgOW8gOWFsyA9IOacjeWKoeWZqCBgZW5hYmxlZGDvvJvkvJror53nuqfpgInmi6kgPSBzdG9yZSDkuK3nmoQgYHNlc3Npb25TZWxlY3Rpb25zYO+8iCoq56m65pWw57uECiAg5piv5pi+5byPIuS4jei/nuaOpeS7u+S9lSLvvIzkuI4i5pyq6K6+572u77yI6buY6K6k5YWo6YOo5ZCv55So77yJIuS4jeWQjCoq4oCU4oCU5rWL6K+V6YeM5pyJ5pat6KiA77yJ44CCCi0g5bel5YW357uPIGBhZ2VudC5jdHgudG9vbHMucmVnaXN0ZXJgIOS9nOeUqOWfn+azqOWGjO+8m2BhZ2VudC9jcmVhdGVkYCDml7YgYXR0YWNo44CBCiAgYGFnZW50L2Rpc3Bvc2VkYCDml7YgZGV0YWNo77yb5pyN5Yqh5Zmo5aKe5Yig5pS5L+WQr+eUqOWIh+aNoi/pgInmi6nlj5jmm7Tpg73op6blj5EgcmVzeW5j44CCCi0g5qGl5o6l5bGC5p6E6YCgKirljp/lp4sgVG9vbERlZmluaXRpb24qKu+8iE1DUCBpbnB1dFNjaGVtYSDlt7LmmK8gSlNPTiBTY2hlbWHvvInvvIzkuI3opoHnlKgKICBgZGVmaW5lVG9vbGDvvIjlroPmjInlsZ7mgKfooajnvJbor5HvvIzkvJrnoLTlnY8gTUNQIHNjaGVtYe+8ieOAggotICoq57G75Z6L56iL5bqP5ouG5YiGKirvvJrlrr/kuLvku6PnoIHnpoHmraIgaW1wb3J0IGBAZGVlcHNlZWstYWkvZHNoLWFnZW50YCDmiJYgYEBkZWVwc2Vlay1haS9kc2gtc2Vzc2lvbmAKICDmoLnlhaXlj6PvvIjkvJrluKblhaUgYGN0eC5zZXNzaW9uczogU2Vzc2lvblN0b3JlYCDlop7lvLrvvIzkuI7lrqLmiLfnq68gcnVudGltZSDnmoQgYElTZXNzaW9uc2Ag5Yay56qB77yMCiAgc2tpcExpYkNoZWNrIOS8mumdmem7mOWQnuaOieWFqOmDqOWFtuWug+WinuW8uu+8ieKAlOKAlGVuZ2luZSDnlKjnu5PmnoTnsbvlnosgYEFnZW50TGlrZWDjgILlrr/kuLvkuI7lrqLmiLfnq68KICDliIbliKvnlKggdHNjb25maWcuanNvbiAvIHRzY29uZmlnLmNsaWVudC5qc29uIOexu+Wei+ajgOafpe+8m3BucG0gb3ZlcnJpZGVzIOaKiuWFqOmDqAogIGBAZGVlcHNlZWstYWkvZHNoLSpgIOmSieWcqCAwLjEuMC1yYy4377yI5re35YWlIHJjLjgg5Ymv5pys5Lya5oqKIFNsb3RNYXAg5aKe5by65ouG5Yiw5LiN5ZCM5qih5Z2X6Lqr5Lu977yJ44CCCgojIyDmj5DkuqTliY3mo4Dmn6UKCmBgYHNoCnBucG0gcnVuIHR5cGVjaGVjawpwbnBtIHRlc3QgICAgICAgICMg5ZCr55yf5a6eIHN0ZGlvIE1DUCDmnI3liqHlmajnmoTnq6/liLDnq68KcG5wbSBydW4gYnVpbGQKYGBg
+# AGENTS.md — dsh-mcp
+
+DSH Web GUI 的 MCP 服务器管理插件：服务器列表管理（增删改/启用禁用/测试）+ 会话级
+连接选择 + 每会话作用域工具注册（`mcp__<id>__<tool>`），基于 @modelcontextprotocol/sdk。
+
+## 安全模型（本包最重的纪律）
+
+- 服务器配置存 `~/.dsh/dsh-mcp.json`（原子写入、0600）；stdio 环境变量与 HTTP 头
+  （如 Authorization）以**明文**存在该文件——与 dsh-ssh 同一信任模型，别为"脱敏"加密，
+  也别把该路径暴露给模型或日志；API 永不返回密钥值（摘要只给 header 键名）。
+- stdio 传输以宿主进程权限启动**用户配置的命令**；MCP 工具输出**原样返回**（不脱敏），
+  可能把远端数据带回对话记录；调用消耗真实的外部进程/网络资源。
+- 所有 `/api/dsh-mcp/*` 路由仅限 loopback；工具名命名空间为服务器 `id`（1-32 位
+  `[A-Za-z0-9_-]`），改名不改工具名。
+- OAuth（src/oauth.ts）：令牌存 `~/.dsh/dsh-mcp-oauth/<serverId>.json`（0600 明文，与
+  配置文件同信任模型）；provider 无状态（每次从 store 读），回调服务器为全局单例回环监听。
+
+## 注册语义（容易踩坑）
+
+- 全局开关 = 服务器 `enabled`；会话级选择 = store 中的 `sessionSelections`（**空数组
+  是显式"不连接任何"，与"未设置（默认全部启用）"不同**——测试里有断言）。
+- 工具经 `agent.ctx.tools.register` 作用域注册；`agent/created` 时 attach、
+  `agent/disposed` 时 detach；服务器增删改/启用切换/选择变更都触发 resync。
+- 桥接层构造**原始 ToolDefinition**（MCP inputSchema 已是 JSON Schema），不要用
+  `defineTool`（它按属性表编译，会破坏 MCP schema）。
+- **类型程序拆分**：宿主代码禁止 import `@deepseek-ai/dsh-agent` 或 `@deepseek-ai/dsh-session`
+  根入口（会带入 `ctx.sessions: SessionStore` 增强，与客户端 runtime 的 `ISessions` 冲突，
+  skipLibCheck 会静默吞掉全部其它增强）——engine 用结构类型 `AgentLike`。宿主与客户端
+  分别用 tsconfig.json / tsconfig.client.json 类型检查；pnpm overrides 把全部
+  `@deepseek-ai/dsh-*` 钉在 0.1.0-rc.7（混入 rc.8 副本会把 SlotMap 增强拆到不同模块身份）。
+
+## 提交前检查
+
+```sh
+pnpm run typecheck
+pnpm test        # 含真实 stdio MCP 服务器的端到端
+pnpm run build
+```

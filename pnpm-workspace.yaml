@@ -1,1 +1,11 @@
-cGFja2FnZXM6CiAgLSAuCgphbGxvd0J1aWxkczoKICBlc2J1aWxkOiB0cnVlCgojIFRoZSBkc2ggU0RLIHBhY2thZ2VzIG11c3QgcmVzb2x2ZSB0byBPTkUgdmVyc2lvbiBhY3Jvc3MgdGhlIHdob2xlIHRyZWU6CiMgbWl4ZWQgcmMuNy9yYy44IGNvcGllcyBzcGxpdCBUeXBlU2NyaXB0IG1vZHVsZSBhdWdtZW50YXRpb25zIChlYWNoIGNvcHkncwojIFNsb3RNYXAvR2xvYmFsU3RhbmRhcmRQcm9wcyBtZXJnZXMgbGFuZCBpbiBkaWZmZXJlbnQgbW9kdWxlIGlkZW50aXRpZXMpLgpvdmVycmlkZXM6CiAgJ0BkZWVwc2Vlay1haS9kc2gtKic6IDAuMS4wLXJjLjcK
+packages:
+  - .
+
+allowBuilds:
+  esbuild: true
+
+# The dsh SDK packages must resolve to ONE version across the whole tree:
+# mixed rc.7/rc.8 copies split TypeScript module augmentations (each copy's
+# SlotMap/GlobalStandardProps merges land in different module identities).
+overrides:
+  '@deepseek-ai/dsh-*': 0.1.0-rc.7

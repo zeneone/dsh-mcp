@@ -1,1 +1,83 @@
-LyoqCiAqIEFnZW50IHRvb2xzOiB0aGUgbW9kZWwtZmFjaW5nIHN1cmZhY2Ugb2YgdGhlIE1DUCBzZXJ2ZXIgbWFuYWdlci4gVGhlIE1DUAogKiBzZXJ2ZXJzJyBvd24gdG9vbHMgYXBwZWFyIGluIHRoZSBhZ2VudCdzIHRvb2xzZXQgYXMKICogYG1jcF9fPHNlcnZlcklkPl9fPHJhd05hbWU+YCAocmVnaXN0ZXJlZCBwZXIgc2Vzc2lvbik7IHRoaXMgdG9vbCBhbnN3ZXJzCiAqICJ3aGF0IE1DUCBzZXJ2ZXJzIGFyZSBjb25maWd1cmVkIGFuZCB3aGF0IGlzIHRoZWlyIHN0YXRlIi4KICovCgppbXBvcnQgeyBkZWZpbmVUb29sIH0gZnJvbSAnQGRlZXBzZWVrLWFpL2RzaC10b29scycKaW1wb3J0IHR5cGUgeyBDb250ZW50QmxvY2sgfSBmcm9tICdAZGVlcHNlZWstYWkvZHNoLWxsbScKaW1wb3J0IHR5cGUgeyBNY3BFbmdpbmUgfSBmcm9tICcuL2VuZ2luZS50cycKaW1wb3J0IHR5cGUgeyBNY3BTZXJ2ZXJTdW1tYXJ5IH0gZnJvbSAnLi9wcm90b2NvbC50cycKCi8qKiBPbmUgdGV4dCBjb250ZW50IGJsb2NrICh0aGUgb25seSByZW5kZXIgc2hhcGUgdGhlc2UgdG9vbHMgZW1pdCkuICovCmZ1bmN0aW9uIHRleHQodmFsdWU6IHN0cmluZyk6IENvbnRlbnRCbG9ja1tdIHsKICByZXR1cm4gW3sgdHlwZTogJ3RleHQnLCB0ZXh0OiB2YWx1ZSB9XQp9CgovKiogU2VydmVyIHRhYmxlIHJlbmRlci4gKi8KZnVuY3Rpb24gcmVuZGVyU2VydmVycyhzZXJ2ZXJzOiBBcnJheTx7IGlkOiBzdHJpbmc7IG5hbWU6IHN0cmluZzsgZW5hYmxlZDogYm9vbGVhbjsgdHJhbnNwb3J0VHlwZTogc3RyaW5nOyBzdGF0dXM6IHN0cmluZzsgdG9vbENvdW50OiBudW1iZXI7IGVycm9yPzogc3RyaW5nIH0+KTogc3RyaW5nIHsKICBpZiAoc2VydmVycy5sZW5ndGggPT09IDApIHJldHVybiAnbm8gTUNQIHNlcnZlcnMgY29uZmlndXJlZCDigJQgYWRkIHRoZW0gaW4gdGhlIEdVSSAoTUNQIHBhbmVsKScKICBjb25zdCByb3dzID0gc2VydmVycy5tYXAoc2VydmVyID0+IFsKICAgIHNlcnZlci5pZCwKICAgIHNlcnZlci5uYW1lLAogICAgc2VydmVyLmVuYWJsZWQgPyAnZW5hYmxlZCcgOiAnZGlzYWJsZWQnLAogICAgc2VydmVyLnRyYW5zcG9ydFR5cGUsCiAgICBzZXJ2ZXIuc3RhdHVzID09PSAnJyA/ICctJyA6IHNlcnZlci5zdGF0dXMsCiAgICBTdHJpbmcoc2VydmVyLnRvb2xDb3VudCksCiAgICBzZXJ2ZXIuZXJyb3IgPz8gJycsCiAgXS5qb2luKCcgfCAnKSkKICByZXR1cm4gWydpZCB8IG5hbWUgfCBlbmFibGVkIHwgdHJhbnNwb3J0IHwgc3RhdHVzIHwgdG9vbHMgfCBlcnJvcicsICctLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0nLCAuLi5yb3dzXS5qb2luKCdcbicpCn0KCi8qKiBUaGUgc2VydmVyLWxpc3QgdG9vbC4gKi8KZXhwb3J0IGZ1bmN0aW9uIG1jcExpc3RUb29sKGVuZ2luZTogTWNwRW5naW5lKSB7CiAgcmV0dXJuIGRlZmluZVRvb2woewogICAgbmFtZTogJ21jcF9saXN0JywKICAgIGRlc2NyaXB0aW9uOiAnTGlzdCBjb25maWd1cmVkIE1DUCBzZXJ2ZXJzIChpZCwgbmFtZSwgZW5hYmxlZCwgdHJhbnNwb3J0LCBydW50aW1lIHN0YXR1cywgdG9vbCBjb3VudCkuICcgKwogICAgICAnVXNlIG1jcF9fPHNlcnZlcklkPl9fPHRvb2xOYW1lPiB0b29scyB0byBjYWxsIHRoZSBzZXJ2ZXJzXCcgb3duIHRvb2xzOyB0aGUgZW5hYmxlZCBzZXJ2ZXJzIGEgc2Vzc2lvbiBjb25uZWN0cyB0byBhcmUgZ292ZXJuZWQgYnkgdGhlIEdVSSBNQ1AgcGFuZWwgc2VsZWN0aW9uLiAnICsKICAgICAgJ1RyaWdnZXJzOiBNQ1Agc2VydmVycywgbWNwLCBjb25maWd1cmVkIHNlcnZlcnMsIHdoaWNoIHRvb2xzIGFyZSBhdmFpbGFibGUuJywKICAgIHBhcmFtZXRlcnM6IHt9LAogICAgb3V0cHV0OiB7CiAgICAgIHNjaGVtYTogewogICAgICAgIHR5cGU6ICdvYmplY3QnLAogICAgICAgIGFkZGl0aW9uYWxQcm9wZXJ0aWVzOiBmYWxzZSwKICAgICAgICBwcm9wZXJ0aWVzOiB7CiAgICAgICAgICBzZXJ2ZXJzOiB7CiAgICAgICAgICAgIHR5cGU6ICdhcnJheScsCiAgICAgICAgICAgIHJlcXVpcmVkOiB0cnVlLAogICAgICAgICAgICBpdGVtczogewogICAgICAgICAgICAgIHR5cGU6ICdvYmplY3QnLAogICAgICAgICAgICAgIGFkZGl0aW9uYWxQcm9wZXJ0aWVzOiBmYWxzZSwKICAgICAgICAgICAgICBwcm9wZXJ0aWVzOiB7CiAgICAgICAgICAgICAgICBpZDogeyB0eXBlOiAnc3RyaW5nJywgcmVxdWlyZWQ6IHRydWUgfSwKICAgICAgICAgICAgICAgIG5hbWU6IHsgdHlwZTogJ3N0cmluZycsIHJlcXVpcmVkOiB0cnVlIH0sCiAgICAgICAgICAgICAgICBlbmFibGVkOiB7IHR5cGU6ICdib29sZWFuJywgcmVxdWlyZWQ6IHRydWUgfSwKICAgICAgICAgICAgICAgIHRyYW5zcG9ydFR5cGU6IHsgdHlwZTogJ3N0cmluZycsIGVudW06IFsnc3RkaW8nLCAnc3RyZWFtYWJsZS1odHRwJywgJ3NzZSddLCByZXF1aXJlZDogdHJ1ZSB9LAogICAgICAgICAgICAgICAgc3RhdHVzOiB7IHR5cGU6ICdzdHJpbmcnLCByZXF1aXJlZDogdHJ1ZSB9LAogICAgICAgICAgICAgICAgdG9vbENvdW50OiB7IHR5cGU6ICdpbnRlZ2VyJywgcmVxdWlyZWQ6IHRydWUgfSwKICAgICAgICAgICAgICAgIGVycm9yOiB7IHR5cGU6ICdzdHJpbmcnIH0sCiAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgfSwKICAgICAgICAgIH0sCiAgICAgICAgfSwKICAgICAgfSwKICAgICAgcmVuZGVyOiAoX2FyZ3MsIHZhbHVlOiB7IHNlcnZlcnM6IEFycmF5PHsgaWQ6IHN0cmluZzsgbmFtZTogc3RyaW5nOyBlbmFibGVkOiBib29sZWFuOyB0cmFuc3BvcnRUeXBlOiBzdHJpbmc7IHN0YXR1czogc3RyaW5nOyB0b29sQ291bnQ6IG51bWJlcjsgZXJyb3I/OiBzdHJpbmcgfT4gfSkgPT4gdGV4dChyZW5kZXJTZXJ2ZXJzKHZhbHVlLnNlcnZlcnMpKSwKICAgIH0sCiAgICBhc3luYyBleGVjdXRlKCkgewogICAgICAvLyDlj6rov5Tlm54gb3V0cHV0LnNjaGVtYSDlo7DmmI7nmoTlrZfmrrXvvIhzY2hlbWEgYWRkaXRpb25hbFByb3BlcnRpZXM6IGZhbHNl77yJ77yaCiAgICAgIC8vIOWujOaVtCBzdW1tYXJ5IOWQqyB0cmFuc3BvcnREZXRhaWwvb2F1dGgg562JIEdVSSDkuJPnlKjlrZfmrrXvvIzmt7flhaXkvJrop6blj5Hov5DooYzml7bmoKHpqozlpLHotKXjgIIKICAgICAgcmV0dXJuIHsKICAgICAgICBzZXJ2ZXJzOiBlbmdpbmUubGlzdFN1bW1hcmllcygpLm1hcChzdW1tYXJ5ID0+ICh7CiAgICAgICAgICBpZDogc3VtbWFyeS5pZCwKICAgICAgICAgIG5hbWU6IHN1bW1hcnkubmFtZSwKICAgICAgICAgIGVuYWJsZWQ6IHN1bW1hcnkuZW5hYmxlZCwKICAgICAgICAgIHRyYW5zcG9ydFR5cGU6IHN1bW1hcnkudHJhbnNwb3J0VHlwZSwKICAgICAgICAgIHN0YXR1czogc3VtbWFyeS5zdGF0dXMsCiAgICAgICAgICB0b29sQ291bnQ6IHN1bW1hcnkudG9vbENvdW50LAogICAgICAgICAgLi4uKHN1bW1hcnkuZXJyb3IgIT09IHVuZGVmaW5lZCA/IHsgZXJyb3I6IHN1bW1hcnkuZXJyb3IgfSA6IHt9KSwKICAgICAgICB9KSksCiAgICAgIH0KICAgIH0sCiAgfSkKfQ==
+/**
+ * Agent tools: the model-facing surface of the MCP server manager. The MCP
+ * servers' own tools appear in the agent's toolset as
+ * `mcp__<serverId>__<rawName>` (registered per session); this tool answers
+ * "what MCP servers are configured and what is their state".
+ */
+
+import { defineTool } from '@deepseek-ai/dsh-tools'
+import type { ContentBlock } from '@deepseek-ai/dsh-llm'
+import type { McpEngine } from './engine.ts'
+import type { McpServerSummary } from './protocol.ts'
+
+/** One text content block (the only render shape these tools emit). */
+function text(value: string): ContentBlock[] {
+  return [{ type: 'text', text: value }]
+}
+
+/** Server table render. */
+function renderServers(servers: Array<{ id: string; name: string; enabled: boolean; transportType: string; status: string; toolCount: number; error?: string }>): string {
+  if (servers.length === 0) return 'no MCP servers configured — add them in the GUI (MCP panel)'
+  const rows = servers.map(server => [
+    server.id,
+    server.name,
+    server.enabled ? 'enabled' : 'disabled',
+    server.transportType,
+    server.status === '' ? '-' : server.status,
+    String(server.toolCount),
+    server.error ?? '',
+  ].join(' | '))
+  return ['id | name | enabled | transport | status | tools | error', '--- | --- | --- | --- | --- | --- | ---', ...rows].join('\n')
+}
+
+/** The server-list tool. */
+export function mcpListTool(engine: McpEngine) {
+  return defineTool({
+    name: 'mcp_list',
+    description: 'List configured MCP servers (id, name, enabled, transport, runtime status, tool count). ' +
+      'Use mcp__<serverId>__<toolName> tools to call the servers\' own tools; the enabled servers a session connects to are governed by the GUI MCP panel selection. ' +
+      'Triggers: MCP servers, mcp, configured servers, which tools are available.',
+    parameters: {},
+    output: {
+      schema: {
+        type: 'object',
+        additionalProperties: false,
+        properties: {
+          servers: {
+            type: 'array',
+            required: true,
+            items: {
+              type: 'object',
+              additionalProperties: false,
+              properties: {
+                id: { type: 'string', required: true },
+                name: { type: 'string', required: true },
+                enabled: { type: 'boolean', required: true },
+                transportType: { type: 'string', enum: ['stdio', 'streamable-http', 'sse'], required: true },
+                status: { type: 'string', required: true },
+                toolCount: { type: 'integer', required: true },
+                error: { type: 'string' },
+              },
+            },
+          },
+        },
+      },
+      render: (_args, value: { servers: Array<{ id: string; name: string; enabled: boolean; transportType: string; status: string; toolCount: number; error?: string }> }) => text(renderServers(value.servers)),
+    },
+    async execute() {
+      // 只返回 output.schema 声明的字段（schema additionalProperties: false）：
+      // 完整 summary 含 transportDetail/oauth 等 GUI 专用字段，混入会触发运行时校验失败。
+      return {
+        servers: engine.listSummaries().map(summary => ({
+          id: summary.id,
+          name: summary.name,
+          enabled: summary.enabled,
+          transportType: summary.transportType,
+          status: summary.status,
+          toolCount: summary.toolCount,
+          ...(summary.error !== undefined ? { error: summary.error } : {}),
+        })),
+      }
+    },
+  })
+}

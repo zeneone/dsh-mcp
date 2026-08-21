@@ -1,1 +1,9 @@
-LyoqCiAqIEFnZW50IHRvb2xzOiB0aGUgbW9kZWwtZmFjaW5nIHN1cmZhY2Ugb2YgdGhlIE1DUCBzZXJ2ZXIgbWFuYWdlci4gVGhlIE1DUAogKiBzZXJ2ZXJzJyBvd24gdG9vbHMgYXBwZWFyIGluIHRoZSBhZ2VudCdzIHRvb2xzZXQgYXMKICogYG1jcF9fPHNlcnZlcklkPl9fPHJhd05hbWU+YCAocmVnaXN0ZXJlZCBwZXIgc2Vzc2lvbik7IHRoaXMgdG9vbCBhbnN3ZXJzCiAqICJ3aGF0IE1DUCBzZXJ2ZXJzIGFyZSBjb25maWd1cmVkIGFuZCB3aGF0IGlzIHRoZWlyIHN0YXRlIi4KICovCmltcG9ydCB0eXBlIHsgTWNwRW5naW5lIH0gZnJvbSAnLi9lbmdpbmUudHMnOwovKiogVGhlIHNlcnZlci1saXN0IHRvb2wuICovCmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIG1jcExpc3RUb29sKGVuZ2luZTogTWNwRW5naW5lKTogaW1wb3J0KCJAZGVlcHNlZWstYWkvZHNoLXRvb2xzIikuVG9vbERlZmluaXRpb247Cg==
+/**
+ * Agent tools: the model-facing surface of the MCP server manager. The MCP
+ * servers' own tools appear in the agent's toolset as
+ * `mcp__<serverId>__<rawName>` (registered per session); this tool answers
+ * "what MCP servers are configured and what is their state".
+ */
+import type { McpEngine } from './engine.ts';
+/** The server-list tool. */
+export declare function mcpListTool(engine: McpEngine): import("@deepseek-ai/dsh-tools").ToolDefinition;

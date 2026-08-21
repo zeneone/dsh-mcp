@@ -1,1 +1,17 @@
-LyoqCiAqIFRoZSBNQ1Agc2V0dGluZ3MgcGFnZTogcmVuZGVyZWQgaW5zaWRlIHRoZSBzZXR0aW5ncyBzaWRlYmFyIG5hdmlnYXRpb24gYXMKICogdGhlICdtY3AnIHNlY3Rpb24uIEhvc3RzIHRoZSBzYW1lIHNlcnZlci1tYW5hZ2VtZW50ICsgcGVyLXNlc3Npb24gc2VsZWN0aW9uCiAqIHBhbmVsIHRoZSBwbHVnaW4gb3duczsgdGhlIHNldHRpbmdzIHNoZWxsIHByb3ZpZGVzIG5hdmlnYXRpb24sIHZpc2liaWxpdHksCiAqIGFuZCBjbG9zZS4KICovCmltcG9ydCB0eXBlIHsgUmVhY3ROb2RlIH0gZnJvbSAncmVhY3QnOwppbXBvcnQgdHlwZSB7IFByb3BzUnVudGltZSB9IGZyb20gJ0BkZWVwc2Vlay1haS9kc2gtY2xpZW50LXVpLXNsb3RzJzsKaW1wb3J0IHR5cGUgeyBNY3BBcGkgfSBmcm9tICcuLi9hcGkudHMnOwovKiogSW5qZWN0ZWQgYnVzaW5lc3MgZmFjZTogdGhlIHNoYXJlZCBBUEkgY2xpZW50LiAqLwpleHBvcnQgaW50ZXJmYWNlIE1jcFNldHRpbmdzSW5qZWN0ZWQgewogICAgYXBpOiBNY3BBcGk7Cn0KLyoqIFByb3BzIHRoZSBzZXR0aW5ncyBzaGVsbCBiaW5kcy4gKi8KZXhwb3J0IHR5cGUgTWNwU2V0dGluZ3NTZWN0aW9uUHJvcHMgPSBQcm9wc1J1bnRpbWU8J3NldHRpbmdzLnNlY3Rpb24nPiAmIE1jcFNldHRpbmdzSW5qZWN0ZWQ7Ci8qKiBUaGUgTUNQIHNldHRpbmdzIHBhZ2UgYm9keS4gKi8KZXhwb3J0IGRlY2xhcmUgZnVuY3Rpb24gTWNwU2V0dGluZ3NTZWN0aW9uKHByb3BzOiBNY3BTZXR0aW5nc1NlY3Rpb25Qcm9wcyk6IFJlYWN0Tm9kZTsK
+/**
+ * The MCP settings page: rendered inside the settings sidebar navigation as
+ * the 'mcp' section. Hosts the same server-management + per-session selection
+ * panel the plugin owns; the settings shell provides navigation, visibility,
+ * and close.
+ */
+import type { ReactNode } from 'react';
+import type { PropsRuntime } from '@deepseek-ai/dsh-client-ui-slots';
+import type { McpApi } from '../api.ts';
+/** Injected business face: the shared API client. */
+export interface McpSettingsInjected {
+    api: McpApi;
+}
+/** Props the settings shell binds. */
+export type McpSettingsSectionProps = PropsRuntime<'settings.section'> & McpSettingsInjected;
+/** The MCP settings page body. */
+export declare function McpSettingsSection(props: McpSettingsSectionProps): ReactNode;

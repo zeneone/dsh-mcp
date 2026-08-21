@@ -1,1 +1,25 @@
-LyoqCiAqIFNoYXJlZCBwYW5lbCBoZWxwZXJzOiB0aGUgYWN0aXZlLWRpY3Rpb25hcnkgcGljayAoZG9jdW1lbnQtbGFuZ3VhZ2UgYmFzZWQpCiAqIGJvdW5kIHRvIHRoZSBkc2gtbWNwIGludGVycG9sYXRvciwgcGx1cyBhIHNtYWxsIGVycm9yLW1lc3NhZ2UgZXh0cmFjdG9yLgogKi8KaW1wb3J0IHsgZW4sIHQsIHpoLCB0eXBlIE1jcEtleSB9IGZyb20gJy4uL2xvY2FsZXMudHMnCgovKiogVGVtcGxhdGUgdmFsdWVzIGFjY2VwdGVkIGJ5IHRoZSBpbnRlcnBvbGF0b3IuICovCmV4cG9ydCB0eXBlIFRyYW5zbGF0ZVZhbHVlcyA9IFJlY29yZDxzdHJpbmcsIHN0cmluZyB8IG51bWJlcj4KCi8qKiBBY3RpdmUgZGljdGlvbmFyeSwgcGlja2VkIGJ5IHRoZSBkb2N1bWVudCBsYW5ndWFnZSBhdCBjYWxsIHRpbWUuICovCmV4cG9ydCBmdW5jdGlvbiBkaWN0aW9uYXJ5KCk6IFJlY29yZDxzdHJpbmcsIHN0cmluZz4gewogIGNvbnN0IGxhbmcgPSB0eXBlb2YgZG9jdW1lbnQgIT09ICd1bmRlZmluZWQnID8gZG9jdW1lbnQuZG9jdW1lbnRFbGVtZW50LmxhbmcgOiAnemgnCiAgcmV0dXJuIGxhbmcudG9Mb3dlckNhc2UoKS5zdGFydHNXaXRoKCdlbicpID8geyAuLi5lbiB9IDogeyAuLi56aCB9Cn0KCi8qKiBUcmFuc2xhdGUgYSBrZXkgd2l0aCBvcHRpb25hbCB7bmFtZX0gdGVtcGxhdGUgcGFyYW1zIChjdXJyZW50IGxhbmd1YWdlKS4gKi8KZXhwb3J0IGZ1bmN0aW9uIHR0KGtleTogTWNwS2V5LCB2YWx1ZXM/OiBUcmFuc2xhdGVWYWx1ZXMpOiBzdHJpbmcgewogIHJldHVybiB0KGRpY3Rpb25hcnkoKSwga2V5LCB2YWx1ZXMpCn0KCi8qKiBIdW1hbi1yZWFkYWJsZSBlcnJvciB0ZXh0IGZyb20gYW4gdW5rbm93biB0aHJvd24gdmFsdWUuICovCmV4cG9ydCBmdW5jdGlvbiBlcnJvck1lc3NhZ2UoZXJyb3I6IHVua25vd24pOiBzdHJpbmcgewogIGlmIChlcnJvciBpbnN0YW5jZW9mIEVycm9yKSByZXR1cm4gZXJyb3IubWVzc2FnZQogIHJldHVybiBTdHJpbmcoZXJyb3IpCn0K
+/**
+ * Shared panel helpers: the active-dictionary pick (document-language based)
+ * bound to the dsh-mcp interpolator, plus a small error-message extractor.
+ */
+import { en, t, zh, type McpKey } from '../locales.ts'
+
+/** Template values accepted by the interpolator. */
+export type TranslateValues = Record<string, string | number>
+
+/** Active dictionary, picked by the document language at call time. */
+export function dictionary(): Record<string, string> {
+  const lang = typeof document !== 'undefined' ? document.documentElement.lang : 'zh'
+  return lang.toLowerCase().startsWith('en') ? { ...en } : { ...zh }
+}
+
+/** Translate a key with optional {name} template params (current language). */
+export function tt(key: McpKey, values?: TranslateValues): string {
+  return t(dictionary(), key, values)
+}
+
+/** Human-readable error text from an unknown thrown value. */
+export function errorMessage(error: unknown): string {
+  if (error instanceof Error) return error.message
+  return String(error)
+}

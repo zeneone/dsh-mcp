@@ -1,1 +1,10 @@
-LyoqCiAqIExvb3BiYWNrIHRydXN0IGZlbmNlIChnZW5lcmF0ZWQgY29weSBvZiB0aGUgZHNoLXdlYi11aSBzaGFyZWQgaG9zdCBoZWxwZXIpOgogKiBzb2NrZXQgYWRkcmVzcywgSG9zdCBoZWFkZXIsIGFuZCBicm93c2VyIHNhbWUtb3JpZ2luIG1hcmtlcnMuIEV2ZXJ5CiAqIC9hcGkvZHNoLW1jcCByb3V0ZSBydW5zIHRocm91Z2ggdGhpcyBmZW5jZSDigJQgdGhlIGVuZHBvaW50cyBzdGFydCBleHRlcm5hbAogKiBwcm9jZXNzZXMgYW5kIG1ha2UgbmV0d29yayByZXF1ZXN0cywgc28gTEFOLWV4cG9zZWQgZHNoIHdlYiBkZXBsb3ltZW50cwogKiBtdXN0IG5vdCBzZXJ2ZSB0aGVtLgogKi8KaW1wb3J0IHR5cGUgeyBJbmNvbWluZ01lc3NhZ2UgfSBmcm9tICdub2RlOmh0dHAnOwovKiogUmVxdWVzdC1sZXZlbCB0cnVzdCBmZW5jZTogbG9vcGJhY2sgc29ja2V0ICsgbG9vcGJhY2sgSG9zdCArIHNhbWUtb3JpZ2luIG1hcmtlcnMuICovCmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIGlzTG9vcGJhY2tSZXF1ZXN0KHJlcXVlc3Q6IEluY29taW5nTWVzc2FnZSk6IGJvb2xlYW47Cg==
+/**
+ * Loopback trust fence (generated copy of the dsh-web-ui shared host helper):
+ * socket address, Host header, and browser same-origin markers. Every
+ * /api/dsh-mcp route runs through this fence — the endpoints start external
+ * processes and make network requests, so LAN-exposed dsh web deployments
+ * must not serve them.
+ */
+import type { IncomingMessage } from 'node:http';
+/** Request-level trust fence: loopback socket + loopback Host + same-origin markers. */
+export declare function isLoopbackRequest(request: IncomingMessage): boolean;

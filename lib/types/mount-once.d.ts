@@ -1,1 +1,14 @@
-LyoqCiAqIEhvc3Qgc2luZ2xlLWluc3RhbmNlIGd1YXJkIHNoYXJlZCBieSB0aGUgcGx1Z2luIGZhbWlseS4gV2l0aG91dCB0aGlzIGd1YXJkCiAqIGEgc2Vjb25kIGluc3RhbmNlIG9mIHRoZSBzYW1lIHBhY2thZ2Ugd291bGQgcmUtcmVnaXN0ZXIgdGhlIHNhbWUgd2Vic2VydmVyCiAqIHJvdXRlcywgdG9vbHMsIGFuZCBzeXN0ZW0tcHJvbXB0IHNlY3Rpb25zIGFuZCBmYWlsIHRoZSBib290LiBtb3VudE9uY2UgbWFrZXMKICogdGhlIHNlY29uZCBob3N0IGFwcGx5IGEgbm8tb3AgZm9yIHRoZSBsaWZldGltZSBvZiB0aGUgZmlyc3QgaW5zdGFuY2UgKHRoZQogKiBicm93c2VyIGhhbGYgaXMgYWxyZWFkeSBkZWR1cGVkIGJ5IHBhY2thZ2UgbmFtZSBpbiB0aGUgY2xpZW50IG1vZHVsZSBob3N0KS4KICovCi8qKgogKiBXcmFwIGEgY29yZGlzIHBsdWdpbiBhcHBseSBzbyB0aGUgcGFja2FnZSBydW5zIGF0IG1vc3Qgb25jZSBwZXIgcHJvY2Vzcy4KICogQHBhcmFtIHBhY2thZ2VOYW1lIC0gbnBtIHBhY2thZ2UgaWRlbnRpdHkgc2hhcmVkIGJ5IGV2ZXJ5IGluc3RhbGwgc291cmNlLgogKiBAcGFyYW0gZm4gLSB0aGUgb3JpZ2luYWwgcGx1Z2luIGFwcGx5LgogKiBAcmV0dXJucyBhbiBhcHBseSBvZiB0aGUgc2FtZSBzaGFwZS4KICovCmV4cG9ydCBkZWNsYXJlIGZ1bmN0aW9uIG1vdW50T25jZTxUIGV4dGVuZHMgKC4uLmFyZ3M6IGFueVtdKSA9PiB1bmtub3duPihwYWNrYWdlTmFtZTogc3RyaW5nLCBmbjogVCk6IFQ7Cg==
+/**
+ * Host single-instance guard shared by the plugin family. Without this guard
+ * a second instance of the same package would re-register the same webserver
+ * routes, tools, and system-prompt sections and fail the boot. mountOnce makes
+ * the second host apply a no-op for the lifetime of the first instance (the
+ * browser half is already deduped by package name in the client module host).
+ */
+/**
+ * Wrap a cordis plugin apply so the package runs at most once per process.
+ * @param packageName - npm package identity shared by every install source.
+ * @param fn - the original plugin apply.
+ * @returns an apply of the same shape.
+ */
+export declare function mountOnce<T extends (...args: any[]) => unknown>(packageName: string, fn: T): T;

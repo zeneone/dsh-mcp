@@ -1,1 +1,38 @@
-Ly8gR2VuZXJhdGVkIGNvcHkgb2YgdGhlIGRzaC13ZWItdWkgc2hhcmVkIGhvc3QvbW91bnQtb25jZS50cy4gRG8gbm90IGVkaXQ7IHRoZSBzb3VyY2UgbGl2ZXMgaW4gdGhlIGRzaC13ZWItdWkgZmFtaWx5IHJlcG8uCi8qKgogKiBIb3N0IHNpbmdsZS1pbnN0YW5jZSBndWFyZCBzaGFyZWQgYnkgdGhlIHBsdWdpbiBmYW1pbHkuIFdpdGhvdXQgdGhpcyBndWFyZAogKiBhIHNlY29uZCBpbnN0YW5jZSBvZiB0aGUgc2FtZSBwYWNrYWdlIHdvdWxkIHJlLXJlZ2lzdGVyIHRoZSBzYW1lIHdlYnNlcnZlcgogKiByb3V0ZXMsIHRvb2xzLCBhbmQgc3lzdGVtLXByb21wdCBzZWN0aW9ucyBhbmQgZmFpbCB0aGUgYm9vdC4gbW91bnRPbmNlIG1ha2VzCiAqIHRoZSBzZWNvbmQgaG9zdCBhcHBseSBhIG5vLW9wIGZvciB0aGUgbGlmZXRpbWUgb2YgdGhlIGZpcnN0IGluc3RhbmNlICh0aGUKICogYnJvd3NlciBoYWxmIGlzIGFscmVhZHkgZGVkdXBlZCBieSBwYWNrYWdlIG5hbWUgaW4gdGhlIGNsaWVudCBtb2R1bGUgaG9zdCkuCiAqLwoKY29uc3QgTU9VTlRFRCA9IFN5bWJvbC5mb3IoJ2RzaC13ZWItdWkubW91bnRlZC1wbHVnaW5zJykKCmludGVyZmFjZSBNb3VudFJlZ2lzdHJ5IHsKICBbTU9VTlRFRF0/OiBTZXQ8c3RyaW5nPgp9CgpmdW5jdGlvbiBtb3VudGVkU2V0KCk6IFNldDxzdHJpbmc+IHsKICBjb25zdCByZWdpc3RyeSA9IGdsb2JhbFRoaXMgYXMgTW91bnRSZWdpc3RyeQogIHJldHVybiAocmVnaXN0cnlbTU9VTlRFRF0gPz89IG5ldyBTZXQoKSkKfQoKLyoqCiAqIFdyYXAgYSBjb3JkaXMgcGx1Z2luIGFwcGx5IHNvIHRoZSBwYWNrYWdlIHJ1bnMgYXQgbW9zdCBvbmNlIHBlciBwcm9jZXNzLgogKiBAcGFyYW0gcGFja2FnZU5hbWUgLSBucG0gcGFja2FnZSBpZGVudGl0eSBzaGFyZWQgYnkgZXZlcnkgaW5zdGFsbCBzb3VyY2UuCiAqIEBwYXJhbSBmbiAtIHRoZSBvcmlnaW5hbCBwbHVnaW4gYXBwbHkuCiAqIEByZXR1cm5zIGFuIGFwcGx5IG9mIHRoZSBzYW1lIHNoYXBlLgogKi8KZXhwb3J0IGZ1bmN0aW9uIG1vdW50T25jZTxUIGV4dGVuZHMgKC4uLmFyZ3M6IGFueVtdKSA9PiB1bmtub3duPihwYWNrYWdlTmFtZTogc3RyaW5nLCBmbjogVCk6IFQgewogIHJldHVybiAoKC4uLmFyZ3M6IHVua25vd25bXSkgPT4gewogICAgY29uc3QgbW91bnRlZCA9IG1vdW50ZWRTZXQoKQogICAgaWYgKG1vdW50ZWQuaGFzKHBhY2thZ2VOYW1lKSkgcmV0dXJuCiAgICBtb3VudGVkLmFkZChwYWNrYWdlTmFtZSkKICAgIGNvbnN0IGN0eCA9IGFyZ3NbMF0gYXMgeyBlZmZlY3Q/OiAoZWZmZWN0OiAoKSA9PiB1bmtub3duKSA9PiB1bmtub3duIH0gfCB1bmRlZmluZWQKICAgIGN0eD8uZWZmZWN0Py4oKCkgPT4gKCkgPT4gewogICAgICBtb3VudGVkLmRlbGV0ZShwYWNrYWdlTmFtZSkKICAgIH0pCiAgICByZXR1cm4gZm4oLi4uYXJncykKICB9KSBhcyBUCn0K
+// Generated copy of the dsh-web-ui shared host/mount-once.ts. Do not edit; the source lives in the dsh-web-ui family repo.
+/**
+ * Host single-instance guard shared by the plugin family. Without this guard
+ * a second instance of the same package would re-register the same webserver
+ * routes, tools, and system-prompt sections and fail the boot. mountOnce makes
+ * the second host apply a no-op for the lifetime of the first instance (the
+ * browser half is already deduped by package name in the client module host).
+ */
+
+const MOUNTED = Symbol.for('dsh-web-ui.mounted-plugins')
+
+interface MountRegistry {
+  [MOUNTED]?: Set<string>
+}
+
+function mountedSet(): Set<string> {
+  const registry = globalThis as MountRegistry
+  return (registry[MOUNTED] ??= new Set())
+}
+
+/**
+ * Wrap a cordis plugin apply so the package runs at most once per process.
+ * @param packageName - npm package identity shared by every install source.
+ * @param fn - the original plugin apply.
+ * @returns an apply of the same shape.
+ */
+export function mountOnce<T extends (...args: any[]) => unknown>(packageName: string, fn: T): T {
+  return ((...args: unknown[]) => {
+    const mounted = mountedSet()
+    if (mounted.has(packageName)) return
+    mounted.add(packageName)
+    const ctx = args[0] as { effect?: (effect: () => unknown) => unknown } | undefined
+    ctx?.effect?.(() => () => {
+      mounted.delete(packageName)
+    })
+    return fn(...args)
+  }) as T
+}

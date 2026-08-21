@@ -1,1 +1,177 @@
-LyoqCiAqIFBlci1zZXNzaW9uIE1DUCBzZWxlY3RvciBpbiB0aGUgc2Vzc2lvbiBiYXIgKGNvbnZlcnNhdGlvbiBoZWFkZXIgYWN0aW9ucykuCiAqIFNob3dzIHRoZSBNQ1Agc2VydmVycyBhZGRlZCBpbiB0aGUgcGx1Z2luOyB0aGUgdXNlciBjaGVja3Mgd2hpY2ggb25lcyBUSElTCiAqIHNlc3Npb24gY29ubmVjdHMgdG8uIFVuc2VsZWN0ZWQgc2VydmVycyBhcmUgbm90IHVzZWQgaW4gdGhpcyBzZXNzaW9uICh0aGVpcgogKiB0b29scyBhcmUgbm90IHJlZ2lzdGVyZWQgZm9yIHRoaXMgc2Vzc2lvbidzIGFnZW50KS4gQ2hhbmdlcyBhcHBseQogKiBpbW1lZGlhdGVseSB0aHJvdWdoIHRoZSBob3N0IEFQSS4KICovCmltcG9ydCB7IHVzZUNhbGxiYWNrLCB1c2VFZmZlY3QsIHVzZVJlZiwgdXNlU3RhdGUsIHR5cGUgUmVhY3ROb2RlIH0gZnJvbSAncmVhY3QnCmltcG9ydCB0eXBlIHsgUHJvcHNSdW50aW1lIH0gZnJvbSAnQGRlZXBzZWVrLWFpL2RzaC1jbGllbnQtdWktc2xvdHMnCi8vIE5hbWVkIGltcG9ydHMgbG9hZCB0aGUgU2Vzc2lvblN0YW5kYXJkUHJvcHMgbWVyZ2UgKHNlc3Npb25JZCkgYW5kIHRoZQovLyBoZWFkZXItYWN0aW9ucyBzbG90IGNvbnRyYWN0LgppbXBvcnQgdHlwZSB7IFNlc3Npb25JZCB9IGZyb20gJ0BkZWVwc2Vlay1haS9kc2gtY2xpZW50LXJ1bnRpbWUvY2xpZW50JwppbXBvcnQgdHlwZSB7IENvbnZWaWV3T3duZXJQcm9wcyB9IGZyb20gJ0BkZWVwc2Vlay1haS9kc2gtY2xpZW50LXVpLWNvbnZlcnNhdGlvbi9jbGllbnQnCmltcG9ydCB0eXBlIHsgTWNwQXBpIH0gZnJvbSAnLi4vYXBpLnRzJwppbXBvcnQgdHlwZSB7IE1jcFNlcnZlclN1bW1hcnkgfSBmcm9tICcuLi8uLi9wcm90b2NvbC50cycKaW1wb3J0IHsgZXJyb3JNZXNzYWdlLCB0dCB9IGZyb20gJy4vaGVscGVycy50cycKaW1wb3J0IGNzcyBmcm9tICcuL3BhbmVsLm1vZHVsZS5jc3MnCgovKiogSW5qZWN0ZWQgYnVzaW5lc3MgZmFjZTogdGhlIHNoYXJlZCBBUEkgY2xpZW50LiAqLwpleHBvcnQgaW50ZXJmYWNlIE1jcFNlc3Npb25JbmplY3RlZCB7CiAgYXBpOiBNY3BBcGkKfQoKLyoqIFByb3BzIHRoZSBzZXNzaW9uIGhlYWRlciBiaW5kcy4gKi8KZXhwb3J0IHR5cGUgTWNwU2Vzc2lvblNlbGVjdG9yUHJvcHMgPQogIFByb3BzUnVudGltZTwnY29udmVyc2F0aW9uLnNlc3Npb24uaGVhZGVyLmFjdGlvbnMnPgogICYgTWNwU2Vzc2lvbkluamVjdGVkCgovKiogVGhlIHNlc3Npb24tYmFyIE1DUCBzZWxlY3Rvci4gKi8KZXhwb3J0IGZ1bmN0aW9uIE1jcFNlc3Npb25TZWxlY3Rvcihwcm9wczogTWNwU2Vzc2lvblNlbGVjdG9yUHJvcHMpOiBSZWFjdE5vZGUgewogIGNvbnN0IHsgc2Vzc2lvbklkLCBhcGkgfSA9IHByb3BzCiAgY29uc3QgW29wZW4sIHNldE9wZW5dID0gdXNlU3RhdGUoZmFsc2UpCiAgY29uc3QgW3NlcnZlcnMsIHNldFNlcnZlcnNdID0gdXNlU3RhdGU8TWNwU2VydmVyU3VtbWFyeVtdIHwgbnVsbD4obnVsbCkKICBjb25zdCBbc2VsZWN0ZWQsIHNldFNlbGVjdGVkXSA9IHVzZVN0YXRlPHN0cmluZ1tdPihbXSkKICBjb25zdCBbbG9hZGluZywgc2V0TG9hZGluZ10gPSB1c2VTdGF0ZShmYWxzZSkKICBjb25zdCBbZXJyb3IsIHNldEVycm9yXSA9IHVzZVN0YXRlPHN0cmluZyB8IG51bGw+KG51bGwpCiAgLyoqIFBvcG92ZXIgaG9yaXpvbnRhbCBhbGlnbm1lbnQ6ICdsZWZ0JyA9IGxlZnQgZWRnZSB1bmRlciB0aGUgYnV0dG9uIChleHBhbmQgcmlnaHQpLCAncmlnaHQnID0gcmlnaHQgZWRnZSB1bmRlciB0aGUgYnV0dG9uIChleHBhbmQgbGVmdCkuICovCiAgY29uc3QgW3BvcEFsaWduLCBzZXRQb3BBbGlnbl0gPSB1c2VTdGF0ZTwnbGVmdCcgfCAncmlnaHQnPignbGVmdCcpCiAgY29uc3Qgcm9vdFJlZiA9IHVzZVJlZjxIVE1MRGl2RWxlbWVudCB8IG51bGw+KG51bGwpCgogIGNvbnN0IGxvYWQgPSB1c2VDYWxsYmFjayhhc3luYyAoKTogUHJvbWlzZTx2b2lkPiA9PiB7CiAgICBpZiAoc2Vzc2lvbklkID09PSB1bmRlZmluZWQpIHJldHVybgogICAgdHJ5IHsKICAgICAgY29uc3QgW3NlcnZlckxpc3QsIHN0b3JlZF0gPSBhd2FpdCBQcm9taXNlLmFsbChbCiAgICAgICAgYXBpLmxpc3RTZXJ2ZXJzKCksCiAgICAgICAgYXBpLmdldFNlc3Npb25TZWxlY3Rpb24oc2Vzc2lvbklkKSwKICAgICAgXSkKICAgICAgc2V0U2VydmVycyhzZXJ2ZXJMaXN0KQogICAgICBzZXRTZWxlY3RlZChzdG9yZWQuc2VydmVySWRzID8/IHN0b3JlZC5kZWZhdWx0U2VydmVySWRzKQogICAgICBzZXRFcnJvcihudWxsKQogICAgfSBjYXRjaCAoY2F1c2UpIHsKICAgICAgc2V0RXJyb3IoZXJyb3JNZXNzYWdlKGNhdXNlKSkKICAgIH0KICB9LCBbYXBpLCBzZXNzaW9uSWRdKQoKICB1c2VFZmZlY3QoKCkgPT4geyB2b2lkIGxvYWQoKSB9LCBbbG9hZF0pCgogIC8vIOiHqumAguW6lCBwb3BvdmVyIOaWueWQke+8muaMiemSrumdoOi/keeql+WPo+W3pue8mO+8iOefreS8muivneWQjeS9vyBoZWFkZXIg5YaF5a655pW05L2T6Z2g5bem77yJ5pe2CiAgLy8g5ZCR5Y+z5bGV5byA77yM5Y+z5L6n56m66Ze05LiN6Laz5pe25ZCR5bem5bGV5byA4oCU4oCU5L+d6K+B6Z2i5p2/5rC46L+c5a6M5pW05Y+v6KeB44CB5LiN6KKr6KOB5Ymq44CCCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGlmICghb3BlbikgcmV0dXJuCiAgICBjb25zdCBtZWFzdXJlID0gKCk6IHZvaWQgPT4gewogICAgICBjb25zdCBidXR0b24gPSByb290UmVmLmN1cnJlbnQ/LnF1ZXJ5U2VsZWN0b3IoJ2J1dHRvbicpCiAgICAgIGlmIChidXR0b24gPT09IG51bGwgfHwgYnV0dG9uID09PSB1bmRlZmluZWQpIHJldHVybgogICAgICBjb25zdCByZWN0ID0gYnV0dG9uLmdldEJvdW5kaW5nQ2xpZW50UmVjdCgpCiAgICAgIGNvbnN0IHZpZXdwb3J0ID0gd2luZG93LmlubmVyV2lkdGgKICAgICAgY29uc3QgUE9QT1ZFUl9XSURUSCA9IDMyMAogICAgICBjb25zdCBzcGFjZVJpZ2h0ID0gdmlld3BvcnQgLSByZWN0LmxlZnQKICAgICAgY29uc3Qgc3BhY2VMZWZ0ID0gcmVjdC5yaWdodAogICAgICAvLyDlj7Pkvqfnqbrpl7TlhYXotrPvvIjmiJbmr5Tlt6bkvqfmm7TlhYXotrPvvInihpIg5bem5a+56b2Q5ZCR5Y+z5bGV5byA77yb5ZCm5YiZ5Y+z5a+56b2Q5ZCR5bem5bGV5byA44CCCiAgICAgIHNldFBvcEFsaWduKHNwYWNlUmlnaHQgPj0gUE9QT1ZFUl9XSURUSCB8fCBzcGFjZVJpZ2h0ID49IHNwYWNlTGVmdCA/ICdsZWZ0JyA6ICdyaWdodCcpCiAgICB9CiAgICBtZWFzdXJlKCkKICAgIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCdyZXNpemUnLCBtZWFzdXJlKQogICAgcmV0dXJuICgpID0+IHsgd2luZG93LnJlbW92ZUV2ZW50TGlzdGVuZXIoJ3Jlc2l6ZScsIG1lYXN1cmUpIH0KICB9LCBbb3Blbl0pCgogIC8vIENsb3NlIHdoZW4gY2xpY2tpbmcgb3V0c2lkZSB0aGUgcG9wb3Zlci4KICB1c2VFZmZlY3QoKCkgPT4gewogICAgaWYgKCFvcGVuKSByZXR1cm4KICAgIGNvbnN0IG9uRG93biA9IChldmVudDogTW91c2VFdmVudCk6IHZvaWQgPT4gewogICAgICBpZiAocm9vdFJlZi5jdXJyZW50ICE9PSBudWxsICYmICFyb290UmVmLmN1cnJlbnQuY29udGFpbnMoZXZlbnQudGFyZ2V0IGFzIE5vZGUpKSBzZXRPcGVuKGZhbHNlKQogICAgfQogICAgZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcignbW91c2Vkb3duJywgb25Eb3duKQogICAgcmV0dXJuICgpID0+IHsgZG9jdW1lbnQucmVtb3ZlRXZlbnRMaXN0ZW5lcignbW91c2Vkb3duJywgb25Eb3duKSB9CiAgfSwgW29wZW5dKQoKICBjb25zdCBhcHBseSA9IGFzeW5jIChpZHM6IHN0cmluZ1tdKTogUHJvbWlzZTx2b2lkPiA9PiB7CiAgICBpZiAoc2Vzc2lvbklkID09PSB1bmRlZmluZWQpIHJldHVybgogICAgc2V0U2VsZWN0ZWQoaWRzKQogICAgc2V0TG9hZGluZyh0cnVlKQogICAgdHJ5IHsKICAgICAgYXdhaXQgYXBpLnNldFNlc3Npb25TZWxlY3Rpb24oc2Vzc2lvbklkLCBpZHMpCiAgICAgIHNldEVycm9yKG51bGwpCiAgICB9IGNhdGNoIChjYXVzZSkgewogICAgICBzZXRFcnJvcihlcnJvck1lc3NhZ2UoY2F1c2UpKQogICAgfSBmaW5hbGx5IHsKICAgICAgc2V0TG9hZGluZyhmYWxzZSkKICAgIH0KICB9CgogIGNvbnN0IHRvZ2dsZSA9IChpZDogc3RyaW5nKTogdm9pZCA9PiB7CiAgICBjb25zdCBuZXh0ID0gc2VsZWN0ZWQuaW5jbHVkZXMoaWQpID8gc2VsZWN0ZWQuZmlsdGVyKHggPT4geCAhPT0gaWQpIDogWy4uLnNlbGVjdGVkLCBpZF0KICAgIHZvaWQgYXBwbHkobmV4dCkKICB9CgogIGNvbnN0IHJvd3MgPSBzZXJ2ZXJzID8/IFtdCiAgY29uc3QgZW5hYmxlZFJvd3MgPSByb3dzLmZpbHRlcihzZXJ2ZXIgPT4gc2VydmVyLmVuYWJsZWQpCiAgY29uc3QgZGlzYWJsZWRSb3dzID0gcm93cy5maWx0ZXIoc2VydmVyID0+ICFzZXJ2ZXIuZW5hYmxlZCkKCiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPXtjc3Muc2Vzc2lvblNlbGVjdG9yfSByZWY9e3Jvb3RSZWZ9PgogICAgICA8YnV0dG9uCiAgICAgICAgdHlwZT0iYnV0dG9uIgogICAgICAgIGNsYXNzTmFtZT17Y3NzLnNlc3Npb25TZWxlY3RvckJ1dHRvbn0KICAgICAgICBkYXRhLW9wZW49e29wZW4gPyAnJyA6IHVuZGVmaW5lZH0KICAgICAgICB0aXRsZT17dHQoJ2VudHJ5LnRvb2x0aXAnKX0KICAgICAgICBvbkNsaWNrPXsoKSA9PiB7CiAgICAgICAgICBjb25zdCBuZXh0ID0gIW9wZW4KICAgICAgICAgIHNldE9wZW4obmV4dCkKICAgICAgICAgIGlmIChuZXh0KSB2b2lkIGxvYWQoKQogICAgICAgIH19CiAgICAgID4KICAgICAgICA8c3BhbiBjbGFzc05hbWU9e2Nzcy5zZXNzaW9uU2VsZWN0b3JJY29ufSBhcmlhLWhpZGRlbj0idHJ1ZSI+4oeEPC9zcGFuPgogICAgICAgIDxzcGFuPnt0dCgnZW50cnkubGFiZWwnKX08L3NwYW4+CiAgICAgICAgPHNwYW4gY2xhc3NOYW1lPXtjc3Muc2Vzc2lvblNlbGVjdG9yQ291bnR9PntzZWxlY3RlZC5sZW5ndGh9PC9zcGFuPgogICAgICA8L2J1dHRvbj4KICAgICAge29wZW4gJiYgKAogICAgICAgIDxkaXYKICAgICAgICAgIGNsYXNzTmFtZT17Y3NzLnNlc3Npb25TZWxlY3RvclBvcG92ZXJ9CiAgICAgICAgICBzdHlsZT17cG9wQWxpZ24gPT09ICdsZWZ0JyA/IHsgbGVmdDogMCwgcmlnaHQ6ICdhdXRvJyB9IDogeyByaWdodDogMCwgbGVmdDogJ2F1dG8nIH19CiAgICAgICAgPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5zZXNzaW9uU2VsZWN0b3JUaXRsZX0+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT17Y3NzLm1vbm99Pnt0dCgnc2Vzc2lvbi5jdXJyZW50JywgeyBpZDogc2Vzc2lvbklkID8/ICcobm9uZSknIH0pfTwvc3Bhbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAge2Vycm9yICE9PSBudWxsICYmIDxkaXYgY2xhc3NOYW1lPXtjc3MuZXJyb3J9PntlcnJvcn08L2Rpdj59CiAgICAgICAgICB7cm93cy5sZW5ndGggPT09IDAgPyAoCiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPXtjc3MuZW1wdHl9Pnt0dCgnc2Vzc2lvbi5lbXB0eScpfTwvZGl2PgogICAgICAgICAgKSA6ICgKICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5zZXNzaW9uTGlzdH0+CiAgICAgICAgICAgICAge1suLi5lbmFibGVkUm93cywgLi4uZGlzYWJsZWRSb3dzXS5tYXAoc2VydmVyID0+IHsKICAgICAgICAgICAgICAgIGNvbnN0IGNoZWNrZWQgPSBzZWxlY3RlZC5pbmNsdWRlcyhzZXJ2ZXIuaWQpCiAgICAgICAgICAgICAgICBjb25zdCBkaXNhYmxlZCA9ICFzZXJ2ZXIuZW5hYmxlZAogICAgICAgICAgICAgICAgcmV0dXJuICgKICAgICAgICAgICAgICAgICAgPGxhYmVsIGtleT17c2VydmVyLmlkfSBjbGFzc05hbWU9e2Nzcy5zZXNzaW9uUm93fSBzdHlsZT17ZGlzYWJsZWQgPyB7IG9wYWNpdHk6IDAuNTUgfSA6IHVuZGVmaW5lZH0+CiAgICAgICAgICAgICAgICAgICAgPGlucHV0CiAgICAgICAgICAgICAgICAgICAgICB0eXBlPSJjaGVja2JveCIKICAgICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17Y3NzLmNoZWNrYm94fQogICAgICAgICAgICAgICAgICAgICAgY2hlY2tlZD17Y2hlY2tlZH0KICAgICAgICAgICAgICAgICAgICAgIGRpc2FibGVkPXtkaXNhYmxlZCB8fCBsb2FkaW5nfQogICAgICAgICAgICAgICAgICAgICAgb25DaGFuZ2U9eygpID0+IHsgdG9nZ2xlKHNlcnZlci5pZCkgfX0KICAgICAgICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT17Y3NzLnNlc3Npb25Sb3dJbmZvfT4KICAgICAgICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT17Y3NzLnNlc3Npb25Sb3dOYW1lfT57c2VydmVyLm5hbWV9PC9zcGFuPgogICAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPXtjc3Muc2Vzc2lvblJvd01ldGF9PgogICAgICAgICAgICAgICAgICAgICAgICB7c2VydmVyLmlkfSDCtyB7c2VydmVyLnN0YXR1cyA9PT0gJ2Nvbm5lY3RlZCcgPyB0dCgnc2VydmVycy5zdGF0dXMuY29ubmVjdGVkJykgOiBzZXJ2ZXIuc3RhdHVzfQogICAgICAgICAgICAgICAgICAgICAgICB7c2VydmVyLnRvb2xDb3VudCA+IDAgPyBgIMK3ICR7c2VydmVyLnRvb2xDb3VudH0g5Liq5bel5YW3YCA6ICcnfQogICAgICAgICAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgICAgICAgPC9sYWJlbD4KICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICB9KX0KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICApfQogICAgICAgICAgPGRpdiBjbGFzc05hbWU9e2Nzcy5zZXNzaW9uU2VsZWN0b3JBY3Rpb25zfT4KICAgICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT17Y3NzLmdob3N0QnV0dG9ufSBkaXNhYmxlZD17bG9hZGluZ30gb25DbGljaz17KCkgPT4geyB2b2lkIGFwcGx5KGVuYWJsZWRSb3dzLm1hcChzZXJ2ZXIgPT4gc2VydmVyLmlkKSkgfX0+CiAgICAgICAgICAgICAge3R0KCdzZXNzaW9uLmFsbCcpfQogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT17Y3NzLmdob3N0QnV0dG9ufSBkaXNhYmxlZD17bG9hZGluZ30gb25DbGljaz17KCkgPT4geyB2b2lkIGFwcGx5KFtdKSB9fT4KICAgICAgICAgICAgICB7dHQoJ3Nlc3Npb24ubm9uZScpfQogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICApfQogICAgPC9kaXY+CiAgKQp9
+/**
+ * Per-session MCP selector in the session bar (conversation header actions).
+ * Shows the MCP servers added in the plugin; the user checks which ones THIS
+ * session connects to. Unselected servers are not used in this session (their
+ * tools are not registered for this session's agent). Changes apply
+ * immediately through the host API.
+ */
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
+import type { PropsRuntime } from '@deepseek-ai/dsh-client-ui-slots'
+// Named imports load the SessionStandardProps merge (sessionId) and the
+// header-actions slot contract.
+import type { SessionId } from '@deepseek-ai/dsh-client-runtime/client'
+import type { ConvViewOwnerProps } from '@deepseek-ai/dsh-client-ui-conversation/client'
+import type { McpApi } from '../api.ts'
+import type { McpServerSummary } from '../../protocol.ts'
+import { errorMessage, tt } from './helpers.ts'
+import css from './panel.module.css'
+
+/** Injected business face: the shared API client. */
+export interface McpSessionInjected {
+  api: McpApi
+}
+
+/** Props the session header binds. */
+export type McpSessionSelectorProps =
+  PropsRuntime<'conversation.session.header.actions'>
+  & McpSessionInjected
+
+/** The session-bar MCP selector. */
+export function McpSessionSelector(props: McpSessionSelectorProps): ReactNode {
+  const { sessionId, api } = props
+  const [open, setOpen] = useState(false)
+  const [servers, setServers] = useState<McpServerSummary[] | null>(null)
+  const [selected, setSelected] = useState<string[]>([])
+  const [loading, setLoading] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  /** Popover horizontal alignment: 'left' = left edge under the button (expand right), 'right' = right edge under the button (expand left). */
+  const [popAlign, setPopAlign] = useState<'left' | 'right'>('left')
+  const rootRef = useRef<HTMLDivElement | null>(null)
+
+  const load = useCallback(async (): Promise<void> => {
+    if (sessionId === undefined) return
+    try {
+      const [serverList, stored] = await Promise.all([
+        api.listServers(),
+        api.getSessionSelection(sessionId),
+      ])
+      setServers(serverList)
+      setSelected(stored.serverIds ?? stored.defaultServerIds)
+      setError(null)
+    } catch (cause) {
+      setError(errorMessage(cause))
+    }
+  }, [api, sessionId])
+
+  useEffect(() => { void load() }, [load])
+
+  // 自适应 popover 方向：按钮靠近窗口左缘（短会话名使 header 内容整体靠左）时
+  // 向右展开，右侧空间不足时向左展开——保证面板永远完整可见、不被裁剪。
+  useEffect(() => {
+    if (!open) return
+    const measure = (): void => {
+      const button = rootRef.current?.querySelector('button')
+      if (button === null || button === undefined) return
+      const rect = button.getBoundingClientRect()
+      const viewport = window.innerWidth
+      const POPOVER_WIDTH = 320
+      const spaceRight = viewport - rect.left
+      const spaceLeft = rect.right
+      // 右侧空间充足（或比左侧更充足）→ 左对齐向右展开；否则右对齐向左展开。
+      setPopAlign(spaceRight >= POPOVER_WIDTH || spaceRight >= spaceLeft ? 'left' : 'right')
+    }
+    measure()
+    window.addEventListener('resize', measure)
+    return () => { window.removeEventListener('resize', measure) }
+  }, [open])
+
+  // Close when clicking outside the popover.
+  useEffect(() => {
+    if (!open) return
+    const onDown = (event: MouseEvent): void => {
+      if (rootRef.current !== null && !rootRef.current.contains(event.target as Node)) setOpen(false)
+    }
+    document.addEventListener('mousedown', onDown)
+    return () => { document.removeEventListener('mousedown', onDown) }
+  }, [open])
+
+  const apply = async (ids: string[]): Promise<void> => {
+    if (sessionId === undefined) return
+    setSelected(ids)
+    setLoading(true)
+    try {
+      await api.setSessionSelection(sessionId, ids)
+      setError(null)
+    } catch (cause) {
+      setError(errorMessage(cause))
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  const toggle = (id: string): void => {
+    const next = selected.includes(id) ? selected.filter(x => x !== id) : [...selected, id]
+    void apply(next)
+  }
+
+  const rows = servers ?? []
+  const enabledRows = rows.filter(server => server.enabled)
+  const disabledRows = rows.filter(server => !server.enabled)
+
+  return (
+    <div className={css.sessionSelector} ref={rootRef}>
+      <button
+        type="button"
+        className={css.sessionSelectorButton}
+        data-open={open ? '' : undefined}
+        title={tt('entry.tooltip')}
+        onClick={() => {
+          const next = !open
+          setOpen(next)
+          if (next) void load()
+        }}
+      >
+        <span className={css.sessionSelectorIcon} aria-hidden="true">⇄</span>
+        <span>{tt('entry.label')}</span>
+        <span className={css.sessionSelectorCount}>{selected.length}</span>
+      </button>
+      {open && (
+        <div
+          className={css.sessionSelectorPopover}
+          style={popAlign === 'left' ? { left: 0, right: 'auto' } : { right: 0, left: 'auto' }}
+        >
+          <div className={css.sessionSelectorTitle}>
+            <span className={css.mono}>{tt('session.current', { id: sessionId ?? '(none)' })}</span>
+          </div>
+          {error !== null && <div className={css.error}>{error}</div>}
+          {rows.length === 0 ? (
+            <div className={css.empty}>{tt('session.empty')}</div>
+          ) : (
+            <div className={css.sessionList}>
+              {[...enabledRows, ...disabledRows].map(server => {
+                const checked = selected.includes(server.id)
+                const disabled = !server.enabled
+                return (
+                  <label key={server.id} className={css.sessionRow} style={disabled ? { opacity: 0.55 } : undefined}>
+                    <input
+                      type="checkbox"
+                      className={css.checkbox}
+                      checked={checked}
+                      disabled={disabled || loading}
+                      onChange={() => { toggle(server.id) }}
+                    />
+                    <span className={css.sessionRowInfo}>
+                      <span className={css.sessionRowName}>{server.name}</span>
+                      <span className={css.sessionRowMeta}>
+                        {server.id} · {server.status === 'connected' ? tt('servers.status.connected') : server.status}
+                        {server.toolCount > 0 ? ` · ${server.toolCount} 个工具` : ''}
+                      </span>
+                    </span>
+                  </label>
+                )
+              })}
+            </div>
+          )}
+          <div className={css.sessionSelectorActions}>
+            <button type="button" className={css.ghostButton} disabled={loading} onClick={() => { void apply(enabledRows.map(server => server.id)) }}>
+              {tt('session.all')}
+            </button>
+            <button type="button" className={css.ghostButton} disabled={loading} onClick={() => { void apply([]) }}>
+              {tt('session.none')}
+            </button>
+          </div>
+        </div>
+      )}
+    </div>
+  )
+}

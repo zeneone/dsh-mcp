@@ -1,1 +1,112 @@
-LyoqCiAqIE1jcFNlcnZlclN0b3JlIHVuaXQgdGVzdHM6IENSVUQsIHZhbGlkYXRpb24sIHNlc3Npb24gc2VsZWN0aW9ucy4KICovCmltcG9ydCB7IGFmdGVyRWFjaCwgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICd2aXRlc3QnCmltcG9ydCB7IG1rZHRlbXBTeW5jLCBybVN5bmMgfSBmcm9tICdub2RlOmZzJwppbXBvcnQgeyB0bXBkaXIgfSBmcm9tICdub2RlOm9zJwppbXBvcnQgeyBqb2luIH0gZnJvbSAnbm9kZTpwYXRoJwppbXBvcnQgeyBNY3BTZXJ2ZXJTdG9yZSwgdmFsaWRhdGVTZXJ2ZXJJZCwgdmFsaWRhdGVUcmFuc3BvcnQgfSBmcm9tICcuLi9zcmMvc3RvcmUudHMnCmltcG9ydCB0eXBlIHsgTWNwU2VydmVyUGF5bG9hZCB9IGZyb20gJy4uL3NyYy9wcm90b2NvbC50cycKCmNvbnN0IGRpcnM6IHN0cmluZ1tdID0gW10KZnVuY3Rpb24gc3RvcmUoKTogTWNwU2VydmVyU3RvcmUgewogIGNvbnN0IGRpciA9IG1rZHRlbXBTeW5jKGpvaW4odG1wZGlyKCksICdkc2gtbWNwLXRlc3QtJykpCiAgZGlycy5wdXNoKGRpcikKICByZXR1cm4gbmV3IE1jcFNlcnZlclN0b3JlKGpvaW4oZGlyLCAnc3RvcmUuanNvbicpKQp9Cgpjb25zdCBzdGRpb1BheWxvYWQ6IE1jcFNlcnZlclBheWxvYWQgPSB7IHRyYW5zcG9ydDogeyB0eXBlOiAnc3RkaW8nLCBjb21tYW5kOiAnbnB4JywgYXJnczogWycteScsICd4J10sIGVudjogeyBLOiAndicgfSwgY3dkOiAnJyB9IH0KY29uc3QgaHR0cFBheWxvYWQ6IE1jcFNlcnZlclBheWxvYWQgPSB7IHRyYW5zcG9ydDogeyB0eXBlOiAnc3RyZWFtYWJsZS1odHRwJywgdXJsOiAnaHR0cDovLzEyNy4wLjAuMTozMDAxL21jcCcsIGhlYWRlcnM6IHsgQXV0aG9yaXphdGlvbjogJ0JlYXJlciB4JyB9IH0gfQoKYWZ0ZXJFYWNoKCgpID0+IHsgZm9yIChjb25zdCBkaXIgb2YgZGlycy5zcGxpY2UoMCkpIHJtU3luYyhkaXIsIHsgcmVjdXJzaXZlOiB0cnVlLCBmb3JjZTogdHJ1ZSB9KSB9KQoKZGVzY3JpYmUoJ01jcFNlcnZlclN0b3JlJywgKCkgPT4gewogIGl0KCdjcmVhdGVzLCBmaW5kcywgdXBkYXRlcyBhbmQgZGVsZXRlcyBlbnRyaWVzJywgKCkgPT4gewogICAgY29uc3QgcyA9IHN0b3JlKCkKICAgIGNvbnN0IGNyZWF0ZWQgPSBzLmNyZWF0ZSh7IGlkOiAnZnMnLCBuYW1lOiAn5paH5Lu257O757ufJywgLi4uc3RkaW9QYXlsb2FkIH0pCiAgICBleHBlY3QoY3JlYXRlZC5pZCkudG9CZSgnZnMnKQogICAgZXhwZWN0KGNyZWF0ZWQuZW5hYmxlZCkudG9CZSh0cnVlKQogICAgZXhwZWN0KHMuZmluZCgnZnMnKT8ubmFtZSkudG9CZSgn5paH5Lu257O757ufJykKICAgIGV4cGVjdChzLmZpbmQoJ2ZzJyk/LnRyYW5zcG9ydC50eXBlKS50b0JlKCdzdGRpbycpCgogICAgcy51cGRhdGUoJ2ZzJywgeyBlbmFibGVkOiBmYWxzZSwgbmFtZTogJ0ZTIHYyJyB9KQogICAgZXhwZWN0KHMuZmluZCgnZnMnKT8uZW5hYmxlZCkudG9CZShmYWxzZSkKICAgIGV4cGVjdChzLmZpbmQoJ2ZzJyk/Lm5hbWUpLnRvQmUoJ0ZTIHYyJykKCiAgICBzLmRlbGV0ZSgnZnMnKQogICAgZXhwZWN0KHMuZmluZCgnZnMnKSkudG9CZVVuZGVmaW5lZCgpCiAgfSkKCiAgaXQoJ3JlamVjdHMgZHVwbGljYXRlIGlkcyBhbmQgaW52YWxpZCBpZHMnLCAoKSA9PiB7CiAgICBjb25zdCBzID0gc3RvcmUoKQogICAgcy5jcmVhdGUoeyBpZDogJ2R1cCcsIG5hbWU6ICdBJywgLi4uc3RkaW9QYXlsb2FkIH0pCiAgICBleHBlY3QoKCkgPT4gcy5jcmVhdGUoeyBpZDogJ2R1cCcsIG5hbWU6ICdCJywgLi4uc3RkaW9QYXlsb2FkIH0pKS50b1Rocm93KC9hbHJlYWR5IGV4aXN0cy8pCiAgICBleHBlY3QoKCkgPT4gcy5jcmVhdGUoeyBpZDogJ2JhZCBpZCEnLCBuYW1lOiAnQicsIC4uLnN0ZGlvUGF5bG9hZCB9KSkudG9UaHJvdygvMS0zMi8pCiAgICBleHBlY3QoKCkgPT4gcy5jcmVhdGUoeyBpZDogJ29rX2lkLTEnLCBuYW1lOiAnQicsIC4uLnN0ZGlvUGF5bG9hZCB9KSkubm90LnRvVGhyb3coKQogIH0pCgogIGl0KCd2YWxpZGF0ZXMgdHJhbnNwb3J0IGNvbmZpZ3MnLCAoKSA9PiB7CiAgICBleHBlY3QodmFsaWRhdGVUcmFuc3BvcnQoeyB0eXBlOiAnc3RkaW8nLCBjb21tYW5kOiAnJywgYXJnczogW10sIGVudjoge30sIGN3ZDogJycgfSkpLnRvTWF0Y2goL2NvbW1hbmQvKQogICAgZXhwZWN0KHZhbGlkYXRlVHJhbnNwb3J0KHsgdHlwZTogJ3N0ZGlvJywgY29tbWFuZDogJ25vZGUnLCBhcmdzOiAneCcsIGVudjoge30sIGN3ZDogJycgfSkpLnRvTWF0Y2goL2FyZ3MvKQogICAgZXhwZWN0KHZhbGlkYXRlVHJhbnNwb3J0KHsgdHlwZTogJ3N0cmVhbWFibGUtaHR0cCcsIHVybDogJ25vdC1hLXVybCcsIGhlYWRlcnM6IHt9IH0pKS50b01hdGNoKC9VUkwvKQogICAgZXhwZWN0KHZhbGlkYXRlVHJhbnNwb3J0KHsgdHlwZTogJ3N0cmVhbWFibGUtaHR0cCcsIHVybDogJ2h0dHBzOi8veC9tY3AnLCBoZWFkZXJzOiAneCcgfSkpLnRvTWF0Y2goL2hlYWRlcnMvKQogICAgZXhwZWN0KHZhbGlkYXRlVHJhbnNwb3J0KHsgdHlwZTogJ3NzZScsIHVybDogJ2h0dHBzOi8veC9zc2UnLCBoZWFkZXJzOiB7fSB9KSkudG9CZVVuZGVmaW5lZCgpCiAgICBleHBlY3QodmFsaWRhdGVUcmFuc3BvcnQoeyB0eXBlOiAnc3NlJywgdXJsOiAnbm9wZScsIGhlYWRlcnM6IHt9IH0pKS50b01hdGNoKC9VUkwvKQogICAgZXhwZWN0KHZhbGlkYXRlVHJhbnNwb3J0KHsgdHlwZTogJ3NzZScsIHVybDogJ2h0dHBzOi8veC9zc2UnLCBoZWFkZXJzOiAneCcgfSkpLnRvTWF0Y2goL2hlYWRlcnMvKQogICAgZXhwZWN0KHZhbGlkYXRlVHJhbnNwb3J0KHsgdHlwZTogJ2JvZ3VzJyB9KSkudG9NYXRjaCgvdHlwZS8pCiAgICBleHBlY3QodmFsaWRhdGVUcmFuc3BvcnQodW5kZWZpbmVkKSkudG9NYXRjaCgvcmVxdWlyZWQvKQogIH0pCgogIGl0KCdyb3VuZC10cmlwcyBzc2UgdHJhbnNwb3J0IHRocm91Z2ggY3JlYXRlL3VwZGF0ZScsICgpID0+IHsKICAgIGNvbnN0IHMgPSBzdG9yZSgpCiAgICBzLmNyZWF0ZSh7IGlkOiAnc3NlJywgbmFtZTogJ1NTRScsIHRyYW5zcG9ydDogeyB0eXBlOiAnc3NlJywgdXJsOiAnaHR0cHM6Ly9leGFtcGxlLmNvbS9zc2UnLCBoZWFkZXJzOiB7IEF1dGhvcml6YXRpb246ICdCZWFyZXIgeCcgfSB9IH0pCiAgICBleHBlY3Qocy5maW5kKCdzc2UnKT8udHJhbnNwb3J0LnR5cGUpLnRvQmUoJ3NzZScpCiAgICBleHBlY3Qocy5maW5kKCdzc2UnKT8udHJhbnNwb3J0KS50b0VxdWFsKHsgdHlwZTogJ3NzZScsIHVybDogJ2h0dHBzOi8vZXhhbXBsZS5jb20vc3NlJywgaGVhZGVyczogeyBBdXRob3JpemF0aW9uOiAnQmVhcmVyIHgnIH0gfSkKICB9KQoKICBpdCgndmFsaWRhdGVzIHNlcnZlciBpZHMnLCAoKSA9PiB7CiAgICBleHBlY3QodmFsaWRhdGVTZXJ2ZXJJZCgnbXktc2VydmVyXzEnKSkudG9CZVVuZGVmaW5lZCgpCiAgICBleHBlY3QodmFsaWRhdGVTZXJ2ZXJJZCgnYSBiJykpLnRvQmVEZWZpbmVkKCkKICAgIGV4cGVjdCh2YWxpZGF0ZVNlcnZlcklkKCcnKSkudG9CZURlZmluZWQoKQogICAgZXhwZWN0KHZhbGlkYXRlU2VydmVySWQoJ3gnLnJlcGVhdCgzMykpKS50b0JlRGVmaW5lZCgpCiAgfSkKCiAgaXQoJ3N0b3JlcyBzZXNzaW9uIHNlbGVjdGlvbnMgaW5jbHVkaW5nIHRoZSBleHBsaWNpdCBlbXB0eSBjaG9pY2UnLCAoKSA9PiB7CiAgICBjb25zdCBzID0gc3RvcmUoKQogICAgcy5jcmVhdGUoeyBpZDogJ2EnLCBuYW1lOiAnQScsIC4uLnN0ZGlvUGF5bG9hZCB9KQogICAgcy5jcmVhdGUoeyBpZDogJ2InLCBuYW1lOiAnQicsIC4uLnN0ZGlvUGF5bG9hZCB9KQoKICAgIGV4cGVjdChzLmdldFNlbGVjdGlvbignczEnKSkudG9CZVVuZGVmaW5lZCgpIC8vIGRlZmF1bHQKICAgIHMuc2V0U2VsZWN0aW9uKCdzMScsIFsnYScsICd1bmtub3duJ10pCiAgICBleHBlY3Qocy5nZXRTZWxlY3Rpb24oJ3MxJykpLnRvRXF1YWwoWydhJ10pIC8vIHVua25vd24gZmlsdGVyZWQKICAgIHMuc2V0U2VsZWN0aW9uKCdzMicsIFtdKQogICAgZXhwZWN0KHMuZ2V0U2VsZWN0aW9uKCdzMicpKS50b0VxdWFsKFtdKSAvLyBleHBsaWNpdCAibm9uZSIKICAgIHMuY2xlYXJTZWxlY3Rpb24oJ3MxJykKICAgIGV4cGVjdChzLmdldFNlbGVjdGlvbignczEnKSkudG9CZVVuZGVmaW5lZCgpCiAgfSkKCiAgaXQoJ3JlbW92ZXMgZGVsZXRlZCBzZXJ2ZXJzIGZyb20gc2VsZWN0aW9ucyBidXQga2VlcHMgdGhlIGVtcHR5IHN0YXRlJywgKCkgPT4gewogICAgY29uc3QgcyA9IHN0b3JlKCkKICAgIHMuY3JlYXRlKHsgaWQ6ICdhJywgbmFtZTogJ0EnLCAuLi5zdGRpb1BheWxvYWQgfSkKICAgIHMuY3JlYXRlKHsgaWQ6ICdiJywgbmFtZTogJ0InLCAuLi5zdGRpb1BheWxvYWQgfSkKICAgIHMuc2V0U2VsZWN0aW9uKCdzMScsIFsnYSddKQogICAgcy5kZWxldGUoJ2EnKQogICAgZXhwZWN0KHMuZ2V0U2VsZWN0aW9uKCdzMScpKS50b0VxdWFsKFtdKSAvLyBzdGlsbCBhbiBleHBsaWNpdCBzZWxlY3Rpb24KICB9KQoKICBpdCgndXBkYXRlIHJldHVybnMgYSBmcmVzaCBvYmplY3QgYW5kIG5ldmVyIG11dGF0ZXMgYSBwcmV2aW91c2x5IHJldHVybmVkIGVudHJ5IChhbGlhc2luZyByZWdyZXNzaW9uKScsICgpID0+IHsKICAgIGNvbnN0IHMgPSBzdG9yZSgpCiAgICBzLmNyZWF0ZSh7IGlkOiAnYScsIG5hbWU6ICdBJywgLi4uc3RkaW9QYXlsb2FkIH0pCiAgICBjb25zdCBmaXJzdCA9IHMuZmluZCgnYScpCiAgICBjb25zdCBmaXJzdFRyYW5zcG9ydCA9IGZpcnN0IS50cmFuc3BvcnQKICAgIHMudXBkYXRlKCdhJywgeyBlbmFibGVkOiBmYWxzZSB9KQogICAgLy8gVGhlIHByZXZpb3VzbHkgcmV0dXJuZWQgb2JqZWN0IG11c3QgYmUgdW5jaGFuZ2VkIChjb25uZWN0aW9ucyBob2xkIGl0KS4KICAgIGV4cGVjdChmaXJzdCEuZW5hYmxlZCkudG9CZSh0cnVlKQogICAgLy8gQW5kIHRoZSB0cmFuc3BvcnQgb2JqZWN0IG11c3Qgbm90IGJlIG11dGF0ZWQgYnkgbGF0ZXIgdXBkYXRlcy4KICAgIHMudXBkYXRlKCdhJywgeyB0cmFuc3BvcnQ6IHsgdHlwZTogJ3N0ZGlvJywgY29tbWFuZDogJ25vZGUyJywgYXJnczogW10sIGVudjoge30sIGN3ZDogJycgfSB9KQogICAgZXhwZWN0KGZpcnN0VHJhbnNwb3J0KS50b0VxdWFsKHN0ZGlvUGF5bG9hZC50cmFuc3BvcnQpCiAgICBleHBlY3QoZmlyc3QhLnRyYW5zcG9ydCkudG9FcXVhbChzdGRpb1BheWxvYWQudHJhbnNwb3J0KQogICAgZXhwZWN0KHMuZmluZCgnYScpPy50cmFuc3BvcnQpLm5vdC50b0JlKGZpcnN0VHJhbnNwb3J0KQogIH0pCgp9KQ==
+/**
+ * McpServerStore unit tests: CRUD, validation, session selections.
+ */
+import { afterEach, describe, expect, it } from 'vitest'
+import { mkdtempSync, rmSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { McpServerStore, validateServerId, validateTransport } from '../src/store.ts'
+import type { McpServerPayload } from '../src/protocol.ts'
+
+const dirs: string[] = []
+function store(): McpServerStore {
+  const dir = mkdtempSync(join(tmpdir(), 'dsh-mcp-test-'))
+  dirs.push(dir)
+  return new McpServerStore(join(dir, 'store.json'))
+}
+
+const stdioPayload: McpServerPayload = { transport: { type: 'stdio', command: 'npx', args: ['-y', 'x'], env: { K: 'v' }, cwd: '' } }
+const httpPayload: McpServerPayload = { transport: { type: 'streamable-http', url: 'http://127.0.0.1:3001/mcp', headers: { Authorization: 'Bearer x' } } }
+
+afterEach(() => { for (const dir of dirs.splice(0)) rmSync(dir, { recursive: true, force: true }) })
+
+describe('McpServerStore', () => {
+  it('creates, finds, updates and deletes entries', () => {
+    const s = store()
+    const created = s.create({ id: 'fs', name: '文件系统', ...stdioPayload })
+    expect(created.id).toBe('fs')
+    expect(created.enabled).toBe(true)
+    expect(s.find('fs')?.name).toBe('文件系统')
+    expect(s.find('fs')?.transport.type).toBe('stdio')
+
+    s.update('fs', { enabled: false, name: 'FS v2' })
+    expect(s.find('fs')?.enabled).toBe(false)
+    expect(s.find('fs')?.name).toBe('FS v2')
+
+    s.delete('fs')
+    expect(s.find('fs')).toBeUndefined()
+  })
+
+  it('rejects duplicate ids and invalid ids', () => {
+    const s = store()
+    s.create({ id: 'dup', name: 'A', ...stdioPayload })
+    expect(() => s.create({ id: 'dup', name: 'B', ...stdioPayload })).toThrow(/already exists/)
+    expect(() => s.create({ id: 'bad id!', name: 'B', ...stdioPayload })).toThrow(/1-32/)
+    expect(() => s.create({ id: 'ok_id-1', name: 'B', ...stdioPayload })).not.toThrow()
+  })
+
+  it('validates transport configs', () => {
+    expect(validateTransport({ type: 'stdio', command: '', args: [], env: {}, cwd: '' })).toMatch(/command/)
+    expect(validateTransport({ type: 'stdio', command: 'node', args: 'x', env: {}, cwd: '' })).toMatch(/args/)
+    expect(validateTransport({ type: 'streamable-http', url: 'not-a-url', headers: {} })).toMatch(/URL/)
+    expect(validateTransport({ type: 'streamable-http', url: 'https://x/mcp', headers: 'x' })).toMatch(/headers/)
+    expect(validateTransport({ type: 'sse', url: 'https://x/sse', headers: {} })).toBeUndefined()
+    expect(validateTransport({ type: 'sse', url: 'nope', headers: {} })).toMatch(/URL/)
+    expect(validateTransport({ type: 'sse', url: 'https://x/sse', headers: 'x' })).toMatch(/headers/)
+    expect(validateTransport({ type: 'bogus' })).toMatch(/type/)
+    expect(validateTransport(undefined)).toMatch(/required/)
+  })
+
+  it('round-trips sse transport through create/update', () => {
+    const s = store()
+    s.create({ id: 'sse', name: 'SSE', transport: { type: 'sse', url: 'https://example.com/sse', headers: { Authorization: 'Bearer x' } } })
+    expect(s.find('sse')?.transport.type).toBe('sse')
+    expect(s.find('sse')?.transport).toEqual({ type: 'sse', url: 'https://example.com/sse', headers: { Authorization: 'Bearer x' } })
+  })
+
+  it('validates server ids', () => {
+    expect(validateServerId('my-server_1')).toBeUndefined()
+    expect(validateServerId('a b')).toBeDefined()
+    expect(validateServerId('')).toBeDefined()
+    expect(validateServerId('x'.repeat(33))).toBeDefined()
+  })
+
+  it('stores session selections including the explicit empty choice', () => {
+    const s = store()
+    s.create({ id: 'a', name: 'A', ...stdioPayload })
+    s.create({ id: 'b', name: 'B', ...stdioPayload })
+
+    expect(s.getSelection('s1')).toBeUndefined() // default
+    s.setSelection('s1', ['a', 'unknown'])
+    expect(s.getSelection('s1')).toEqual(['a']) // unknown filtered
+    s.setSelection('s2', [])
+    expect(s.getSelection('s2')).toEqual([]) // explicit "none"
+    s.clearSelection('s1')
+    expect(s.getSelection('s1')).toBeUndefined()
+  })
+
+  it('removes deleted servers from selections but keeps the empty state', () => {
+    const s = store()
+    s.create({ id: 'a', name: 'A', ...stdioPayload })
+    s.create({ id: 'b', name: 'B', ...stdioPayload })
+    s.setSelection('s1', ['a'])
+    s.delete('a')
+    expect(s.getSelection('s1')).toEqual([]) // still an explicit selection
+  })
+
+  it('update returns a fresh object and never mutates a previously returned entry (aliasing regression)', () => {
+    const s = store()
+    s.create({ id: 'a', name: 'A', ...stdioPayload })
+    const first = s.find('a')
+    const firstTransport = first!.transport
+    s.update('a', { enabled: false })
+    // The previously returned object must be unchanged (connections hold it).
+    expect(first!.enabled).toBe(true)
+    // And the transport object must not be mutated by later updates.
+    s.update('a', { transport: { type: 'stdio', command: 'node2', args: [], env: {}, cwd: '' } })
+    expect(firstTransport).toEqual(stdioPayload.transport)
+    expect(first!.transport).toEqual(stdioPayload.transport)
+    expect(s.find('a')?.transport).not.toBe(firstTransport)
+  })
+
+})

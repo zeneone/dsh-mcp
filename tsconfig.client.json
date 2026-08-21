@@ -1,1 +1,7 @@
-ewogICJleHRlbmRzIjogIi4vdHNjb25maWcuYmFzZS5qc29uIiwKICAiY29tcGlsZXJPcHRpb25zIjogewogICAgInR5cGVzIjogW10KICB9LAogICJpbmNsdWRlIjogWyJzcmMvY2xpZW50LyoqLyoudHMiLCAic3JjL2NsaWVudC8qKi8qLnRzeCJdCn0K
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "types": []
+  },
+  "include": ["src/client/**/*.ts", "src/client/**/*.tsx"]
+}
